@@ -70,18 +70,18 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 
 | | Session | Lab | File |
 |---|---|---|---|
-| 1.1 | Day 1 · Session 1 | Six studies, three designs | [`D1_1_six_studies.ipynb`](labs/D1_1_six_studies.ipynb) |
-| 1.2 | Day 1 · Session 2 | The first half of the pre-registration | [`D1_2_decision_metrics.ipynb`](labs/D1_2_decision_metrics.ipynb) |
-| 1.3 | Day 1 · Session 3 | Three tests, three units | [`D1_3_three_units.ipynb`](labs/D1_3_three_units.ipynb) |
-| 1.4 | Day 1 · Session 4 | Complete and review a pre-registration | [`D1_4_pre_registration.ipynb`](labs/D1_4_pre_registration.ipynb) |
-| 2.1 | Day 2 · Session 1 | Sample sizes for three minimum effects | [`D2_1_sample_sizes.ipynb`](labs/D2_1_sample_sizes.ipynb) |
-| 2.2 | Day 2 · Session 2 | Power by simulation | [`D2_2_power_simulation.ipynb`](labs/D2_2_power_simulation.ipynb) |
-| 2.3 | Day 2 · Session 3 | 24 branches, 12 and 12 | [`D2_3_branch_clusters.ipynb`](labs/D2_3_branch_clusters.ipynb) |
-| 2.4 | Day 2 · Session 4 | Choose the run time | [`D2_4_run_time.ipynb`](labs/D2_4_run_time.ipynb) |
-| 3.1 | Day 3 · Session 1 | Ratio and balance on the export | [`D3_1_ratio_balance.ipynb`](labs/D3_1_ratio_balance.ipynb) |
-| 3.2 | Day 3 · Session 2 | Analyse the reminder test | [`D3_2_reminder_result.ipynb`](labs/D3_2_reminder_result.ipynb) |
-| 3.3 | Day 3 · Session 3 | A thousand A/A tests | [`D3_3_false_wins.ipynb`](labs/D3_3_false_wins.ipynb) |
-| 3.4 | Day 3 · Session 4 | Review a write-up | [`D3_4_review_memo.ipynb`](labs/D3_4_review_memo.ipynb) |
+| 1.1 | Day 1 · Session 1 | Six studies, three designs | [`D1_1_six_studies.ipynb`](labs/D1_1_six_studies.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_1_six_studies.ipynb) |
+| 1.2 | Day 1 · Session 2 | The first half of the pre-registration | [`D1_2_decision_metrics.ipynb`](labs/D1_2_decision_metrics.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_2_decision_metrics.ipynb) |
+| 1.3 | Day 1 · Session 3 | Three tests, three units | [`D1_3_three_units.ipynb`](labs/D1_3_three_units.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_3_three_units.ipynb) |
+| 1.4 | Day 1 · Session 4 | Complete and review a pre-registration | [`D1_4_pre_registration.ipynb`](labs/D1_4_pre_registration.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_4_pre_registration.ipynb) |
+| 2.1 | Day 2 · Session 1 | Sample sizes for three minimum effects | [`D2_1_sample_sizes.ipynb`](labs/D2_1_sample_sizes.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_1_sample_sizes.ipynb) |
+| 2.2 | Day 2 · Session 2 | Power by simulation | [`D2_2_power_simulation.ipynb`](labs/D2_2_power_simulation.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_2_power_simulation.ipynb) |
+| 2.3 | Day 2 · Session 3 | 24 branches, 12 and 12 | [`D2_3_branch_clusters.ipynb`](labs/D2_3_branch_clusters.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_3_branch_clusters.ipynb) |
+| 2.4 | Day 2 · Session 4 | Choose the run time | [`D2_4_run_time.ipynb`](labs/D2_4_run_time.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_4_run_time.ipynb) |
+| 3.1 | Day 3 · Session 1 | Ratio and balance on the export | [`D3_1_ratio_balance.ipynb`](labs/D3_1_ratio_balance.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb) |
+| 3.2 | Day 3 · Session 2 | Analyse the reminder test | [`D3_2_reminder_result.ipynb`](labs/D3_2_reminder_result.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_2_reminder_result.ipynb) |
+| 3.3 | Day 3 · Session 3 | A thousand A/A tests | [`D3_3_false_wins.ipynb`](labs/D3_3_false_wins.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb) |
+| 3.4 | Day 3 · Session 4 | Review a write-up | [`D3_4_review_memo.ipynb`](labs/D3_4_review_memo.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_4_review_memo.ipynb) |
 <!-- /academy:labs -->
 
 ## Capstone
