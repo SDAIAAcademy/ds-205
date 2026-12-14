@@ -1,21 +1,21 @@
 # %% [markdown]
-# # Lab 3.1 · Ratio and balance on the export
+# # Lab 3.1 · Who is missing, and what to analyse
 #
-# Day 3 · Session 1 (Did randomisation work) · 25 min.
+# Day 3 · Session 1 (Missing units and analysis as assigned) · 25 min.
 #
-# The reminder test has run for 28 days. The messaging platform exports one row per notice with its arm and its outcome, and a colleague is about to compute the effect from it. Before anyone reads a result you run the two checks the pre-registration promised: the sample ratio and the balance of the arms. One of them fails, and you find out where and what it would have cost.
+# The reminder test has run for 28 days. The messaging platform exports one row per notice with its arm and its outcome, and a colleague is about to compute the effect from it. Before anyone reads a result you run the checks the pre-registration promised: the counts and the balance of the arms. They fail. You find who is missing, show that they differ from the rest (differential dropout), and set three estimates side by side: the export's, the one as assigned (intention to treat), and the effect on the holders the reminder actually reached.
 #
 # **AI policy.** AI-tutor, hints only, for the dataframe code. The decision in step 5 is yours.
 #
 # **Reference state.** `data/notice_log.csv`, the platform's export, and `data/renewal_test.csv`, the test as assigned: 60,000 holders with the arm the seeded coin gave each. Nothing from another lab is needed.
 #
 # **Tasks**
-# - [ ] 1 · The sample ratio check on the export (5')
-# - [ ] 2 · A balance table of four covariates (6')
-# - [ ] 3 · Locate the fault by channel and week (6')
-# - [ ] 4 · Compare with the test as assigned (4')
-# - [ ] 5 · Measure what the faulty export would have claimed (4')
-# - [ ] ✱ Stretch · How often does a healthy 50/50 assignment of 60,000 fail the check at 0.001? Simulate it
+# - [ ] 1 · Count the arms of the export (4')
+# - [ ] 2 · A balance table of four covariates (5')
+# - [ ] 3 · Locate the loss by channel and week (5')
+# - [ ] 4 · Who is missing: compare with the test as assigned (5')
+# - [ ] 5 · Three estimates: the export, as assigned, and per holder reached (6')
+# - [ ] ✱ Stretch · Drop 1,014 reminder-arm holders at random instead: how much bias is left?
 
 # %%
 import os, sys, subprocess
@@ -44,9 +44,9 @@ print(log.head(5).to_string(index=False))
 print(f"\n{len(log):,} rows in the export")
 
 # %% [markdown]
-# ## 1 · The sample ratio check on the export (5')
+# ## 1 · Count the arms of the export (4')
 #
-# The coin was fair, so the two arms should be about equal. "About" has a test: a chi-square test of the two counts against a 50/50 split. The pre-registration set the line at p = 0.001.
+# The coin was fair, so the two arms should be about equal. "About" has a test: a chi-square test of the two counts against a 50/50 split, which the pre-registration calls the sample ratio check and fails below p = 0.001. Here it is a first count; DS-302 makes it an automatic gate on every online test.
 #
 # ✏️ **Exercise** · Write `ratio_check(df)` returning `(n_control, n_reminder, p_value)`. Use `stats.chisquare([n_control, n_reminder])`, which tests against equal counts.
 
@@ -70,10 +70,10 @@ print("sample ratio check:", "FAILED" if p_ratio < U.RATIO_ALPHA else "passed")
 U.check(p_ratio < U.RATIO_ALPHA, "the export fails the sample ratio check: a fair coin does not lose a thousand holders from one arm")
 
 # %% [markdown]
-# **Look at.** 49.05% does not look alarming. With 59,000 rows it is: a fair coin lands that far from 50% a few times in a million. A failed ratio check means the result must not be read until the cause is found. It says nothing yet about what the cause is.
+# **Look at.** 49.05% does not look alarming. With 59,000 rows it is: a fair coin lands that far from 50% a few times in a million. Something other than the coin decided who is in the export. Do not read the result until you know who is missing and why.
 
 # %% [markdown]
-# ## 2 · A balance table of four covariates (6')
+# ## 2 · A balance table of four covariates (5')
 #
 # If rows are missing, are they a random handful or a particular kind of holder? Compare the arms on four traits fixed before the test: e-mail channel, business holder, prior lateness, tenure in years.
 
@@ -113,7 +113,7 @@ U.check(all(bal[k][2] > 0.001 for k in ("is_business", "prior_late", "tenure_yea
 # **Look at.** One covariate is badly out of balance and it names a suspect. With four covariates, one p-value near 0.05 would mean little; this one is far beyond that.
 
 # %% [markdown]
-# ## 3 · Locate the fault by channel and week (6')
+# ## 3 · Locate the loss by channel and week (5')
 #
 # ✏️ **Exercise** · Write `counts_by(df, cols)` returning a table with one row per combination of the columns in `cols`, and the columns `control`, `reminder` and `share_reminder`.
 
@@ -149,7 +149,7 @@ U.check(abs(by_cell.loc[("sms", 1), "share_reminder"] - 0.5) < 0.02, "every othe
 # **Look at.** One cell is empty. The platform team confirms it: in the first week the reminder job failed for e-mail, and the export lists a notice only when its arm's messages completed. Those holders got the standard notice and no reminder, and then vanished from the export.
 
 # %% [markdown]
-# ## 4 · Compare with the test as assigned (4')
+# ## 4 · Who is missing: compare with the test as assigned (5')
 #
 # The assignment was recorded before any message went out. `renewal_test.csv` has every holder the coin was tossed for, with the outcome from the permit register.
 #
@@ -181,10 +181,10 @@ U.check(U.ratio_p(a_c, a_r) > 0.05, "the assignment itself passes the ratio chec
 U.check(arms == ["reminder"] and channels == ["email"] and last_day <= 7, "every missing row is a reminder-arm e-mail holder of the first week")
 
 # %% [markdown]
-# **Look at.** The randomisation worked. The export broke afterwards. And the missing holders are not typical: e-mail holders renew on time less often. Removing them from one arm makes that arm look better.
+# **Look at.** The randomisation worked. The export broke afterwards. And the missing holders are not typical: e-mail holders renew on time less often. Units lost after assignment from one arm, and unlike the rest, are called **differential dropout**. Removing them from one arm makes that arm look better.
 
 # %% [markdown]
-# ## 5 · Measure what the faulty export would have claimed (4')
+# ## 5 · Three estimates: the export, as assigned, and per holder reached (6')
 #
 # ✏️ **Exercise** · Write `effect(df)` returning the difference in on-time renewal, reminder minus control. Then compare the export with the test as assigned.
 
@@ -208,45 +208,80 @@ print(f"the fault adds               {(e_log - e_full) * 100:+.2f} points to the
 U.check(e_log > e_full + 0.003, "the faulty export overstates the effect")
 
 # %% [markdown]
-# **What to analyse.** All 60,000 holders, in the arm the coin gave them, including the 1,014 whom the reminder never reached. That is "as assigned" on the pre-registration. It estimates the effect of *deciding to send* reminders through this platform, failures included, which is the decision the director faces. The tempting alternative, dropping the unreached holders, is what the export did by accident.
+# **What to analyse.** All 60,000 holders, in the arm the coin gave them, including the 1,014 whom the reminder never reached. That is "as assigned" on the pre-registration, also called **intention to treat**. It estimates the effect of *deciding to send* reminders through this platform, failures included, which is the decision the director faces. The tempting alternative, dropping the unreached holders (a per-protocol analysis), is what the export did by accident, and it is biased because the dropped holders differ from the rest.
+#
+# Not every holder in the reminder arm received a reminder: take-up was partial. Partial take-up dilutes the as-assigned effect. If the reminder cannot change anything for a holder it never reached, the effect on the holders it did reach is the as-assigned effect divided by the share reached.
+#
+# ✏️ **Exercise** · Write `per_reached(e_assigned, n_unreached, n_assigned)` returning the as-assigned effect divided by the take-up share `1 - n_unreached / n_assigned` of the reminder arm.
+
+# %%
+def per_reached(e_assigned, n_unreached, n_assigned):
+    # BEGIN SOLUTION
+    return e_assigned / (1 - n_unreached / n_assigned)
+    # END SOLUTION
+
+
+# %%
+try:
+    e_reached = per_reached(e_full, n_miss, a_r)
+except NotImplementedError:
+    e_reached = U.reference("d3_1", "reached")
+U.keep("d3_1", "reached", e_reached)
+take_up = 1 - n_miss / a_r
+print(f"take-up in the reminder arm: {take_up:.1%} of {a_r:,} holders were reached")
+print(f"as assigned (intention to treat): {e_full * 100:+.2f} points, the effect of deciding to send")
+print(f"per holder reached:               {e_reached * 100:+.2f} points, if the reminder changes nothing for holders it never reached")
+print(f"the export (unreached dropped):   {e_log * 100:+.2f} points, biased by who was dropped")
+U.check(e_full < e_reached < e_log, "scaling by take-up moves the estimate a little; dropping the unreached moves it much more")
 
 # %% [markdown]
-# ## ✱ Stretch · False alarms of the ratio check
+# **Look at.** Dividing by the take-up corrects for dilution, and only for dilution. Dropping the unreached holders changes *who* is compared, and no division repairs that.
+
+# %% [markdown]
+# ## ✱ Stretch · Dropout at random against differential dropout
 #
-# Assign 60,000 holders with a fair coin, 20,000 times, and count how often the check fails at 0.001.
+# Remove 1,014 holders chosen at random from the reminder arm of the assigned test, 200 times, and compute the effect each time. Compare the average with the effect as assigned and with the export's.
 
 # %%
 def stretch():
     # BEGIN SOLUTION
     gen = U.rng(41)
-    reps = U.pick(20_000, 4_000)
-    n_r = gen.binomial(60_000, 0.5, size=reps)
-    p = stats.chi2.sf((2 * n_r - 60_000) ** 2 / 60_000, 1)
-    share = float((p < U.RATIO_ALPHA).mean())
-    print(f"a healthy assignment fails the check in {share:.2%} of {reps:,} simulated tests")
-    return share
+    reps = U.pick(200, 50)
+    rem = np.flatnonzero((full["arm"] == "reminder").to_numpy())
+    y = full["renewed_on_time"].to_numpy()
+    is_rem = (full["arm"] == "reminder").to_numpy()
+    ctrl = y[~is_rem].mean()
+    est = []
+    for _ in range(reps):
+        keep_ = np.ones(len(full), bool)
+        keep_[gen.choice(rem, n_miss, replace=False)] = False
+        est.append(y[keep_ & is_rem].mean() - ctrl)
+    mean_random = float(np.mean(est))
+    print(f"random dropout of {n_miss:,}: {mean_random * 100:+.2f} points on average; as assigned {e_full * 100:+.2f}; the export {e_log * 100:+.2f}")
+    # Random dropout costs a little precision and no bias; dropout tied to the outcome adds bias.
+    return mean_random
     # END SOLUTION
 
 
 try:
-    U.keep("d3_1", "false_alarms", stretch())
+    U.keep("d3_1", "random_drop", stretch())
 except NotImplementedError:
     print("✱ stretch not done")
 
 # %%
-U.note("Checked: the sample ratio of the export (failed) and of the assignment (passed); the balance of four covariates.",
-       f"Found: {n_miss:,} reminder-arm e-mail holders of week 1 are missing from the export, which adds {(e_log - e_full) * 100:.2f} points to the estimate.",
+U.note("Checked: the counts of the export (unequal) and of the assignment (equal); the balance of four covariates; who is missing.",
+       f"Found: {n_miss:,} reminder-arm e-mail holders of week 1 are missing from the export, which adds {(e_log - e_full) * 100:.2f} points to the estimate. Take-up in the reminder arm was {take_up:.1%}.",
        "Not checked: whether outcomes in the permit register are complete for both arms. Ask the register's owner before the result note is signed.")
 
 # %% [markdown]
 # ## Checkpoint
 #
-# 1. The ratio check fails with p = 0.000004. A colleague says the difference is "only one per cent". What do you answer?
-#    <details><summary>Answer</summary>The size of the gap is not the point. A fair coin does not produce it, so something other than the coin removed or added units, and that something may be related to the outcome.</details>
-# 2. Why not simply delete the same kind of holder from the control arm?
-#    <details><summary>Answer</summary>That repairs the comparison only if you know exactly which holders were lost and why. Here you do, and the cleaner course is still to analyse everyone as assigned, which needs no such argument.</details>
-# 3. The ratio check passes. Is the test sound?
-#    <details><summary>Answer</summary>Not necessarily. Equal counts do not prove that the right holders are in each arm or that outcomes were recorded alike. The check catches one family of faults.</details>
+# 1. The counts differ by "only one per cent". A colleague wants to read the result anyway. What do you answer?
+#    <details><summary>Answer</summary>The size of the gap is not the point. A fair coin does not produce it, so something other than the coin removed units, and that something may be related to the outcome.</details>
+# 2. A training offer reached 60% of the people it was offered to. The as-assigned effect is 3 points. What is the effect on the people who took it, and what must you assume?
+#    <details><summary>Answer</summary>3 / 0.6 = 5 points, assuming the offer changes nothing for people who did not take it. The 3 points remain the effect of the decision to offer.</details>
+# 3. The counts are equal. Is the test sound?
+#    <details><summary>Answer</summary>Not necessarily. Equal counts do not prove that the right holders are in each arm or that outcomes were recorded alike. Look at who is missing, not only how many.</details>
 #
 # ## Carry forward
 #

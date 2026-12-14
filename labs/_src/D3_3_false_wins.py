@@ -1,9 +1,9 @@
 # %% [markdown]
-# # Lab 3.3 · A thousand A/A tests
+# # Lab 3.3 · A thousand tests of nothing
 #
-# Day 3 · Session 3 (False wins by simulation) · 25 min.
+# Day 3 · Session 3 (False wins: peeking, the wrong unit and regression to the mean) · 25 min.
 #
-# An A/A test gives both arms the same thing. Nothing differs, so every "win" is false, and with one planned analysis about 5% of A/A tests win. You run 1,000 A/A tests under three habits that feel harmless, looking every day, looking at twenty metrics, and counting page views in place of applicants, and you count the false wins each habit produces, beside the count under the correct procedure.
+# An A/A test gives both arms the same thing. Nothing differs, so every "win" is false, and with one planned analysis about 5% of A/A tests win. You simulate 1,000 tests with no true effect under three habits that feel harmless, looking every day, counting page views in place of applicants, and judging a letter by the people chosen because they were the worst, and you count the false wins each habit produces, beside the count under the correct procedure.
 #
 # **AI policy.** AI-tutor: hints one step at a time, never the simulation.
 #
@@ -12,7 +12,7 @@
 # **Tasks**
 # - [ ] 1 · One look at the end: the 5% you agreed to (4')
 # - [ ] 2 · Peeking: a look every day for 28 days (7')
-# - [ ] 3 · Twenty metrics: any win, then a correction (6')
+# - [ ] 3 · Regression to the mean: the latest holders, measured again (6')
 # - [ ] 4 · Wrong unit: page views against applicants (5')
 # - [ ] 5 · The table of false-win rates (3')
 # - [ ] ✱ Stretch · Peek once a week only, four looks: how much of the damage remains?
@@ -133,59 +133,66 @@ if p_daily is not None:
 # **The correct procedure in this course:** one analysis at the planned end. Methods that allow planned interim looks, by spending the 5% across them, exist and are the subject of DS-302.
 
 # %% [markdown]
-# ## 3 · Twenty metrics: any win, then a correction (6')
+# ## 3 · Regression to the mean: the latest holders, measured again (6')
 #
-# One look, at the end, but at twenty metrics: on-time renewal, counter visits, complaints, days to renewal, and sixteen more. In an A/A test none of them differs.
+# A different habit, with no coin at all. The office writes a warning letter to the 10% of holders who renewed latest last year, then compares their delay this year with last year's. Here the letter does nothing. Each holder has a lasting habit and, every year, some luck of the same size: a parcel that went astray, a trip, a busy month. Picking the latest holders picks the ones whose luck was bad last year, and their luck this year is ordinary.
+#
+# In each of 1,000 simulated programmes, 6,000 holders have a delay in days (negative means early). The 600 latest are chosen. The office then compares them before and after. The correct procedure randomises the 600 chosen holders: half get the letter, half do not, and this year's delays of the two halves are compared.
 
 # %%
-def aa_metrics(gen, k=20, n=30_000, reps=None):
-    """p-values of k unrelated yes-or-no metrics in each of reps A/A tests: shape (reps, k)."""
+HOLDERS, CHOSEN = 6000, 600
+
+
+def delays(gen, reps=None):
+    """Last year's and this year's delay in days for each holder of each simulated programme: two arrays (reps, 6000). No letter has any effect."""
     reps = reps or REPS
-    base = gen.uniform(0.05, 0.7, k)
-    x1 = gen.binomial(n, base, size=(reps, k))
-    x2 = gen.binomial(n, base, size=(reps, k))
-    return U.z_test(x1, n, x2, n)[2]
+    habit = gen.normal(4.0, 4.0, size=(reps, HOLDERS))
+    last = habit + gen.normal(0.0, 4.0, size=(reps, HOLDERS))
+    this = habit + gen.normal(0.0, 4.0, size=(reps, HOLDERS))
+    return last, this
 
 
 # %% [markdown]
-# ✏️ **Exercise** · Write `any_win(p)` returning the share of tests in which at least one of the metrics has p below 0.05. Then `any_win_holm(p)`: the same after Holm's correction, the one DS-201 used for thirty districts. Holm starts by comparing the smallest of the k p-values with 0.05/k and rejects nothing if that fails, so a test has at least one win after Holm exactly when its smallest p-value is below 0.05/k.
+# ✏️ **Exercise** · Write `before_after(last, this)` returning, for each programme, the p-value of a paired t-test (`stats.ttest_rel`) of the 600 latest holders' delays this year against last year, and their average improvement in days. Then `randomised(this, gen)`: for the same 600 holders, deal a fresh coin (300 letter, 300 none) and return the p-value of a Welch t-test of this year's delays, letter against none.
 
 # %%
-from statsmodels.stats.multitest import multipletests
+def chosen(last):
+    """Column indexes of the 600 latest holders of each programme."""
+    return np.argsort(last, axis=1)[:, -CHOSEN:]
 
 
-def any_win(p):
+def before_after(last, this):
     # BEGIN SOLUTION
-    return float((p < U.ALPHA).any(axis=1).mean())
+    idx = chosen(last)
+    b, a = np.take_along_axis(last, idx, 1), np.take_along_axis(this, idx, 1)
+    return stats.ttest_rel(a, b, axis=1).pvalue, (b - a).mean(axis=1)
     # END SOLUTION
 
 
-def any_win_holm(p):
+def randomised(this, last, gen):
     # BEGIN SOLUTION
-    return float((p.min(axis=1) < U.ALPHA / p.shape[1]).mean())
+    a = np.take_along_axis(this, chosen(last), 1)
+    a = np.take_along_axis(a, gen.permuted(np.tile(np.arange(CHOSEN), (len(a), 1)), axis=1), 1)  # a fresh coin per programme
+    return stats.ttest_ind(a[:, : CHOSEN // 2], a[:, CHOSEN // 2 :], axis=1, equal_var=False).pvalue
     # END SOLUTION
 
 
 # %%
-p_metrics = aa_metrics(U.rng(62))
+last, this = delays(U.rng(62))
 try:
-    twenty = any_win(p_metrics)
-    twenty_holm = any_win_holm(p_metrics)
-    primary_only = float((p_metrics[:, 0] < U.ALPHA).mean())
+    p_ba, gain = before_after(last, this)
+    p_rand = randomised(this, last, U.rng(64))
+    rtm = [float((p_ba < U.ALPHA).mean()), float(gain.mean()), float((np.asarray(p_rand) < U.ALPHA).mean())]
 except NotImplementedError:
-    twenty, twenty_holm, primary_only = U.reference("d3_3", "metrics")
-U.keep("d3_3", "metrics", [twenty, twenty_holm, primary_only])
-print(f"twenty metrics, report any that is significant: {twenty:.1%} of A/A tests have a 'win' (1 − 0.95^20 = {1 - 0.95 ** 20:.1%})")
-print(f"twenty metrics with Holm's correction:           {twenty_holm:.1%}")
-print(f"one pre-registered primary metric:               {primary_only:.1%}")
-U.check(twenty > 0.55, "with twenty metrics, most A/A tests show at least one significant difference")
-example = int(np.flatnonzero((p_metrics < U.ALPHA).any(axis=1))[0])
-kept = multipletests(p_metrics[example], alpha=U.ALPHA, method="holm")[0]
-print(f"A/A test number {example + 1}: {(p_metrics[example] < U.ALPHA).sum()} of 20 metrics below 0.05 before the correction, {kept.sum()} after Holm (statsmodels)")
-U.check(twenty_holm < 0.05 + tol and primary_only < 0.05 + tol, "a correction, or a single pre-registered primary metric, brings the rate back to about 5%")
+    rtm = U.reference("d3_3", "rtm")
+U.keep("d3_3", "rtm", rtm)
+print(f"before and after, latest 10% only: {rtm[0]:.1%} of programmes 'work'; the chosen holders improve by {rtm[1]:.1f} days on average")
+print(f"the 600 chosen holders randomised, letter against none: {rtm[2]:.1%}")
+U.check(rtm[0] > 0.9 and rtm[1] > 2, "chosen for an extreme year, holders improve with no letter at all")
+U.check(rtm[2] < 0.05 + tol, "randomising within the chosen holders brings the rate back to about 5%")
 
 # %% [markdown]
-# **Look at.** Two honest ways out. Name one primary metric in advance and let it alone carry the decision: that is what the pre-registration does. Or, if several metrics must share the decision, correct for their number. Subgroups work the same way: six subgroups are six more chances.
+# **Look at.** Every programme "works", by about half the gap between the chosen holders and the average. That half is the share of last year's delay that was luck. The randomised comparison gives the letter no credit for it, because the holders without a letter improve just as much. Regression to the mean appears wherever units are chosen because they were extreme: the slowest branches, the worst month, the most late renewals.
 
 # %% [markdown]
 # ## 4 · Wrong unit: page views against applicants (5')
@@ -244,8 +251,8 @@ U.check(unit[1] < 0.05 + tol, "the applicant-level analysis keeps the rate at ab
 def false_win_table():
     # BEGIN SOLUTION
     return [["peeking: 28 daily looks, stop at the first p < 0.05", daily_peek, one_look],
-            ["many metrics: any of twenty", twenty, twenty_holm],
-            ["wrong unit: page views for applicants", unit[0], unit[1]]]
+            ["wrong unit: page views for applicants", unit[0], unit[1]],
+            ["regression to the mean: latest 10% before and after", rtm[0], rtm[2]]]
     # END SOLUTION
 
 
@@ -259,7 +266,7 @@ U.table(["trap", "false wins with the trap", "with the correct procedure"], [[t,
 U.check(len(rows) == 3 and all(x > 2 * y for _, x, y in rows), "each trap at least doubles the false-win rate; each correct procedure restores about 5%")
 
 # %% [markdown]
-# **Look at.** Each of these habits can be found in honest reports written by careful people. None of them requires a wrong formula, only a formula applied to a situation it was not built for. And they combine: a report that peeked at twenty metrics per page view is close to a machine for producing wins.
+# **Look at.** Each of these habits can be found in honest reports written by careful people. None of them requires a wrong formula, only a formula applied to a situation it was not built for. Many metrics are a fourth habit of the same family: DS-201 corrected thirty districts for it, and DS-302 does the same for scorecards of metrics.
 
 # %% [markdown]
 # ## ✱ Stretch · Four weekly looks
@@ -289,11 +296,11 @@ U.note(f"Measured over {REPS} A/A tests each: the false-win rate of three traps 
 #
 # 1. A team looks at its dashboard daily but changes nothing until the planned end. Is that peeking?
 #    <details><summary>Answer</summary>Looking is harmless. Acting on the look is the problem: stopping, extending, or switching metric because of what was seen.</details>
-# 2. A write-up says "we examined 14 metrics and two were significant". How many would you expect in an A/A test?
-#    <details><summary>Answer</summary>About 0.7 on average, and at least one in about half of all A/A tests. Two of 14 is weak evidence unless they were named in advance.</details>
+# 2. The ten branches with the longest waits last quarter got a new queue screen, and their waits fell by 12%. What would you ask for?
+#    <details><summary>Answer</summary>The waits of similar branches chosen the same way that did not get the screen, or better, the chosen branches split at random. Branches chosen for a bad quarter improve without any change.</details>
 # 3. Why does analysing page views give too small a standard error?
 #    <details><summary>Answer</summary>The formula assumes independent observations. Page views of one applicant share that applicant's habits, so they carry less information than the same number of independent rows.</details>
 #
 # ## Carry forward
 #
-# The table of step 5 is the evidence of the fifth course outcome. Lab 3.4 finds all three traps in one write-up.
+# The table of step 5 is the evidence of the fifth course outcome. Lab 3.4 finds peeking and the wrong unit in one write-up.

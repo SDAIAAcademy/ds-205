@@ -29,31 +29,31 @@
   <div class="kicker">The order of reading</div>
   <h2>Check the assignment before you look at the outcome</h2>
   <div class="flow">
-    <div class="step c-teal"><b>1 · Sample ratio</b>are the arms the size the coin should give?</div>
+    <div class="step c-teal"><b>1 · Counts</b>are the arms the size the coin gave?</div>
     <div class="arrow">→</div>
     <div class="step c-cyan"><b>2 · Balance</b>do the arms look alike on traits fixed before the test?</div>
     <div class="arrow">→</div>
-    <div class="step c-purple"><b>3 · Completeness</b>is every assigned unit there, with its outcome?</div>
+    <div class="step c-purple"><b>3 · Who is missing</b>is every assigned unit there, with its outcome?</div>
     <div class="arrow">→</div>
     <div class="step c-coral"><b>4 · The result</b>only now</div>
   </div>
-  <div class="callout tip mt"><b>Why this order.</b> Once you have seen a pleasing result, every check that threatens it looks like pedantry. The page promised the checks first; keep the promise.</div>
-  <aside class="notes"><p>This is item C10 of the checklist, written on Day 1. Experiment teams that run many tests report that a failed sample ratio is one of the most common signs of a broken test. Source: Fabijan and others (2019).</p></aside>
+  <div class="callout tip mt"><b>Why this order.</b> After a pleasing result, every check that threatens it looks like pedantry.</div>
+  <aside class="notes"><p>This is item C10 of the checklist, written on Day 1. Once you have seen a pleasing result, every check that threatens it looks like pedantry; the page promised the checks first, so keep the promise. Experiment teams that run many tests report that unequal arms are one of the most common signs of a broken test. Source: Fabijan and others (2019).</p></aside>
 </section>
 
-<section class="slide" id="sample-ratio-check" data-lo="LO4" data-label="The ratio check">
+<section class="slide" id="sample-ratio-check" data-lo="LO4" data-label="The counts">
   <div class="kicker">Lab 3.1, step 1 · the platform's export</div>
   <h2>49.05% in the reminder arm is not what a fair coin gives</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">30,054</div><div class="lbl">rows in the control arm of the export</div></div>
     <div class="stat"><div class="big">28,932</div><div class="lbl">rows in the reminder arm</div></div>
-    <div class="stat"><div class="big">0.000004</div><div class="lbl">p-value of a chi-square test against 50/50; the page set the line at 0.001</div></div>
+    <div class="stat"><div class="big">0.000004</div><div class="lbl">p-value against 50/50; the page set the line at 0.001</div></div>
   </div>
   <ul class="bullets mt">
-    <li>A gap of one point looks harmless. With 59,000 rows a fair coin produces it about four times in a million.</li>
-    <li>A failed check means: do not read the result until the cause is found.</li>
+    <li>With 59,000 rows, a fair coin lands this far from 50% about four times in a million.</li>
+    <li>Something other than the coin decided who is in the export.</li>
   </ul>
-  <aside class="notes"><p>The check is called a sample ratio mismatch test. In code: stats.chisquare of the two counts, which tests against equal counts. The line of 0.001 is stricter than 0.05 on purpose: the check runs on every test, and with a healthy assignment it fails about once in a thousand, as the stretch of lab 3.1 shows (0.08% over 20,000 simulated assignments).</p></aside>
+  <aside class="notes"><p>The check on the page is a chi-square test of the two counts against 50/50 (stats.chisquare). The line of 0.001 is stricter than 0.05 on purpose: a healthy assignment fails it about once in a thousand. DS-302 makes this count check, there called the sample ratio mismatch test, an automatic gate on every online test, with the causes that apps and platforms add. Here it is only the first symptom; the session is about who is missing and what to analyse.</p></aside>
 </section>
 
 <section class="slide" id="balance-names-a-suspect" data-lo="LO4" data-label="Balance">
@@ -81,67 +81,80 @@
     <tr><td>E-mail</td><td>4</td><td>1,345</td><td>1,347</td><td>50.0%</td></tr>
     <tr><td>Text message</td><td>1 to 4</td><td>25,534</td><td>25,454</td><td>49.9%</td></tr>
   </table>
-  <div class="callout warn mt"><b>What happened.</b> In week 1 the reminder job failed for e-mail. The export lists a notice only when its arm's messages completed, so those holders vanished from it.</div>
-  <aside class="notes"><p>The way to find a fault: split the ratio by everything you have, channel, week, permit type, until one cell stands out. In real work the explanation comes from the platform's engineers; the analyst's part is to bring them the cell. These holders received the standard notice and no reminder.</p></aside>
+  <div class="callout warn mt"><b>What happened.</b> In week 1 the reminder job failed for e-mail. Those holders vanished from the export.</div>
+  <aside class="notes"><p>The way to find a fault: split the ratio by everything you have, channel, week, permit type, until one cell stands out. In real work the explanation comes from the platform's engineers; the analyst's part is to bring them the cell. These holders received the standard notice and no reminder. The export lists a notice only when its arm's messages completed, which is why they vanished.</p></aside>
 </section>
 
-<section class="slide" id="coin-was-fair" data-lo="LO4" data-label="The assignment was sound">
+<section class="slide" id="differential-dropout" data-lo="LO4" data-label="Differential dropout">
   <div class="kicker">Lab 3.1, step 4</div>
-  <h2>The coin was fair. The export broke afterwards</h2>
+  <h2>The coin was fair; one arm then lost a different kind of holder</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>The assignment was recorded before any message went out: 30,054 and 29,946 holders. Ratio check: p = 0.66.</li>
-      <li>1,014 holders are missing from the export. All are reminder-arm e-mail holders of week 1.</li>
-      <li>They are not a typical handful: 49.6% of them renewed on time, against 63.5% of all holders.</li>
+      <li>The assignment record is sound: 30,054 and 29,946 holders.</li>
+      <li>1,014 holders are missing from the export, all reminder-arm e-mail holders of week 1.</li>
+      <li>49.6% of them renewed on time, against 63.5% of all holders.</li>
     </ul>
-    <div class="card c-coral"><h4>Attrition</h4><p class="small mb0">Units that drop out of one arm after assignment. When the ones that drop differ from the rest, the arms stop being comparable, and the coin's work is undone.</p></div>
+    <div class="card c-coral"><h4>Differential dropout</h4><p class="small mb0">Units lost after assignment from one arm, and unlike the rest. The arms stop being comparable.</p></div>
   </div>
-  <aside class="notes"><p>Two different failures produce a bad ratio: a faulty assignment and a loss after assignment. An assignment log written before the test is what tells them apart, which is why the pre-registration asks for a seeded, recorded coin. E-mail holders renew on time less often in general, so removing them from one arm flatters that arm.</p></aside>
+  <aside class="notes"><p>Two different failures produce unequal arms: a faulty assignment and a loss after assignment. An assignment log written before the test tells them apart, which is why the pre-registration asks for a seeded, recorded coin. E-mail holders renew on time less often in general, so removing them from one arm flatters that arm. Dropout at random costs only precision: the stretch of lab 3.1 removes 1,014 reminder-arm holders at random 200 times and the effect stays at +2.17 on average. Dropout tied to the outcome adds bias. The same trap appears when one arm loses more people to follow-up, for example in a survey sent after a programme.</p></aside>
 </section>
 
 <section class="slide" id="what-the-fault-would-claim" data-lo="LO4" data-label="The cost of the fault">
   <div class="kicker">Lab 3.1, step 5</div>
-  <h2>The faulty export adds half a point to the reminder's credit</h2>
+  <h2>Dropping the unreached adds half a point to the reminder's credit</h2>
   <div class="cols cols-3">
     <div class="stat"><div class="big">+2.69</div><div class="lbl">points: the effect computed from the export</div></div>
     <div class="stat"><div class="big">+2.17</div><div class="lbl">points: the effect as assigned, on all 60,000 holders</div></div>
     <div class="stat"><div class="big">+0.53</div><div class="lbl">points of bias from 1,014 missing rows</div></div>
   </div>
-  <div class="callout tip mt"><b>What to analyse.</b> Everyone the coin was tossed for, in the arm it chose, including the 1,014 the reminder never reached. That is "as assigned" on the page.</div>
-  <aside class="notes"><p>With a minimum effect of 2 points, half a point of bias is the difference between a comfortable result and a borderline one. Analysis as assigned estimates the effect of deciding to send reminders through this platform, failures included. That is the decision the director faces. Dropping the unreached holders is what the export did by accident.</p></aside>
+  <div class="callout warn mt"><b>The export did by accident what a per-protocol analysis does on purpose:</b> it kept only the holders the reminder reached.</div>
+  <aside class="notes"><p>With a minimum effect of 2 points, half a point of bias is the difference between a comfortable result and a borderline one. A per-protocol analysis keeps only the units that received what their arm promised. It looks cleaner and it is biased whenever the ones dropped differ from the rest.</p></aside>
+</section>
+
+<section class="slide" id="intention-to-treat" data-lo="LO4" data-label="As assigned">
+  <div class="kicker">Lab 3.1, step 5 · partial take-up</div>
+  <h2>Analyse as assigned; divide by take-up only for those reached</h2>
+  <table class="t">
+    <tr><th>Analysis</th><th>Effect, points</th><th>What it estimates</th></tr>
+    <tr><td><b>As assigned (intention to treat)</b>: all 60,000</td><td><b>+2.17</b></td><td>The effect of deciding to send reminders, failures included</td></tr>
+    <tr><td>As assigned ÷ take-up of 96.6%</td><td>+2.24</td><td>The effect on holders reached, if the reminder changes nothing for the others</td></tr>
+    <tr><td>Per protocol: the unreached dropped</td><td>+2.69</td><td>No clear quantity: the arms now hold different holders</td></tr>
+  </table>
+  <div class="callout tip mt"><b>Partial take-up dilutes the effect. Dropping people biases it.</b></div>
+  <aside class="notes"><p>Solution run of lab 3.1. Intention to treat answers the director's question: what happens if the office decides to send reminders through this platform, with its failures. Take-up is the share of the arm that received the change: 28,932 of 29,946, or 96.6%. Dividing by it rescales the diluted effect to the holders reached, 2.17 / 0.966 = 2.24, and it rests on one assumption: the reminder does nothing for a holder it never reached. That holds here. For a training offer that 60% attend, an as-assigned effect of 3 points becomes 5 points for attenders, under the same assumption. DS-406 builds whole designs on this idea when nobody can be forced to use a service.</p></aside>
 </section>
 
 <section class="slide" id="after-a-failed-check" data-lo="LO4" data-label="After a failed check">
   <div class="kicker">What to do</div>
-  <h2>A failed ratio check stops the reading, not necessarily the test</h2>
+  <h2>When units are missing, stop reading until you know who and why</h2>
   <ul class="bullets">
-    <li><b>Stop reading results.</b> Nothing computed from a broken comparison is worth quoting.</li>
+    <li><b>Stop reading results.</b></li>
     <li><b>Find the cell.</b> Split by segment and by time until the loss is located.</li>
     <li><b>Go back to the assignment record.</b> If it is sound and outcomes exist for everyone, analyse as assigned.</li>
-    <li><b>If the assignment itself was faulty,</b> or outcomes are missing for the lost units, the test cannot be repaired. Fix the cause and run it again.</li>
-    <li><b>Write it in the result note,</b> whichever it was.</li>
+    <li><b>If the assignment was faulty,</b> or outcomes are missing, fix the cause and run the test again.</li>
+    <li><b>Write it in the result note.</b></li>
   </ul>
-  <aside class="notes"><p>Here the second branch applies: the assignment record is sound and the permit register has an outcome for every holder. Also worth a sentence: a passing ratio check does not prove a sound test. Equal counts can hide a swap of who is in which arm, or outcomes recorded differently by arm. The check catches one family of faults.</p></aside>
+  <aside class="notes"><p>Here the third bullet applies: the assignment record is sound and the permit register has an outcome for every holder. A passing count check does not prove a sound test either. Equal counts can hide a swap of who is in which arm, or outcomes recorded differently by arm. Look at who is missing, not only how many.</p></aside>
 </section>
 
-<section class="slide" id="check-failed-ratio" data-lo="LO4">
+<section class="slide" id="check-as-assigned" data-lo="LO4">
   <div class="kicker">Checkpoint</div>
-  <h2>The ratio check has failed. What now?</h2>
+  <h2>Which estimate answers the director?</h2>
   <div class="quiz" data-type="single" data-lo="LO4">
-    <p class="lead">A form test planned a 50/50 split. The log shows 10,480 applicants on the old form and 9,720 on the new one (p below 0.0001). The new form shows a higher completion rate. What do you do first?</p>
+    <p class="lead">A training was offered at random to 400 of 800 counter staff; 240 attended. Error rate after 3 months: 10.0% not offered, 8.0% offered, 6.5% among attenders. The director asks what the decision to offer it does.</p>
     <div class="opts">
-      <div class="opt" data-why="Reads the result of a comparison that is known to be broken">Report the higher completion rate, with a note that the arms were unequal</div>
-      <div class="opt" data-why="Forces equal counts without knowing which units are missing: the arms stay incomparable">Delete 760 applicants at random from the old form's arm</div>
-      <div class="opt" data-why="Assumes the missing applicants are a random handful, which is the thing in doubt">Reweight the new form's arm so that both arms count the same</div>
-      <div class="opt" data-ok>Find which applicants are missing from the new form's arm, and why</div>
+      <div class="opt" data-ok>2.0 points fewer errors: offered against not offered, everyone as assigned</div>
+      <div class="opt" data-why="Answers another question: the effect on attenders, not of the decision to offer">3.3 points fewer: the 2.0 points divided by the 60% who attended</div>
+      <div class="opt" data-why="Compares staff who chose to attend with the other arm, so who chose is mixed into the effect">3.5 points fewer: attenders against the staff not offered</div>
+      <div class="opt" data-why="Compares two self-selected groups inside one arm, which randomisation never made alike">3.75 points fewer: attenders against offered staff who stayed away</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> Unequal counts mean that something other than the coin decided who is in the data. Until you know what, no comparison can be trusted.</div>
+    <div class="callout tip why"><b>Why.</b> The decision is the offer, so compare the arms as assigned. Dividing by take-up answers a question about attenders.</div>
   </div>
-  <aside class="notes"><p>Answer: D. The numbers are invented for the question, but the situation returns in session 4: in the write-up of the form test, applicants on old mobile browsers are missing from the redesigned arm, and the author "put it down to chance".</p></aside>
+  <aside class="notes"><p>Answer: A. Offered staff who stayed away had an error rate of (8.0 - 0.6 × 6.5) / 0.4 = 10.25%, higher than the not-offered arm: those who skip training differ. Option B is the right number for a different question, under the assumption that the offer does nothing for those who skip it.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-3-1" data-auto="lab" data-lab="3.1">
-  <aside class="notes"><p>The tutor instruction may hint on the dataframe code; the decision in step 5 is the participant's. Both files are supplied and nothing from Days 1 and 2 is needed. Let the room find the empty cell by themselves in step 3: split by channel first, then by week. Expected: p = 3.8e-06 on the export, 0.66 as assigned; 1,014 missing rows; +2.69 against +2.17 points.</p></aside>
+  <aside class="notes"><p>The tutor instruction may hint on the dataframe code; the decision in step 5 is the participant's. Both files are supplied and nothing from Days 1 and 2 is needed. Let the room find the empty cell by themselves in step 3: split by channel first, then by week. In step 5 ask which of the three numbers the director needs before anyone computes them. Expected: p = 3.8e-06 on the export, 0.66 as assigned; 1,014 missing rows, 49.6% on time against 63.5%; +2.69 from the export, +2.17 as assigned, +2.24 per holder reached at a take-up of 96.6%.</p></aside>
 </section>
 
 <!-- ======================= SESSION 2 ======================= -->
@@ -197,9 +210,8 @@
       <div class="caption">The effect as assigned, and what the faulty export would have shown.</div>
     </div>
     <ul class="bullets">
-      <li><b>Is there an effect?</b> Yes. Zero is far outside the interval; p is below one in a million.</li>
-      <li><b>Is it at least 2 points?</b> The estimate says just. The interval says: between 1.4 and 2.9.</li>
-      <li>The interval <b>straddles</b> the minimum effect.</li>
+      <li><b>Is there an effect?</b> Yes: zero is far outside the interval.</li>
+      <li><b>Is it at least 2 points?</b> Not settled: the interval runs from 1.4 to 2.9.</li>
     </ul>
   </div>
   <aside class="notes"><p>DS-201 called these statistical and practical significance. A tiny p-value tells the director nothing about the second question, and the second question is the one on her page. Note what the export's interval would have suggested: a result comfortably around 2.7.</p></aside>
@@ -215,7 +227,7 @@
     <tr><td>Above zero, wholly below the minimum</td><td>There is a gain, and it is too small to act on.</td></tr>
     <tr><td>Containing zero</td><td>The data are consistent with no effect, and with effects up to the upper limit. Say which.</td></tr>
   </table>
-  <div class="callout warn mt"><b>What goes wrong.</b> All four are reported as "significant" or "not significant", which merges the first three and misdescribes the fourth.</div>
+  <div class="callout warn mt"><b>What goes wrong.</b> "Significant" or "not significant" merges the first three rows and misdescribes the fourth.</div>
   <aside class="notes"><p>The reminder test is in the second row. The fourth row matters as much: "not significant" with an interval from minus 0.5 to plus 3 does not mean "no effect"; it means the test could not tell, and the upper limit says how large an effect is still possible.</p></aside>
 </section>
 
@@ -231,8 +243,8 @@
     <tr><td>On-time renewal, resident holders</td><td>+2.65 points</td><td>+1.68 to +3.62</td></tr>
     <tr><td>Counter visits (secondary)</td><td>−1.79 points</td><td>−2.34 to −1.24</td><td>none</td></tr>
   </table>
-  <div class="callout note mt"><b>"No harm found" is weaker than "harm above the threshold ruled out".</b> Here the upper limit for complaints is below the threshold, so the stronger sentence holds.</div>
-  <aside class="notes"><p>The e-mail row deserves a minute: almost no effect, with a wide interval. No harm, so the guardrail holds. But a quarter of the e-mail holders in the reminder arm never got the reminder, which dilutes that row. It is a reason to ask the platform team for a clean e-mail run, not a finding that e-mail reminders do not work.</p></aside>
+  <div class="callout note mt"><b>"No harm found" is weaker than "harm above the threshold ruled out".</b> Here the stronger sentence holds.</div>
+  <aside class="notes"><p>The upper limit for complaints, +0.30, is below the threshold of +0.50, so harm above the threshold is ruled out. The e-mail row deserves a minute: almost no effect, with a wide interval. No harm, so the guardrail holds. But a quarter of the e-mail holders in the reminder arm never got the reminder, which dilutes that row. It is a reason to ask the platform team for a clean e-mail run, not a finding that e-mail reminders do not work.</p></aside>
 </section>
 
 <section class="slide" id="subgroups-with-care" data-lo="LO4" data-label="Subgroups">
@@ -246,13 +258,12 @@
       <tr><td><b>Difference</b></td><td><b>+1.00</b></td><td><b>−0.91 to +2.91</b></td></tr>
     </table>
     <ul class="bullets">
-      <li>The smaller subgroup has the wider interval.</li>
-      <li>The difference between the two could be zero, or nearly 3 points.</li>
-      <li>Report it as a hypothesis for the next test, not as a finding of this one.</li>
+      <li>The difference could be zero, or nearly 3 points.</li>
+      <li>Report it as a hypothesis for the next test, not a finding.</li>
     </ul>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> "It works for holders who were late before." Six subgroups are six more chances of a striking number.</div>
-  <aside class="notes"><p>The rule from DS-201 day 3 applies: "significant in one group and not in the other" is not evidence that the groups differ. The trainer knows something the participants do not: the generator did give late holders a larger true effect. The test cannot show it with this many holders. That is the honest state of knowledge after one test.</p></aside>
+  <div class="callout warn mt"><b>What goes wrong.</b> "It works for holders who were late before."</div>
+  <aside class="notes"><p>The smaller subgroup has the wider interval. Six subgroups are six more chances of a striking number; DS-302 treats subgroups found after the fact in depth. The rule from DS-201 day 3 applies: "significant in one group and not in the other" is not evidence that the groups differ. The trainer knows something the participants do not: the generator did give late holders a larger true effect. The test cannot show it with this many holders. That is the honest state of knowledge after one test.</p></aside>
 </section>
 
 <section class="slide" id="result-in-two-sentences" data-lo="LO4" data-label="Two sentences">
@@ -262,9 +273,8 @@
     <div class="card c-teal"><h4>The two sentences</h4><p class="small mb0">"The reminder raised on-time renewal by 2.2 points, and the data are consistent with a gain between 1.4 and 2.9 points. The estimate meets the minimum effect of 2 points, though the gain may be somewhat smaller, and no guardrail was crossed, so the evidence supports adopting the reminder."</p></div>
     <ul class="bullets">
       <li>Estimate and interval first, in points.</li>
-      <li>Then the reading against the minimum effect and the guardrails.</li>
-      <li>Then what the pre-registered decision rule gives.</li>
-      <li>The checks, the fault in the export and the subgroup follow underneath.</li>
+      <li>Then the minimum effect, the guardrails and the decision rule.</li>
+      <li>The checks and the subgroup follow underneath.</li>
     </ul>
   </div>
   <aside class="notes"><p>The page's rule was: adopt if the reminder raises on-time renewal by at least 2 points and no guardrail is crossed. The estimate clears it narrowly, and an honest note says so. If the room objects that the interval straddles 2, agree that it does: the rule on the page reads the estimate, because 2 points is the break-even of the cost table, so an estimate above it is an expected saving. A page that wanted the lower limit above 2 would have had to say so, and would have needed several times the holders. For the trainer only: the generator's true effect as assigned is 2.8 points, so this test's estimate is a slightly unlucky draw, about 1.6 standard errors low, and its interval contains the truth. Say it after the lab: one test is one draw.</p></aside>
@@ -293,19 +303,19 @@
 <!-- ======================= SESSION 3 ======================= -->
 <section class="slide section" id="s3" data-auto="section" data-session="3"></section>
 
-<section class="slide" id="aa-tests" data-lo="LO5" data-label="A/A tests">
+<section class="slide" id="aa-tests" data-lo="LO5" data-label="No true effect">
   <div class="kicker">The measuring instrument of this session</div>
-  <h2>In an A/A test nothing differs, so every win is false</h2>
+  <h2>In a world with no effect, every win is false</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>Both arms get the same thing. The true effect is zero by construction.</li>
-      <li>Run 1,000 of them and count the "significant" ones.</li>
-      <li>With one planned analysis of one metric at the right unit: <b>5.5%</b> of 1,000.</li>
+      <li>Both arms get the same thing: the true effect is zero.</li>
+      <li>Simulate 1,000 such tests and count the "significant" ones.</li>
+      <li>One planned analysis of one metric at the right unit: <b>5.5%</b>.</li>
       <li>That is the 5% you agreed to. Anything above it was added by a habit.</li>
     </ul>
-    <div class="card c-teal"><h4>Three habits, three counts</h4><p class="small mb0">Looking every day. Looking at twenty metrics. Counting page views in place of applicants. Each feels harmless, and each can be found in reports written by careful people.</p></div>
+    <div class="card c-teal"><h4>Three habits, three counts</h4><p class="small mb0">Looking every day. Counting page views for applicants. Judging a letter by the holders chosen because they were the latest.</p></div>
   </div>
-  <aside class="notes"><p>Solution run of lab 3.3: 1,000 simulated A/A tests of 28 days with 1,070 holders per arm per day. Teams also run real A/A tests on their platform before trusting it: if the platform itself declares wins at more than 5%, something in the pipeline is wrong. DS-302 returns to that.</p></aside>
+  <aside class="notes"><p>Solution run of lab 3.3: 1,000 simulated tests of 28 days with 1,070 holders per arm per day. Each habit can be found in reports written by careful people. A test in which both arms get the same thing is called an A/A test; teams also run real ones on their platform before trusting it, which DS-302 covers.</p></aside>
 </section>
 
 <section class="slide" id="peeking" data-lo="LO5" data-label="Peeking">
@@ -362,26 +372,25 @@
     <div class="stat"><div class="big">5.5%</div><div class="lbl">false wins: one look, on day 28</div></div>
   </div>
   <ul class="bullets mt">
-    <li>A test stopped early on a false win also reports a large "effect": only large swings cross the line with little data.</li>
-    <li>Planned interim looks are possible with methods that spend the 5% across the looks. They are the subject of DS-302.</li>
+    <li>A test stopped early on a false win also reports a large "effect".</li>
+    <li>Planned interim looks need methods that spend the 5% across them: DS-302.</li>
   </ul>
   <aside class="notes"><p>The weekly figure is the stretch of lab 3.3. The safety look of the reminder test on day 14 read the guardrails only and could stop the test for harm, never for success; that asymmetry is why it does not inflate false wins of the primary metric.</p></aside>
 </section>
 
-<section class="slide" id="twenty-metrics" data-lo="LO5" data-label="Many metrics">
-  <div class="kicker">Lab 3.3, step 3</div>
-  <h2>With twenty metrics, most tests of nothing show a "significant" one</h2>
+<section class="slide" id="regression-to-the-mean" data-lo="LO5" data-label="Regression to the mean">
+  <div class="kicker">Lab 3.3, step 3 · a letter that does nothing</div>
+  <h2>The latest holders improve without any letter</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">64.1%</div><div class="lbl">of A/A tests have at least one of twenty metrics below 0.05</div></div>
-    <div class="stat"><div class="big">5.5%</div><div class="lbl">after Holm's correction for twenty</div></div>
-    <div class="stat"><div class="big">5.5%</div><div class="lbl">with one pre-registered primary metric</div></div>
+    <div class="stat"><div class="big">100%</div><div class="lbl">of programmes "work": the latest 10%, this year against last year</div></div>
+    <div class="stat"><div class="big">5.0</div><div class="lbl">days earlier on average, with no effect at all</div></div>
+    <div class="stat"><div class="big">4.6%</div><div class="lbl">"work" when the chosen holders are split at random</div></div>
   </div>
   <ul class="bullets mt">
-    <li>The chance that none of twenty unrelated metrics crosses is 0.95 to the power 20: 36%.</li>
-    <li>Two honest ways out: one primary metric named in advance, or a correction for the number examined.</li>
-    <li>Subgroups count the same way.</li>
+    <li>A delay is a lasting habit plus a year's luck. The latest holders had bad luck last year.</li>
+    <li>This year their luck is ordinary, so they move back towards the mean.</li>
   </ul>
-  <aside class="notes"><p>DS-201 lab 3.4 met this with thirty districts and taught Holm and Benjamini-Hochberg. Nothing new is taught here; the correction is applied and the family error measured. The pre-registration's answer is the simpler one: a single primary metric carries the decision.</p></aside>
+  <aside class="notes"><p>Each simulated programme has 6,000 holders whose delay is a habit plus luck of the same size, so about half of last year's extreme is luck and half of the gap returns. The before-and-after test is a paired t-test on the 600 chosen holders; the correct procedure splits the same 600 at random, letter against none, and compares this year's delays. The holders without a letter improve just as much, so the letter gets no credit for it.</p></aside>
 </section>
 
 <section class="slide" id="wrong-unit-of-analysis" data-lo="LO5" data-label="Wrong unit">
@@ -404,42 +413,45 @@
   <table class="t">
     <tr><th>Trap</th><th>False wins with the trap</th><th>With the correct procedure</th></tr>
     <tr><td>Peeking: 28 daily looks, stop at the first p below 0.05</td><td>27.8%</td><td>5.5% (one look at the planned end)</td></tr>
-    <tr><td>Many metrics: any of twenty</td><td>64.1%</td><td>5.5% (Holm, or one primary metric)</td></tr>
     <tr><td>Wrong unit: page views for applicants</td><td>34.0%</td><td>5.8% (analyse applicants)</td></tr>
+    <tr><td>Regression to the mean: the latest 10%, before and after</td><td>100%</td><td>4.6% (randomise the chosen holders)</td></tr>
   </table>
-  <div class="callout warn mt"><b>They combine.</b> A report that peeked at many metrics per page view is close to a machine for producing wins. None of the three needs a wrong formula.</div>
-  <aside class="notes"><p>This table is the evidence of the fifth outcome. Each rate is a count over 1,000 A/A tests, with an error of about 1.4 points near 5% and about 3 points near 50%. Ask the room which of the three they have seen at work.</p></aside>
+  <div class="callout warn mt"><b>None of the three needs a wrong formula.</b> Many metrics are a fourth habit of the same family: DS-201 corrects for it.</div>
+  <aside class="notes"><p>This table is the evidence of the fifth outcome. Each rate is a count over 1,000 simulated tests, with an error of about 1.4 points near 5% and about 3 points near 50%. Ask the room which of the three they have seen at work. Twenty metrics tested at 5% give at least one false win in 64% of tests (1 - 0.95 to the power 20); DS-201 taught the corrections, and DS-302 applies them to scorecards of many metrics.</p></aside>
 </section>
 
-<section class="slide" id="novelty-and-attrition" data-lo="LO5 LO6" data-label="Two more traps">
-  <div class="kicker">Two traps that no A/A test shows</div>
-  <h2>Novelty fades and attrition unbalances, even when the analysis is right</h2>
+<section class="slide" id="where-regression-hides" data-lo="LO5 LO6" data-label="Where it hides">
+  <div class="kicker">Regression to the mean at work</div>
+  <h2>Whenever the worst are chosen, they improve on their own</h2>
   <div class="cols cols-2">
-    <div class="card c-purple"><h4>Novelty</h4><p class="small mb0">A first-week reaction to anything new, which can fade. A test of eight days measures the reaction at its peak. Look for the effect by week, and distrust short tests of visible changes.</p></div>
-    <div class="card c-coral"><h4>Attrition</h4><p class="small mb0">Units that drop out of one arm after assignment: a reminder that never arrived, a form that crashed on some devices. The remaining arms differ in who is left. Look at the sample ratio and at who is missing.</p></div>
+    <ul class="bullets">
+      <li>The ten slowest branches get a new queue screen.</li>
+      <li>The month with the most complaints is followed by a "successful" campaign.</li>
+      <li>The weakest applicants get coaching and then score higher.</li>
+    </ul>
+    <div class="card c-purple"><h4>The cure</h4><p class="small mb0">Choose the units as before, then split them at random. Or compare with similar units chosen the same way and left alone.</p></div>
   </div>
-  <div class="callout note mt"><b>Both change the true comparison,</b> not the false-win rate. They are found by reading the design and the checks, which is the next session.</div>
-  <aside class="notes"><p>The catalogue of flaws used in lab 3.4 has ten entries; these two are among the seven seeded in the write-up, as "short run" and "ratio mismatch". Measuring novelty decay properly is in DS-302.</p></aside>
+  <aside class="notes"><p>The size of the return depends on how much of the extreme was luck: the less reliable the measure, the larger the false gain. The same effect makes the best performers look worse the next year. A short test can also catch the first reaction to something new at its peak; DS-302 measures how such novelty fades. Units lost from one arm after assignment were this morning's topic.</p></aside>
 </section>
 
 <section class="slide" id="check-which-trap" data-lo="LO5">
   <div class="kicker">Checkpoint</div>
   <h2>Which habit produced this win?</h2>
   <div class="quiz" data-type="single" data-lo="LO5">
-    <p class="lead">A team planned a 4-week test of a new queue screen in 30 branches with one primary metric. They analysed it once, at the end, and report: "average wait fell, p = 0.01, n = 41,000 visits". Which trap should you check first?</p>
+    <p class="lead">The office wrote to the 500 holders with the longest delays last year. This year their delay fell from 21 to 13 days, p below 0.001. One metric, one planned analysis, per holder. Which trap do you check first?</p>
     <div class="opts">
-      <div class="opt" data-why="The team looked once, at the planned end">Peeking</div>
-      <div class="opt" data-why="One primary metric was named in advance and reported">Many metrics</div>
-      <div class="opt" data-ok>Wrong unit of analysis</div>
-      <div class="opt" data-why="Four weeks is a full cycle; novelty is possible but is not what the reported n points to">Novelty</div>
+      <div class="opt" data-why="There was one planned analysis at the end">Peeking</div>
+      <div class="opt" data-why="Holders were chosen, written to and analysed one by one">Wrong unit of analysis</div>
+      <div class="opt" data-ok>Regression to the mean</div>
+      <div class="opt" data-why="One metric was named in advance and reported">Many metrics</div>
     </div>
-    <div class="callout tip why"><b>Why.</b> Branches were randomised and visits were counted. The test has 30 units, and "n = 41,000" is the sign that they were not the ones analysed.</div>
+    <div class="callout tip why"><b>Why.</b> Holders chosen for a bad year improve with no letter. Only similar holders chosen the same way, without the letter, show its effect.</div>
   </div>
-  <aside class="notes"><p>Answer: C. A reported n that is the number of rows, when the design randomised something larger, is the quickest tell in any write-up. Ask what the analysis should have been: one average per branch, 15 against 15.</p></aside>
+  <aside class="notes"><p>Answer: C. Ask what the office should have done: choose the 500 as before, then send the letter to 250 chosen at random and compare this year's delays of the two halves. A reported n that is the number of rows when something larger was randomised is the quickest tell of the wrong unit; that trap returns in lab 3.4.</p></aside>
 </section>
 
 <section class="slide lab" id="lab-3-3" data-auto="lab" data-lab="3.3">
-  <aside class="notes"><p>The tutor instruction may hint; it never writes the simulation. Steps 1 to 3 simulate their own data and step 4 reads the form log; nothing from another lab is needed. Each step runs 1,000 A/A tests in a few seconds. Expected: 5.5%, 27.8%, 64.1% with 5.5% after Holm, 34.0% against 5.8%. The table of step 5 is the evidence of the fifth outcome.</p></aside>
+  <aside class="notes"><p>The tutor instruction may hint; it never writes the simulation. Steps 1 to 3 simulate their own data and step 4 reads the form log; nothing from another lab is needed. Each step runs 1,000 A/A tests in a few seconds. Expected: 5.5%, 27.8%, 100% against 4.6% for the latest holders (5.0 days of false gain), 34.0% against 5.8%. The table of step 5 is the evidence of the fifth outcome.</p></aside>
 </section>
 
 <!-- ======================= SESSION 4 ======================= -->
@@ -449,16 +461,16 @@
   <div class="kicker">Reading someone else's result</div>
   <h2>Review in a fixed order: design, checks, analysis, claim</h2>
   <div class="flow">
-    <div class="step c-teal"><b>1 · Design</b>what did the page promise: unit, primary metric, size, stop rule?</div>
+    <div class="step c-teal"><b>1 · Design</b>what did the page promise?</div>
     <div class="arrow">→</div>
-    <div class="step c-cyan"><b>2 · Checks</b>did the arms survive: ratio, balance, missing units?</div>
+    <div class="step c-cyan"><b>2 · Checks</b>did the arms survive: counts, balance, missing units?</div>
     <div class="arrow">→</div>
-    <div class="step c-purple"><b>3 · Analysis</b>was the promised analysis run, at the unit that was randomised, once?</div>
+    <div class="step c-purple"><b>3 · Analysis</b>the promised analysis, at the randomised unit, once?</div>
     <div class="arrow">→</div>
-    <div class="step c-coral"><b>4 · Claim</b>does the recommendation follow, for the units and the period tested?</div>
+    <div class="step c-coral"><b>4 · Claim</b>does it follow, for the units and period tested?</div>
   </div>
-  <div class="callout tip mt"><b>Read the result last.</b> A reviewer who starts with the headline spends the rest of the page defending or attacking it.</div>
-  <aside class="notes"><p>The order is the checklist of Day 1 read backwards; it is printed at the foot of checklist.md. It is also the order of today's sessions. Reviewing is the sixth outcome and a fifth of the capstone mark.</p></aside>
+  <div class="callout tip mt"><b>Read the result last.</b> Start with the headline and you spend the page defending or attacking it.</div>
+  <aside class="notes"><p>The design step asks what the page promised: unit, primary metric, size and stop rule. The order is the checklist of Day 1 read backwards; it is printed at the foot of checklist.md. It is also the order of today's sessions. Reviewing is the sixth outcome and a fifth of the capstone mark.</p></aside>
 </section>
 
 <section class="slide" id="the-write-up" data-lo="LO6" data-label="The write-up">
@@ -466,7 +478,7 @@
   <h2>"The redesigned form works. Roll it out to every form."</h2>
   <div class="cols cols-2">
     <div class="card c-teal"><h4>What was planned</h4><p class="small mb0">Primary metric: the share of applicants who complete the application. Minimum effect: 3 points. Unit: the applicant. A run of 28 days with one analysis at the end.</p></div>
-    <div class="card c-coral"><h4>What the write-up reports</h4><p class="small mb0">"We watched the dashboard every morning. On day 8 the difference in validation errors was clearly significant, so we stopped." Errors per page view fell from 13.0% to 12.0%, "highly significant" with 53,514 page views. Completion 58.5% against 59.3%, p = 0.54. "We examined 14 metrics." "The redesigned form logged fewer applicants. We put this down to chance."</p></div>
+    <div class="card c-coral"><h4>What the write-up reports</h4><p class="small mb0">"We watched the dashboard every morning; on day 8 validation errors were clearly significant, so we stopped." Errors per page view 13.0% against 12.0% over 53,514 page views. Completion 58.5% against 59.3%, p = 0.54. "We examined 14 metrics." "Fewer applicants on the redesign: chance."</p></div>
   </div>
   <aside class="notes"><p>The author is an analyst of the digital services team, a colleague, writing in good faith to the digital services lead. Give the room three minutes to read the full text in the lab before discussing. Ask how many flaws they can name from this slide alone; most rooms find four.</p></aside>
 </section>
@@ -484,7 +496,7 @@
     <tr><td>Short run</td><td>8 days of a planned 28: one weekend, no month-end</td></tr>
     <tr><td>Overclaim</td><td>"Proven"; all forms; 9,000 more applications a year</td></tr>
   </table>
-  <div class="callout note mt"><b>And three it does not have:</b> a control arm exists, a seeded coin assigned, both arms were measured alike. A review that cries wolf loses its reader.</div>
+  <div class="callout note mt"><b>And three it does not have:</b> a control arm, a seeded coin, arms measured alike. A review that cries wolf loses its reader.</div>
   <aside class="notes"><p>The lab's catalogue lists ten kinds of flaw, seven present and three absent; the mark asks for at least six of seven with at most one false alarm. The absent three matter: a reviewer who lists everything in the catalogue has not read the write-up.</p></aside>
 </section>
 
@@ -503,12 +515,12 @@
   <div class="kicker">Lab 3.4, step 3</div>
   <h2>The memo goes from each flaw to its consequence to a decision</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>1 · Flaw and consequence</h4><p class="small mb0">Not "the unit is wrong" but "counted per applicant, the difference in errors is not significant".</p></div>
-    <div class="card c-cyan"><h4>2 · What the evidence supports</h4><p class="small mb0">"The test does not support a roll-out. It shows no reliable difference in completion, and a redesign that fails on old mobile browsers."</p></div>
-    <div class="card c-coral"><h4>3 · The next step</h4><p class="small mb0">"Fix the browser fault. Run the full 28 days as pre-registered, one analysis, completion as primary, applicants as the unit, ratio check first."</p></div>
+    <div class="card c-teal"><h4>1 · Flaw and consequence</h4><p class="small mb0">Not "the unit is wrong" but "per applicant, the difference in errors is not significant".</p></div>
+    <div class="card c-cyan"><h4>2 · What the evidence supports</h4><p class="small mb0">"No roll-out: no reliable difference in completion, and the redesign fails on old mobile browsers."</p></div>
+    <div class="card c-coral"><h4>3 · The next step</h4><p class="small mb0">"Fix the browser fault. Run the 28 days as pre-registered, checks first."</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> A memo that ends at "the analysis is flawed" leaves the director with a decision and nothing to make it with.</div>
-  <aside class="notes"><p>The evidence of the sixth outcome is a memo per write-up naming each flaw, its consequence and the decision the evidence does support, defended live. This is the class memo; the capstone has a second one on the chosen case's write-up.</p></aside>
+  <div class="callout warn mt"><b>What goes wrong.</b> A memo that ends at "the analysis is flawed" leaves the director nothing to decide with.</div>
+  <aside class="notes"><p>The full next step: one analysis at the end of 28 days, completion as the primary metric, applicants as the unit, the counts and balance checked first. The evidence of the sixth outcome is a memo per write-up naming each flaw, its consequence and the decision the evidence does support, defended live. This is the class memo; the capstone has a second one on the chosen case's write-up.</p></aside>
 </section>
 
 <section class="slide" id="finding-nobody-wanted" data-lo="LO6" data-label="What the test did find">
@@ -516,20 +528,20 @@
   <h2>The test did find something, and the write-up put it down to chance</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>The redesigned form does not work on old mobile browsers. 379 of them used the current form in eight days; a roll-out would turn away about twice that.</li>
-      <li>On devices logged in both arms, completion is 61.0% on the current form and 59.3% on the redesign: the "right direction" disappears.</li>
-      <li>That second comparison is a repair made after the fact. It shows how fragile the claim is; it does not prove the reverse.</li>
+      <li>The redesign does not work on old mobile browsers: 379 such applicants used the current form in eight days.</li>
+      <li>On devices logged in both arms, completion is 61.0% against 59.3%: the "right direction" disappears.</li>
+      <li>That comparison is a repair after the fact. It shows the claim is fragile; it does not prove the reverse.</li>
     </ul>
-    <div class="card c-purple"><h4>A reviewer's best contribution</h4><p class="small mb0">Not the list of errors. The thing the data were saying that the author did not want to hear.</p></div>
+    <div class="card c-purple"><h4>A reviewer's best contribution</h4><p class="small mb0">Not the list of errors: what the data said that the author did not want to hear.</p></div>
   </div>
-  <aside class="notes"><p>The 379 is the count in the current arm over eight days; about as many were assigned to the redesign and lost. This is the humanity principle in practice: an average that looks fine while one group of citizens cannot use the service at all. Say who would have been affected: people with older phones.</p></aside>
+  <aside class="notes"><p>A roll-out would turn away about twice the 379 in a comparable period. The 379 is the count in the current arm over eight days; about as many were assigned to the redesign and lost. This is the humanity principle in practice: an average that looks fine while one group of citizens cannot use the service at all. Say who would have been affected: people with older phones.</p></aside>
 </section>
 
 <section class="slide" id="check-supported-decision" data-lo="LO6">
   <div class="kicker">Checkpoint</div>
   <h2>Which decision does the evidence support?</h2>
   <div class="quiz" data-type="single" data-lo="LO6">
-    <p class="lead">A write-up reports a randomised test of a new appointment text, analysed as pre-registered: missed appointments fell by 1.9 points (0.4 to 3.4), against a minimum effect of 1.5. It then recommends the text "for all clinics, and for vaccination reminders too". The test ran in the city's eight clinics. What do you write?</p>
+    <p class="lead">A randomised test of an appointment text in the city's eight clinics, analysed as pre-registered: missed appointments fell 1.9 points (0.4 to 3.4); minimum effect 1.5. The write-up recommends it "for all clinics, and for vaccination reminders too". What do you write?</p>
     <div class="opts">
       <div class="opt" data-why="Throws out a sound result because the recommendation overreaches">Reject the write-up: the claim goes beyond the evidence</div>
       <div class="opt" data-ok>Adopt the text for appointments in the eight clinics; test vaccination reminders separately</div>
@@ -549,9 +561,9 @@
   <div class="kicker">Day 3</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>Checks before results</h4><p class="small mb0">A ratio of 49.05% hid 1,014 missing holders and half a point of bias. Analyse everyone as assigned.</p></div>
+    <div class="card c-teal"><h4>Checks before results</h4><p class="small mb0">49.05% hid 1,014 missing holders and half a point of bias. Analyse everyone as assigned.</p></div>
     <div class="card c-cyan"><h4>Intervals over verdicts</h4><p class="small mb0">+2.17 points, 1.40 to 2.94, against a minimum of 2. Say what is settled and what is not.</p></div>
-    <div class="card c-purple"><h4>Wins are cheap</h4><p class="small mb0">Peeking 27.8%, twenty metrics 64.1%, page views 34.0%. One look, one metric, the right unit: about 5%.</p></div>
+    <div class="card c-purple"><h4>Wins are cheap</h4><p class="small mb0">Peeking 27.8%, page views 34.0%, the latest holders 100%. One look, the right unit, a random split: about 5%.</p></div>
   </div>
   <aside class="notes"><p>The exit check is supervised and done without an assistant; say when it takes place. Then the capstone briefing on the next slide.</p></aside>
 </section>
@@ -561,9 +573,9 @@
   <h1>One case, the whole course</h1>
   <p class="lead">Your pack: a pre-registration, a sample-size notebook with a power curve, an analysis notebook, a result note and a review memo, in a public repository.</p>
   <ul class="bullets">
-    <li>Start with the pre-registration, and commit it before you open the experiment log.</li>
+    <li>Commit the pre-registration before you open the experiment log.</li>
     <li>You may use an assistant for the work. You defend it without one.</li>
-    <li>Rehearse the question you will be asked: "the minimum effect is now half; what is the size?"</li>
+    <li>Rehearse: "the minimum effect is now half; what is the size?"</li>
   </ul>
   <aside class="notes"><p>Point to the capstone folder: its README lists what the repository must contain and the rubric. The commit history is part of the evidence, which is why the pre-registration is committed first. Remind the room of the follow-up task after the course: the checklist applied to one experiment at work.</p></aside>
 </section>

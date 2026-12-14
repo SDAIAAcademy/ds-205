@@ -41,11 +41,11 @@ fit). The write-up's story needs such a draw; say so if a participant asks how l
 
 **2.4** Size reached on test day 9, a Monday. Duration 28 days, about 60,700 holders expected. Expected estimates under the planning assumption: 1.86 points (9 days), 1.82 (14 days), 2.35 (28 days). Stretch: 3.23.
 
-**3.1** Export: control 30,054, reminder 28,932, p = 3.8e-06. As assigned: 30,054 and 29,946, p = 0.66. Missing: 1,014 reminder-arm e-mail holders of week 1, who renew on time at 49.6%. Effect from the export +2.69 points, as assigned +2.17. Stretch: about 0.1% false alarms.
+**3.1** Export: control 30,054, reminder 28,932, p = 3.8e-06. As assigned: 30,054 and 29,946, p = 0.66. Missing: 1,014 reminder-arm e-mail holders of week 1, who renew on time at 49.6%. Effect from the export +2.69 points (the unreached dropped, as a per-protocol analysis would), as assigned +2.17 (intention to treat). Take-up in the reminder arm 96.6% (28,932 of 29,946); per holder reached +2.24. Stretch: 1,014 holders dropped at random leave the effect at +2.17 on average.
 
 **3.2** Control 18,772 of 30,054 (62.46%), reminder 19,353 of 29,946 (64.63%). Difference +2.17 points, standard error 0.39, interval 1.40 to 2.94, p = 3.6e-08. Reading against 2 points: straddles. Complaints +0.14 points (at most +0.30). Groups: e-mail +0.20, text message +2.51, business +1.37, resident +2.65. Counter visits −1.79 points. Prior lateness: +2.94 against +1.94, difference +1.00 (−0.91 to +2.91).
 
-**3.3** One look 5.5%; 28 daily looks 27.8% (median stopping day 5); twenty metrics 64.1%, with Holm 5.5%; page views 34.0%, applicants 5.8%. Stretch: four weekly looks 14.5%.
+**3.3** One look 5.5%; 28 daily looks 27.8% (median stopping day 5); page views 34.0%, applicants 5.8%; regression to the mean: the latest 10% before and after 100.0% (5.0 days earlier on average with no effect), the chosen holders split at random 4.6%. Stretch: four weekly looks 14.5%.
 
 **3.4** All seven seeded flaws present; `no_control`, `not_random` and `different_measurement` absent. Applicants 2,738 and 2,330. Stretch: completion on devices logged in both arms 61.0% against 59.3%.
 

@@ -14,29 +14,29 @@
   <h2>"It works" is a claim about what would have happened without it</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>The director of Mashraq Municipal Permits Office has six studies on her desk. They all end with "works".</li>
+      <li>The director of Mashraq Municipal Permits Office has six studies. All end with "works".</li>
       <li>"Works" means: holders did better <b>than they would have done</b> without the change.</li>
-      <li>Nobody can observe one holder with and without a reminder, so every study compares two groups.</li>
+      <li>Nobody sees one holder both with and without a reminder, so studies compare groups.</li>
       <li>The question is how the groups came to differ.</li>
     </ul>
-    <div class="card c-teal"><h4>The case of this course</h4><p class="small mb0">A fictional city permits office. Three changes wait for a decision: a renewal reminder, a redesigned online form, a new routine at the counters of 24 branches. You are the office's junior analyst. All data are synthetic.</p></div>
+    <div class="card c-teal"><h4>The case of this course</h4><p class="small mb0">A fictional city permits office weighs three changes. They are a renewal reminder, a new online form and a new counter routine in 24 branches. You are its analyst; the data are synthetic.</p></div>
   </div>
-  <aside class="notes"><p>Return to the two examples the room gave at the start and ask of each: compared with what? Do not introduce notation. The phrase to plant is "compared with what would have happened otherwise".</p></aside>
+  <aside class="notes"><p>Return to the two examples the room gave at the start and ask of each: compared with what? Do not introduce notation. The phrase to plant is "compared with what would have happened otherwise".</p><p>The six studies sit on the director's desk, and every one of them compares two groups, because nobody can observe the same holder with and without a reminder. The online form is a redesign of the current one; the counter routine changes how the counters of the 24 branches work.</p></aside>
 </section>
 
 <section class="slide" id="groups-that-chose" data-lo="LO1" data-label="Groups that chose">
   <div class="kicker">Lab 1.1, step 4</div>
   <h2>Groups that chose differ in more than the thing they chose</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">+3.0</div><div class="lbl">points: the true effect of the app on on-time renewal, set by us in a simulated world</div></div>
-    <div class="stat"><div class="big">+17.0</div><div class="lbl">points: the gap between app users and the others when holders choose</div></div>
+    <div class="stat"><div class="big">+3.0</div><div class="lbl">points: the app's true effect, set in a simulation</div></div>
+    <div class="stat"><div class="big">+17.0</div><div class="lbl">points: the gap when holders choose the app</div></div>
     <div class="stat"><div class="big">+2.5</div><div class="lbl">points: the gap when a coin decides who gets the app</div></div>
   </div>
   <ul class="bullets mt">
-    <li>Organised holders install the app more often and renew on time more often, app or no app.</li>
-    <li>The volunteer gap measures mostly that hidden trait. Statisticians call it <b>confounding</b>.</li>
+    <li>Organised holders install the app more and renew on time more, app or no app.</li>
+    <li>The volunteer gap mostly measures that hidden trait: <b>confounding</b>.</li>
   </ul>
-  <aside class="notes"><p>Numbers from the solution run of lab 1.1: 20,000 simulated holders, 40% organised, an organised holder installs the app with probability 0.7 against 0.2. Every number in the volunteer data is measured correctly; the comparison simply answers another question. Ask the room to name the hidden trait in their own two examples.</p></aside>
+  <aside class="notes"><p>Numbers from the solution run of lab 1.1: 20,000 simulated holders, 40% organised, an organised holder installs the app with probability 0.7 against 0.2. Every number in the volunteer data is measured correctly; the comparison simply answers another question. Ask the room to name the hidden trait in their own two examples.</p><p>The +3.0 is the true effect of the app on on-time renewal, which we set ourselves in the simulated world. The +17.0 is the gap between app users and the others when holders choose. Statisticians call the hidden trait that drives both the choice and the outcome a confounder, and the bias it causes confounding.</p></aside>
 </section>
 
 <section class="slide" id="what-a-coin-buys" data-lo="LO1" data-label="What a coin buys">
@@ -47,16 +47,16 @@
     <div class="arrow">→</div>
     <div class="step c-cyan"><b>2 · A seeded coin</b>per holder, not per clerk, branch or weekday</div>
     <div class="arrow">→</div>
-    <div class="step c-purple"><b>3 · Two arms</b>the same mix of organised and disorganised, old and new, apart from chance</div>
+    <div class="step c-purple"><b>3 · Two arms</b>the same mix of holders, apart from chance</div>
     <div class="arrow">→</div>
-    <div class="step c-coral"><b>4 · One difference</b>the change itself; what remains is sampling error, which has a size</div>
+    <div class="step c-coral"><b>4 · One difference</b>the change itself, plus sampling error of known size</div>
   </div>
-  <div class="callout tip mt"><b>The coin does not know who is organised.</b> That is the whole point: it cannot favour a trait nobody measured.</div>
-  <aside class="notes"><p>Two things participants confuse: random sampling (who is in the study) and random assignment (who gets what). DS-201 was about the first. This course is about the second. A seeded coin can be audited: the same seed gives the same arms.</p></aside>
+  <div class="callout tip mt"><b>The coin does not know who is organised.</b> It cannot favour a trait nobody measured.</div>
+  <aside class="notes"><p>Two things participants confuse: random sampling (who is in the study) and random assignment (who gets what). DS-201 was about the first. This course is about the second. A seeded coin can be audited: the same seed gives the same arms.</p><p>The arms match on every trait, not only organisation: old and new holders, every channel, apart from chance. What remains after the change itself is sampling error, and sampling error has a size we can compute. That the coin does not know who is organised is the whole point of tossing it.</p></aside>
 </section>
 
 <section class="slide" id="bias-is-not-noise" data-lo="LO1" data-label="Bias and noise">
-  <div class="kicker">Lab 1.1, step 4, repeated 200 times</div>
+  <div class="kicker">Lab 1.1, step 4 · 200 repetitions</div>
   <h2>More data cure noise. They do not cure bias</h2>
   <table class="t">
     <tr><th>Comparison</th><th>Mean gap over 200 repetitions</th><th>Smallest</th><th>Largest</th><th>True effect</th></tr>
@@ -64,14 +64,14 @@
     <tr><td>A coin decides</td><td>+3.0 points</td><td>+1.0</td><td>+4.8</td></tr>
   </table>
   <div class="cols cols-2 mt">
-    <div class="card c-coral"><h4>Bias</h4><p class="small mb0">All 200 volunteer comparisons agree with each other, and all are wrong by about 15 points. A larger survey would be wrong more precisely.</p></div>
-    <div class="card c-teal"><h4>Noise</h4><p class="small mb0">The coin comparisons scatter around the truth. Day 2 chooses a sample size that makes the scatter small enough.</p></div>
+    <div class="card c-coral"><h4>Bias</h4><p class="small mb0">All 200 volunteer gaps agree, and all miss by about 15 points. A larger survey is wrong more precisely.</p></div>
+    <div class="card c-teal"><h4>Noise</h4><p class="small mb0">Coin comparisons scatter around the truth. Day 2 sizes the sample to shrink the scatter.</p></div>
   </div>
-  <aside class="notes"><p>Solution run of lab 1.1, 200 repetitions of 20,000 holders each. The trap to name: "the result was the same in three surveys, so it must be right". Agreement between studies that share a bias is not evidence.</p></aside>
+  <aside class="notes"><p>Solution run of lab 1.1, 200 repetitions of 20,000 holders each. The trap to name: "the result was the same in three surveys, so it must be right". Agreement between studies that share a bias is not evidence.</p><p>Day 2 does not remove the scatter; it chooses a sample size that makes the scatter small enough for the decision.</p></aside>
 </section>
 
 <section class="slide" id="three-designs" data-lo="LO1" data-label="Three designs">
-  <div class="kicker">The vocabulary of the first outcome</div>
+  <div class="kicker">Vocabulary of the first outcome</div>
   <h2>Three designs support three different claims</h2>
   <table class="t small">
     <tr><th>Design</th><th>How the groups came to differ</th><th>Claim it supports</th><th>Example at Mashraq</th></tr>
@@ -79,7 +79,7 @@
     <tr><td><b>Quasi-experiment</b></td><td>A rule or a date nobody chose for themselves</td><td>Caused, <em>if</em> a stated assumption holds</td><td>A fee that starts at 10 square metres; booking switched on in six branches</td></tr>
     <tr><td><b>Observational comparison</b></td><td>People or managers chose</td><td>The groups differ; the study cannot say why</td><td>App users against the others; volunteer branches</td></tr>
   </table>
-  <div class="callout note mt"><b>The assignment makes the design, not the intention.</b> A lottery run for fairness is still an experiment.</div>
+  <div class="callout note mt"><b>Assignment makes the design, not intention.</b> A fairness lottery is still an experiment.</div>
   <aside class="notes"><p>This table is the key of lab 1.1 in general form. The course is about the first row. Rows two and three are taught so that participants can recognise them and say what they do not show; they are not taught as methods here.</p></aside>
 </section>
 
@@ -87,31 +87,31 @@
   <div class="kicker">Reading a quasi-experiment</div>
   <h2>A quasi-experiment is as strong as the assumption you can defend</h2>
   <div class="cols cols-2">
-    <div class="card c-cyan"><h4>The fee line at 10 square metres</h4><p class="small mb0">Stalls of 9.9 and 10.0 square metres are alike, so the gap in renewal is the fee. <b>If</b> nothing else changes at the line, and <b>if</b> holders cannot pick their side of it.</p></div>
-    <div class="card c-purple"><h4>Online booking in six branches</h4><p class="small mb0">Compare the change in missed appointments there with the change elsewhere. <b>If</b> both groups would have moved in parallel without it.</p></div>
+    <div class="card c-cyan"><h4>The fee line at 10 square metres</h4><p class="small mb0">Stalls of 9.9 and 10.0 square metres are alike, so the renewal gap is the fee. <b>If</b> nothing else changes at the line and holders cannot pick their side.</p></div>
+    <div class="card c-purple"><h4>Online booking in six branches</h4><p class="small mb0">Compare the change in missed appointments there and elsewhere. <b>If</b> both would have moved in parallel without it.</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> The assumption is left unsaid and the result is reported as if a coin had been tossed. Ask for the sentence that starts with "if".</div>
-  <aside class="notes"><p>Do not name the methods unless asked (regression discontinuity, difference in differences). The outcome is recognition: this is not a coin, here is what the claim rests on. In lab 1.1 participants say the assumption aloud to a neighbour.</p></aside>
+  <div class="callout warn mt"><b>What goes wrong.</b> The assumption goes unsaid and the result reads as if a coin was tossed. Ask for the "if" sentence.</div>
+  <aside class="notes"><p>Do not name the methods unless asked (regression discontinuity, difference in differences). The outcome is recognition: this is not a coin, here is what the claim rests on. In lab 1.1 participants say the assumption aloud to a neighbour.</p><p>The fee line has two assumptions: nothing else changes at 10 square metres, and holders cannot choose which side of the line they fall on. The booking comparison has one: the six branches and the others would have moved in parallel without booking. A report that leaves its assumption out reads as if a coin had been tossed; ask its author for the sentence that starts with "if".</p></aside>
 </section>
 
 <section class="slide" id="when-not-to-randomise" data-lo="LO1 LO2" data-label="When not to">
   <div class="kicker">Before you propose a test</div>
   <h2>Some questions should not be answered with an experiment</h2>
   <ul class="bullets">
-    <li><b>The benefit is already known.</b> Withholding something proven from half of the citizens is not acceptable.</li>
-    <li><b>No decision depends on it.</b> If the office will adopt the change whatever the result, do not test it.</li>
-    <li><b>There are too few units.</b> Three regions cannot be randomised into anything a test can read.</li>
+    <li><b>The benefit is already known.</b> Withholding it from half the citizens is not acceptable.</li>
+    <li><b>No decision depends on it.</b> If the office adopts the change anyway, do not test.</li>
+    <li><b>There are too few units.</b> A test cannot read three randomised regions.</li>
     <li><b>The harm cannot be undone.</b> A test needs a guardrail that can stop it in time.</li>
   </ul>
-  <div class="callout tip mt"><b>At Mashraq every design answers four questions.</b> Who is in each arm? Why is withholding acceptable? Which data are used? Which guardrail stops the test if a group is harmed?</div>
-  <aside class="notes"><p>These four questions come back in sessions 2 and 4 and are items C11 and C12 of the reviewer's checklist. The reminder passes the first test easily: the control arm keeps the service it has today and nobody knows yet whether the reminder helps.</p></aside>
+  <div class="callout tip mt"><b>Every design answers four questions.</b> Who is in each arm? Why is withholding acceptable? Which data are used? Which guardrail stops the test if a group is harmed?</div>
+  <aside class="notes"><p>These four questions come back in sessions 2 and 4 and are items C11 and C12 of the reviewer's checklist. The reminder passes the first test easily: the control arm keeps the service it has today and nobody knows yet whether the reminder helps.</p><p>On the four cases: withholding something already proven from half of the citizens is not acceptable; if the office will adopt the change whatever the result, the test buys nothing; three regions cannot be randomised into anything a test can read. At the office, every design must answer the four questions in the callout.</p></aside>
 </section>
 
 <section class="slide" id="check-which-design" data-lo="LO1">
   <div class="kicker">Checkpoint</div>
   <h2>Which study lets the office say "caused"?</h2>
   <div class="quiz" data-type="single" data-lo="LO1">
-    <p class="lead">The head of branch services wants to know whether evening opening shortens waits. Four studies are possible. Which one supports "evening opening caused shorter waits" without a further assumption?</p>
+    <p class="lead">The head of branch services asks whether evening opening shortens waits. Which study supports "evening opening caused shorter waits" without a further assumption?</p>
     <div class="opts">
       <div class="opt" data-why="Managers who ask for evening opening differ from the others, and so do their branches: the groups chose">Compare the branches whose managers asked for evening opening with the rest</div>
       <div class="opt" data-ok>Draw 12 of the 24 branches by a recorded lottery for evening opening and compare with the other 12</div>
@@ -134,16 +134,16 @@
   <div class="kicker">Where a design starts</div>
   <h2>Start from the decision the result will change</h2>
   <div class="flow">
-    <div class="step c-teal"><b>1 · Decision</b>who decides, and what they do for each result</div>
+    <div class="step c-teal"><b>1 · Decision</b>who decides what, for each result</div>
     <div class="arrow">→</div>
     <div class="step c-cyan"><b>2 · Hypothesis</b>the change, the metric, the direction</div>
     <div class="arrow">→</div>
     <div class="step c-purple"><b>3 · Metrics</b>one primary, guardrails, a minimum effect</div>
     <div class="arrow">→</div>
-    <div class="step c-coral"><b>4 · Stop rule</b>when the test ends and what may end it sooner</div>
+    <div class="step c-coral"><b>4 · Stop rule</b>the end, and what may end it sooner</div>
   </div>
-  <div class="callout note mt"><b>The director's question.</b> "Would a reminder seven days before a permit expires get more holders to renew on time?" Today a holder gets one notice, 30 days before expiry, and nothing after it.</div>
-  <aside class="notes"><p>Ask the room to turn the question into a decision before showing the next slides. A good answer has a number in it. "If the reminder helps we adopt it" is not yet a rule: helps by how much?</p></aside>
+  <div class="callout note mt"><b>The director's question.</b> "Would a reminder seven days before expiry get more holders to renew on time?" Today holders get one notice, 30 days before expiry.</div>
+  <aside class="notes"><p>Ask the room to turn the question into a decision before showing the next slides. A good answer has a number in it. "If the reminder helps we adopt it" is not yet a rule: helps by how much?</p><p>The reminder would go out seven days before the permit expires. Today the single notice 30 days before expiry is all a holder gets; nothing follows it.</p></aside>
 </section>
 
 <section class="slide" id="hypothesis-and-estimand" data-lo="LO2" data-label="The estimand">
@@ -151,13 +151,13 @@
   <h2>The estimand says exactly which number the test estimates</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li><b>Hypothesis:</b> holders who get the reminder renew on time more often than holders who get only the standard notice.</li>
-      <li><b>Estimand:</b> the difference in the share renewing on time, reminder minus control, among holders sent a notice in the test window.</li>
-      <li>It names the metric, the two arms, the direction of the subtraction and the population.</li>
+      <li><b>Hypothesis:</b> holders sent the reminder renew on time more often than those sent only the standard notice.</li>
+      <li><b>Estimand:</b> the difference in on-time renewal share, reminder minus control, among holders sent a notice in the test window.</li>
+      <li>It names the metric, the arms, the direction of subtraction and the population.</li>
     </ul>
-    <div class="card c-teal"><h4>What it leaves out on purpose</h4><p class="small mb0">Other permit offices. Other seasons. Holders who got no notice in the window. The result will be about the holders in the test; everything else is an argument you make afterwards, in words.</p></div>
+    <div class="card c-teal"><h4>What it leaves out on purpose</h4><p class="small mb0">Other offices, other seasons, holders with no notice in the window. The result is about the test's holders only.</p></div>
   </div>
-  <aside class="notes"><p>DS-201 used the word estimand for a number in a population. Here it is a difference between two arms. Writing it down prevents the later switch from "share renewing on time" to "days until renewal" or "renewals per notice".</p></aside>
+  <aside class="notes"><p>DS-201 used the word estimand for a number in a population. Here it is a difference between two arms. Writing it down prevents the later switch from "share renewing on time" to "days until renewal" or "renewals per notice".</p><p>Other permit offices and other seasons are not in the estimand. Anything said about them is an argument the team makes afterwards, in words, not something the test measured.</p></aside>
 </section>
 
 <section class="slide" id="one-primary-metric" data-lo="LO2" data-label="Three kinds of metric">
@@ -169,7 +169,7 @@
     <tr><td><b>Secondary</b></td><td>Explains the result. Reported whatever it shows.</td><td>Counter visits within 30 days of the notice.</td></tr>
     <tr><td><b>Guardrail</b></td><td>Must not get worse. Has a threshold and an action.</td><td>Complaint rate; on-time renewal in each group of holders.</td></tr>
   </table>
-  <div class="callout warn mt"><b>What goes wrong.</b> Two "primary" metrics, and the report leads with whichever improved. Two metrics are two chances of a false win.</div>
+  <div class="callout warn mt"><b>What goes wrong.</b> Two "primary" metrics, and the report leads with whichever improved: two chances of a false win.</div>
   <aside class="notes"><p>Baseline from lab 1.2: 241,275 on-time renewals of 391,802 notices in 182 days, 61.6%. It is all renewals over all notices, not the mean of the daily rates. Day 3 measures what twenty metrics do to the false-win rate; today the rule is enough.</p></aside>
 </section>
 
@@ -177,49 +177,49 @@
   <div class="kicker">Lab 1.2, step 3</div>
   <h2>The minimum effect is the smallest gain that changes the decision</h2>
   <div class="cols cols-3">
-    <div class="stat"><div class="big">0.40</div><div class="lbl">riyals per holder: the reminder and the replies and complaints it brings</div></div>
-    <div class="stat"><div class="big">20</div><div class="lbl">riyals: staff time to process one late renewal and its fee</div></div>
-    <div class="stat"><div class="big">2 points</div><div class="lbl">break-even: 0.40 / 20. Below it the reminder costs more than it saves</div></div>
+    <div class="stat"><div class="big">0.40</div><div class="lbl">riyals per holder: the reminder, replies and complaints</div></div>
+    <div class="stat"><div class="big">20</div><div class="lbl">riyals: staff time to process one late renewal</div></div>
+    <div class="stat"><div class="big">2 points</div><div class="lbl">break-even: 0.40 / 20. Below it, the reminder loses money</div></div>
   </div>
   <ul class="bullets mt">
-    <li>It comes from costs and from what the director would act on, never from what the data can detect.</li>
-    <li>Say <b>points</b>: from 61.6% to 63.6%. "2 per cent" could also mean 2% of 61.6%, which is 1.2 points.</li>
+    <li>It comes from costs and the director's decision, never from what the data can detect.</li>
+    <li>Say <b>points</b>: 61.6% to 63.6%. "2 per cent" could also mean 2% of 61.6%, only 1.2 points.</li>
   </ul>
-  <aside class="notes"><p>The cost table is invented for the case. The method is the point: a number with a reason, written before the test. Tomorrow this number decides the sample size, and halving it multiplies the size by four.</p></aside>
+  <aside class="notes"><p>The cost table is invented for the case. The method is the point: a number with a reason, written before the test. Tomorrow this number decides the sample size, and halving it multiplies the size by four.</p><p>The 0.40 riyals cover the reminder itself and the replies and complaints it brings. The 20 riyals are the staff time to process one late renewal and its late fee. The minimum effect also reflects what the director would actually act on.</p></aside>
 </section>
 
 <section class="slide" id="guardrails-with-thresholds" data-lo="LO2" data-label="Guardrails">
   <div class="kicker">What must not get worse</div>
   <h2>A guardrail has a metric, a threshold and an action</h2>
   <div class="cols cols-2">
-    <div class="card c-coral"><h4>Complaint rate</h4><p class="small mb0"><b>Threshold:</b> the reminder arm exceeds control by more than 0.5 points.<br><b>Action:</b> stop the test and review the wording.</p></div>
-    <div class="card c-purple"><h4>On-time renewal in each group</h4><p class="small mb0"><b>Groups:</b> channel (text message, e-mail) and holder type.<br><b>Threshold:</b> a group falls more than 3 points below control.<br><b>Action:</b> stop the reminder for that group and tell the data protection officer.</p></div>
+    <div class="card c-coral"><h4>Complaint rate</h4><p class="small mb0"><b>Threshold:</b> reminder arm above control by more than 0.5 points.<br><b>Action:</b> stop the test and review the wording.</p></div>
+    <div class="card c-purple"><h4>On-time renewal in each group</h4><p class="small mb0"><b>Groups:</b> channel and holder type.<br><b>Threshold:</b> a group falls over 3 points below control.<br><b>Action:</b> stop the reminder there and tell the data protection officer.</p></div>
   </div>
-  <div class="callout tip mt"><b>An average can hide a harmed group.</b> The second guardrail is how the design applies fairness: it names the groups before anyone looks.</div>
-  <aside class="notes"><p>The course's responsible-use line: every design states which guardrail stops the test if a group is harmed. The SDAIA Principles of AI Ethics are the reference the course cites for fairness and for humanity; this slide does not quote them. "We will keep an eye on complaints" is the version to reject: no threshold, no action.</p></aside>
+  <div class="callout tip mt"><b>An average can hide a harmed group.</b> The second guardrail names the groups before anyone looks.</div>
+  <aside class="notes"><p>The course's responsible-use line: every design states which guardrail stops the test if a group is harmed. The SDAIA Principles of AI Ethics are the reference the course cites for fairness and for humanity; this slide does not quote them. "We will keep an eye on complaints" is the version to reject: no threshold, no action.</p><p>The channels are text message and e-mail. When a group crosses the threshold, the reminder stops for that group only, and the data protection officer is told. Naming the groups before anyone looks is how the design applies fairness.</p></aside>
 </section>
 
 <section class="slide" id="stop-rule-before-start" data-lo="LO2" data-label="The stop rule">
-  <div class="kicker">Written before the first notice goes out</div>
-  <h2>The stop rule fixes the end and says what may end the test sooner</h2>
+  <div class="kicker">Written before the first notice</div>
+  <h2>The stop rule fixes the end and what may end the test sooner</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>The test runs 28 days and ends on the planned date.</li>
+      <li>The test runs 28 days and ends as planned.</li>
       <li>One analysis of the primary metric, at the end.</li>
       <li>One safety look on day 14 reads the guardrails only.</li>
       <li>No early stop for a good result.</li>
     </ul>
-    <div class="card c-teal"><h4>Who is in each arm</h4><p class="small mb0"><b>Control:</b> the standard notice, as today. <b>Reminder:</b> the same notice plus one message seven days before expiry. Nobody loses a service; the reminder is untested.</p></div>
+    <div class="card c-teal"><h4>Who is in each arm</h4><p class="small mb0"><b>Control:</b> today's standard notice. <b>Reminder:</b> the same, plus one message seven days before expiry. Nobody loses a service; the reminder is untested.</p></div>
   </div>
-  <div class="callout warn mt"><b>What goes wrong.</b> "We stop when the result is significant." Day 3 counts how often that rule declares a win when nothing differs.</div>
-  <aside class="notes"><p>A stop rule has an asymmetry that surprises people: harm may stop a test early, success may not. Stopping for harm protects holders. Stopping for success protects nobody and inflates false wins. Methods that allow planned early looks exist and belong to the next course, DS-302.</p></aside>
+  <div class="callout warn mt"><b>What goes wrong.</b> "We stop when the result is significant." Day 3 counts the false wins this rule makes.</div>
+  <aside class="notes"><p>A stop rule has an asymmetry that surprises people: harm may stop a test early, success may not. Stopping for harm protects holders. Stopping for success protects nobody and inflates false wins. Methods that allow planned early looks exist and belong to the next course, DS-302.</p><p>The rule is written before the first notice goes out, and the test ends on the planned date. On Day 3 participants count how often "stop when significant" declares a win when nothing differs.</p></aside>
 </section>
 
 <section class="slide" id="check-primary-metric" data-lo="LO2">
   <div class="kicker">Checkpoint</div>
   <h2>Which metric should carry the decision?</h2>
   <div class="quiz" data-type="single" data-lo="LO2">
-    <p class="lead">The digital services team redesigned the online application form so that more applicants finish it. Which is the primary metric of the test?</p>
+    <p class="lead">The online application form was redesigned so that more applicants finish it. Which is the test's primary metric?</p>
     <div class="opts">
       <div class="opt" data-why="Measures activity on the page, not whether the applicant got what they came for: a confusing page also holds people longer">Mean time spent on each page of the form</div>
       <div class="opt" data-why="An intermediate step: fewer error messages help only if more applications are finished">Validation errors per page view</div>
@@ -243,13 +243,13 @@
   <h2>The unit of randomisation is whoever the coin is tossed for</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li><b>Unit of randomisation:</b> the thing that lands in an arm as a whole: a holder, an applicant, a branch.</li>
-      <li><b>Unit of analysis:</b> the thing you count when you compute the result.</li>
-      <li>They should be the same. When the analysis counts something smaller, the test looks larger than it is.</li>
+      <li><b>Unit of randomisation:</b> what lands in an arm as a whole: a holder, an applicant, a branch.</li>
+      <li><b>Unit of analysis:</b> what you count to compute the result.</li>
+      <li>They should match. Counting something smaller makes the test look larger than it is.</li>
     </ul>
-    <div class="card c-coral"><h4>The log tempts you</h4><p class="small mb0">Logs have one row per notice, per page view, per visit. Rows are what systems record. They are rarely what a person experiences as "getting the new version".</p></div>
+    <div class="card c-coral"><h4>The log tempts you</h4><p class="small mb0">Logs have one row per notice, page view or visit. Rows are what systems record, not what people experience.</p></div>
   </div>
-  <aside class="notes"><p>DS-201 lab 2.3 resampled households or districts and saw the interval change. This is the same idea moved to before the test: choose the unit first, then count how many of them you have.</p></aside>
+  <aside class="notes"><p>DS-201 lab 2.3 resampled households or districts and saw the interval change. This is the same idea moved to before the test: choose the unit first, then count how many of them you have.</p><p>When the analysis counts something smaller than the unit that was randomised, for example notices instead of holders, the test looks larger than it is. A person experiences "getting the new version" as a whole; a log records rows.</p></aside>
 </section>
 
 <section class="slide" id="notices-of-one-holder" data-lo="LO2" data-label="Notices and holders">
@@ -258,13 +258,13 @@
   <div class="cols cols-3">
     <div class="stat"><div class="big">20.0%</div><div class="lbl">of holders have several notices</div></div>
     <div class="stat"><div class="big">38.5%</div><div class="lbl">of all notices go to those holders</div></div>
-    <div class="stat"><div class="big">70.7%</div><div class="lbl">of pairs share one outcome; 52.9% would if two notices of a holder were unrelated</div></div>
+    <div class="stat"><div class="big">70.7%</div><div class="lbl">of pairs share one outcome, against 52.9% if unrelated</div></div>
   </div>
   <ul class="bullets mt">
-    <li>A coin per notice would send both versions to 60.3% of these holders. Once reminded, a holder is reminded for every permit.</li>
-    <li>The unit is the <b>holder</b>. The test enrols each holder once, at the first notice in the window.</li>
+    <li>A coin per notice sends both versions to 60.3% of these holders. Once reminded, they are reminded for every permit.</li>
+    <li>The unit is the <b>holder</b>, enrolled once, at the first notice in the window.</li>
   </ul>
-  <aside class="notes"><p>Solution run of lab 1.3: 15,395 holders behind 20,000 notices. The second bullet is contamination: the control notice of a reminded holder is no longer a control, which pulls the two arms together and hides a real effect. 60.3% is the stretch result.</p></aside>
+  <aside class="notes"><p>Solution run of lab 1.3: 15,395 holders behind 20,000 notices. The second bullet is contamination: the control notice of a reminded holder is no longer a control, which pulls the two arms together and hides a real effect. 60.3% is the stretch result.</p><p>The 52.9% is the share of pairs that would share one outcome if two notices of the same holder were unrelated. The test enrols each holder once, at their first notice in the window, so a holder never sits in both arms.</p></aside>
 </section>
 
 <section class="slide" id="pages-of-one-applicant" data-lo="LO2 LO5" data-label="Pages and applicants">
@@ -278,9 +278,9 @@
       <tr><td>Share of all rows from the busiest tenth</td><td>28.8%</td></tr>
     </table>
     <ul class="bullets">
-      <li>Among applicants with 10 or more page views, a quarter never trigger a validation error and a quarter trigger one on at least 20% of their views.</li>
+      <li>Applicants with 10 or more views differ. A quarter never see a validation error; a quarter see one on 20% of views or more.</li>
       <li>A page view tells you mostly about its applicant.</li>
-      <li>The unit is the <b>applicant</b>: one form from the first page to the last.</li>
+      <li>The unit is the <b>applicant</b>: one form, first page to last.</li>
     </ul>
   </div>
   <aside class="notes"><p>Solution run of lab 1.3. Keep the number 53,514 in the room's memory: on Day 3 a write-up claims significance "with 53,514 page views", and lab 3.3 measures how often that analysis finds a win when nothing differs.</p></aside>
@@ -291,27 +291,27 @@
   <h2>Simple, stratified and cluster assignment answer different needs</h2>
   <div class="cols cols-3">
     <div class="card c-teal"><h4>Simple</h4><p class="small mb0">One coin per unit. Right when units are many and independent: 60,000 holders.</p></div>
-    <div class="card c-cyan"><h4>Stratified</h4><p class="small mb0">Sort units into groups that matter (channel, baseline level), then toss within each group. The arms match on that trait by construction. Worth it when units are few.</p></div>
-    <div class="card c-purple"><h4>Cluster</h4><p class="small mb0">Toss for a whole group: a branch and everyone who visits it. Needed when people in a group affect each other. It costs power: Day 2 measures how much.</p></div>
+    <div class="card c-cyan"><h4>Stratified</h4><p class="small mb0">Toss within groups that matter (channel, baseline level). The arms then match on that trait. Worth it when units are few.</p></div>
+    <div class="card c-purple"><h4>Cluster</h4><p class="small mb0">Toss for a whole group: a branch and all its visitors. Needed when group members affect each other. It costs power; Day 2 measures how much.</p></div>
   </div>
-  <div class="callout note mt"><b>Whichever you choose, the coin is seeded and recorded.</b> Alternating days, odd and even keys chosen by hand, or "the first half of the list" are not coins.</div>
-  <aside class="notes"><p>Stratified is also called blocked; pairing is its smallest form. Lab 2.3 pairs branches by baseline rate and regains much of the power that cluster assignment loses. A hash of the unit key with a seed is the usual way to toss a coin that gives the same answer every time the unit appears.</p></aside>
+  <div class="callout note mt"><b>Always seed and record the coin.</b> Alternating days or "the first half of the list" are not coins.</div>
+  <aside class="notes"><p>Stratified is also called blocked; pairing is its smallest form. Lab 2.3 pairs branches by baseline rate and regains much of the power that cluster assignment loses. A hash of the unit key with a seed is the usual way to toss a coin that gives the same answer every time the unit appears.</p><p>Stratified assignment first sorts the units into groups by a trait that matters, then tosses within each group, so the arms match on that trait by construction. Odd and even keys chosen by hand are as much a non-coin as alternating days.</p></aside>
 </section>
 
 <section class="slide" id="interference-between-units" data-lo="LO2" data-label="Interference">
   <div class="kicker">When units touch each other</div>
   <h2>If one unit's treatment reaches another, the unit is too small</h2>
   <div class="cols cols-2">
-    <div class="card c-coral"><h4>Inside a branch</h4><p class="small mb0">The counter change is a triage desk at the entrance. Visitors share one queue and one team. Sending every second visitor to the desk changes the wait of the others too. The visitor cannot be the unit.</p></div>
-    <div class="card c-purple"><h4>Between branches</h4><p class="small mb0">B03 and B04 share counter staff, as do B11 and B12, B19 and B20. A clerk carries the new routine next door, and staff moved to the desk are missing there. Each pair is one unit.</p></div>
+    <div class="card c-coral"><h4>Inside a branch</h4><p class="small mb0">The counter change is a triage desk at the entrance. Visitors share one queue, so the desk changes everyone's wait. The visitor cannot be the unit.</p></div>
+    <div class="card c-purple"><h4>Between branches</h4><p class="small mb0">B03 and B04 share counter staff, as do B11 and B12, B19 and B20. Clerks carry the routine next door. Each pair is one unit.</p></div>
   </div>
-  <div class="callout tip mt"><b>24 branches, 21 staff pools.</b> The unit of the counter test is the staff pool.</div>
-  <aside class="notes"><p>Interference means that a unit's outcome depends on what other units received. Two effects follow: control units are no longer untreated, and the comparison no longer estimates what would happen if everyone got the change. Marketplaces and shared resources make this much harder; DS-302 has two sessions on it.</p></aside>
+  <div class="callout tip mt"><b>24 branches, 21 staff pools:</b> the staff pool is the unit.</div>
+  <aside class="notes"><p>Interference means that a unit's outcome depends on what other units received. Two effects follow: control units are no longer untreated, and the comparison no longer estimates what would happen if everyone got the change. Marketplaces and shared resources make this much harder; DS-302 has two sessions on it.</p><p>Inside a branch, visitors share one queue and one team, so sending every second visitor to the desk changes the wait of those not sent to it too. Between branches it works both ways: a clerk carries the new routine next door, and staff moved to the desk are missing in the paired branch. The unit of the counter test is therefore the staff pool, not the branch.</p></aside>
 </section>
 
 <section class="slide" id="rows-are-not-units" data-lo="LO2 LO3" data-label="Rows and units">
   <div class="kicker">Lab 1.3, step 5</div>
-  <h2>The size of a test is its number of units, not its number of rows</h2>
+  <h2>A test's size is its number of units, not rows</h2>
   <table class="t">
     <tr><th>Test</th><th>Rows in the log</th><th>Unit</th><th>Units</th><th>Rows per unit</th></tr>
     <tr><td>Reminder</td><td>20,000 notices</td><td>Holder</td><td>15,395</td><td>1.3</td></tr>
@@ -326,7 +326,7 @@
   <div class="kicker">Checkpoint</div>
   <h2>Whom do you toss the coin for?</h2>
   <div class="quiz" data-type="single" data-lo="LO2">
-    <p class="lead">The office wants to test a shorter text on the ticket that the queue machine prints. All visitors of a branch wait in one hall and watch one display. What is the unit of randomisation?</p>
+    <p class="lead">The office tests a shorter text on the queue machine's ticket. A branch's visitors share one hall and one display. What is the unit of randomisation?</p>
     <div class="opts">
       <div class="opt" data-ok>The branch, or the staff pool where branches share staff</div>
       <div class="opt" data-why="Visitors in one hall see each other's tickets and share one queue: a visitor's treatment reaches the next visitor">The visitor: each ticket printed gets a coin</div>
@@ -347,16 +347,16 @@
 
 <section class="slide" id="why-write-it-down" data-lo="LO2" data-label="Why pre-register">
   <div class="kicker">The reason for the page</div>
-  <h2>A pre-registration removes the choices you would make after seeing the data</h2>
+  <h2>A pre-registration removes choices made after seeing the data</h2>
   <div class="cols cols-2">
     <ul class="bullets">
       <li>Which metric leads the report? Which holders are excluded? When does the test stop? Which subgroup is shown?</li>
-      <li>Each choice is reasonable. Made after the data are in, each one leans towards the result you hoped for.</li>
+      <li>Each choice is reasonable. Made after seeing the data, each leans towards the hoped-for result.</li>
       <li>Nobody has to cheat. An honest analyst who chooses late still finds too many wins.</li>
     </ul>
-    <div class="card c-teal"><h4>What the page is</h4><p class="small mb0">One page, dated, written before the first unit is assigned, that fixes the decision, the unit, the metrics, the size, the stop rule and the analysis. It can be amended, with a date and a reason, before the test starts. Not after.</p></div>
+    <div class="card c-teal"><h4>What the page is</h4><p class="small mb0">One dated page, written before the first unit is assigned. It fixes the decision, unit, metrics, size, stop rule and analysis. Amend it before the start, never after.</p></div>
   </div>
-  <aside class="notes"><p>The idea is often called the garden of forking paths: many defensible analyses, one of which will look good. Pre-registration is used in clinical trials, in social science and by public-sector experiment teams. Sources: Center for Open Science, Preregistration; Haynes and others (2012), Test, Learn, Adapt.</p></aside>
+  <aside class="notes"><p>The idea is often called the garden of forking paths: many defensible analyses, one of which will look good. Pre-registration is used in clinical trials, in social science and by public-sector experiment teams. Sources: Center for Open Science, Preregistration; Haynes and others (2012), Test, Learn, Adapt.</p><p>Each amendment before the start carries a date and a reason. Once the first unit is assigned, the page is frozen.</p></aside>
 </section>
 
 <section class="slide" id="one-page-twelve-items" data-lo="LO2" data-label="The page">
@@ -387,31 +387,31 @@
   <div class="kicker">C9</div>
   <h2>The analysis plan is one paragraph that leaves you no choice later</h2>
   <div class="cols cols-2">
-    <div class="card c-teal"><h4>The paragraph</h4><p class="small mb0">"A two-proportion z-test and a 95% interval for the difference in on-time renewal, with holders as the unit, analysed as assigned whether or not the reminder was delivered. Subgroups by channel and by prior lateness are exploratory and are reported as such."</p></div>
+    <div class="card c-teal"><h4>The paragraph</h4><p class="small mb0">"A two-proportion z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned, reminder delivered or not. Subgroups by channel and prior lateness are exploratory."</p></div>
     <ul class="bullets">
-      <li><b>The test and the interval</b> are named, so they cannot be picked afterwards.</li>
+      <li><b>The test and the interval</b> are named, not picked later.</li>
       <li><b>The unit of analysis</b> is the unit of randomisation.</li>
       <li><b>As assigned:</b> every holder counts in the arm the coin chose.</li>
       <li><b>Subgroups</b> are named now and labelled exploratory.</li>
     </ul>
   </div>
-  <aside class="notes"><p>"As assigned" is often called intention to treat. Explain it by its failure: if holders whom the reminder did not reach are dropped, they are dropped from one arm only, and those holders are not a random handful. Day 3, session 1, shows exactly this in the platform's export.</p></aside>
+  <aside class="notes"><p>"As assigned" is often called intention to treat. Explain it by its failure: if holders whom the reminder did not reach are dropped, they are dropped from one arm only, and those holders are not a random handful. Day 3, session 1, shows exactly this in the platform's export.</p><p>The full wording on the page also says that the exploratory subgroups are reported as exploratory, so nobody can later promote one of them to a finding.</p></aside>
 </section>
 
 <section class="slide" id="planned-checks" data-lo="LO2 LO4" data-label="Planned checks">
   <div class="kicker">C10</div>
   <h2>Two checks are promised before anyone reads the result</h2>
   <div class="cols cols-2">
-    <div class="card c-cyan"><h4>Sample ratio</h4><p class="small mb0">A fair coin over 60,000 holders gives about 30,000 in each arm. The page states the test and the line: a chi-square test against 50/50, failed below p = 0.001.</p></div>
-    <div class="card c-purple"><h4>Balance</h4><p class="small mb0">The arms should look alike on traits fixed before the test: channel, holder type, prior lateness, tenure. The page names the traits.</p></div>
+    <div class="card c-cyan"><h4>Sample ratio</h4><p class="small mb0">A fair coin over 60,000 holders gives about 30,000 per arm. The page names the test: chi-square against 50/50, failed below p = 0.001.</p></div>
+    <div class="card c-purple"><h4>Balance</h4><p class="small mb0">The arms should match on traits fixed before the test: channel, holder type, prior lateness, tenure.</p></div>
   </div>
-  <div class="callout tip mt"><b>Why promise them in advance?</b> A check that runs only when the result disappoints is not a check. It is a search for an excuse.</div>
-  <aside class="notes"><p>Day 3 opens with these two checks on the real export, and one of them fails. Today participants only write the promise. The line of 0.001 for the ratio check is the course's choice: experiment teams use strict lines of this order, stricter than 0.05, because the check runs on every test and a false alarm is costly. For how teams diagnose a failed ratio check, see Fabijan and others (2019).</p></aside>
+  <div class="callout tip mt"><b>Why promise them in advance?</b> A check run only when the result disappoints is a search for an excuse.</div>
+  <aside class="notes"><p>Day 3 opens with these two checks on the real export, and one of them fails. Today participants only write the promise. The line of 0.001 for the ratio check is the course's choice: experiment teams use strict lines of this order, stricter than 0.05, because the check runs on every test and a false alarm is costly. For how teams diagnose a failed ratio check, see Fabijan and others (2019).</p><p>The page states both the test and the line for the ratio check, and it names the traits for the balance check. A check that runs only when the result disappoints is not a check at all.</p></aside>
 </section>
 
 <section class="slide" id="data-paragraph" data-lo="LO2" data-label="The data paragraph">
   <div class="kicker">C12 · the logs describe people</div>
-  <h2>The page says which data are used and how holders stay unidentifiable</h2>
+  <h2>The page names the data used and keeps holders unidentifiable</h2>
   <table class="t small">
     <tr><th>Question</th><th>On the reminder test's page</th></tr>
     <tr><td>Which fields?</td><td>Notice key, send date, permit type, holder type, channel, prior lateness, tenure, arm, outcomes. Nothing else.</td></tr>
@@ -419,23 +419,23 @@
     <tr><td>How are results reported?</td><td>In aggregate, never by holder; small groups are not shown.</td></tr>
     <tr><td>When is the extract deleted?</td><td>When the report is signed.</td></tr>
   </table>
-  <div class="callout note mt"><b>Who signs.</b> The data protection officer. The logs were collected to send notices; analysing them for a test is a further use, and he decides whether the page covers it.</div>
-  <aside class="notes"><p>The course's references for this paragraph are the Personal Data Protection Law with its Implementing Regulation and the General Rules for Secondary Use of Data, all published by SDAIA and listed in the course sources. The slide describes how the fictional office works; it does not restate the texts. Tell participants to read both before writing such a paragraph at work, and to ask their own data protection officer.</p></aside>
+  <div class="callout note mt"><b>Who signs.</b> The data protection officer, who decides if this further use of the logs is covered.</div>
+  <aside class="notes"><p>The course's references for this paragraph are the Personal Data Protection Law with its Implementing Regulation and the General Rules for Secondary Use of Data, all published by SDAIA and listed in the course sources. The slide describes how the fictional office works; it does not restate the texts. Tell participants to read both before writing such a paragraph at work, and to ask their own data protection officer.</p><p>The logs were collected to send notices. Analysing them for a test is a further use of the same data, which is why the data protection officer signs the page.</p></aside>
 </section>
 
 <section class="slide" id="checklist-needs-a-reader" data-lo="LO2 LO6" data-label="A reader">
   <div class="kicker">Lab 1.4, step 5</div>
-  <h2>A script can check that a unit is written, not that it is the right one</h2>
+  <h2>A script checks that a unit is written, not that it is right</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>The neighbour's page states a unit: the renewal notice. The mechanical check gives it a tick.</li>
+      <li>The neighbour's page names a unit, the renewal notice. The script ticks it.</li>
       <li>A reader fails it: a holder with three permits sits in both arms.</li>
-      <li>Its "primary metric" is two metrics with the choice left open. The script sees a name and a definition.</li>
+      <li>Its "primary metric" is two metrics, the choice left open. The script ticks that too.</li>
       <li>By the key, the page fails 8 of the 12 items.</li>
     </ul>
-    <div class="card c-coral"><h4>The rule for reviews</h4><p class="small mb0">The checklist is a list of questions for a person. Read the page, answer each question in your own words, and sign only what you could defend to the director.</p></div>
+    <div class="card c-coral"><h4>The rule for reviews</h4><p class="small mb0">The checklist is questions for a person. Answer each in your own words; sign only what you could defend to the director.</p></div>
   </div>
-  <aside class="notes"><p>Solution run of lab 1.4: the mechanical check and the key differ on C3 and C4. This slide is the first step towards the sixth outcome, reviewing someone else's work, which is the whole of Day 3 session 4 and a fifth of the capstone.</p></aside>
+  <aside class="notes"><p>Solution run of lab 1.4: the mechanical check and the key differ on C3 and C4. This slide is the first step towards the sixth outcome, reviewing someone else's work, which is the whole of Day 3 session 4 and a fifth of the capstone.</p><p>The script sees only that a field has a name and a definition, so it ticks both. A reviewer reads the page itself and answers each of the twelve questions in their own words.</p></aside>
 </section>
 
 <section class="slide" id="check-after-data" data-lo="LO2">
@@ -462,9 +462,9 @@
   <div class="kicker">Day 1</div>
   <h2>Three things to keep</h2>
   <div class="cols cols-3">
-    <div class="card c-teal"><h4>The coin makes the claim</h4><p class="small mb0">Only random assignment removes what you did not measure. A volunteer comparison was wrong by 15 points in every one of 200 repetitions.</p></div>
+    <div class="card c-teal"><h4>The coin makes the claim</h4><p class="small mb0">Only random assignment removes what you did not measure. Volunteer gaps missed by 15 points in all 200 runs.</p></div>
     <div class="card c-cyan"><h4>The unit is who lands in an arm</h4><p class="small mb0">Holders, applicants, staff pools. 10,888 visits are 21 units.</p></div>
-    <div class="card c-purple"><h4>Decide before you look</h4><p class="small mb0">One primary metric, a minimum effect with a reason, guardrails with thresholds, a fixed end, an analysis plan. On one page, read by someone else.</p></div>
+    <div class="card c-purple"><h4>Decide before you look</h4><p class="small mb0">One primary metric, a reasoned minimum effect, guardrails with thresholds, a fixed end, an analysis plan. One page, read by someone else.</p></div>
   </div>
   <aside class="notes"><p>Ask each participant for the one item of their page they are least sure of. Most will say the sample size. That is tomorrow.</p></aside>
 </section>
@@ -472,10 +472,10 @@
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Before Day 2</div>
   <h1>Is 9,200 per arm right?</h1>
-  <p class="lead">Your page says 9,200 holders per arm and 28 days. Tomorrow you compute the first number, check it by simulation, and find out why the second is three times longer than the first requires.</p>
+  <p class="lead">Your page says 9,200 holders per arm and 28 days. Tomorrow you compute and simulate the first number, and see why 28 days is three times what it needs.</p>
   <ul class="bullets">
     <li>Keep your completed pre-registration at hand.</li>
     <li>Recall from DS-201: the standard error of a proportion, and what a p-value is.</li>
   </ul>
-  <aside class="notes"><p>Nothing to install tonight. Participants who could not run the notebooks today should run the setup check again before the morning.</p></aside>
+  <aside class="notes"><p>Nothing to install tonight. Participants who could not run the notebooks today should run the setup check again before the morning.</p><p>Tomorrow participants compute the size per arm, check it by simulation, and find out why the 28 days on the page are three times longer than 9,200 holders per arm require.</p></aside>
 </section>

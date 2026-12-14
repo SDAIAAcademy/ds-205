@@ -1,13 +1,13 @@
 {
- "metrics": [
-  0.641,
-  0.055,
-  0.055
- ],
  "one_look": 0.055,
  "peek": [
   0.278,
   5.0
+ ],
+ "rtm": [
+  1.0,
+  4.961348297262391,
+  0.046
  ],
  "table": [
   [
@@ -16,14 +16,14 @@
    0.055
   ],
   [
-   "many metrics: any of twenty",
-   0.641,
-   0.055
-  ],
-  [
    "wrong unit: page views for applicants",
    0.34,
    0.058
+  ],
+  [
+   "regression to the mean: latest 10% before and after",
+   1.0,
+   0.046
   ]
  ],
  "unit": [

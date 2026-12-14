@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-205",
   "code": "DS-205",
-  "version": "2027.2.0",
+  "version": "2027.3.0",
   "lang": "en",
   "title": {
     "en": "Designing and Reading Experiments",
@@ -50,13 +50,13 @@
     },
     {
       "id": "LO4",
-      "text": "Analyse a completed two-arm experiment with a difference in proportions, a confidence interval and a sample ratio mismatch test, given a synthetic log of 60,000 renewal notices",
+      "text": "Analyse a completed two-arm experiment as assigned (intention to treat), with a difference in proportions, a confidence interval and checks for missing units and differential dropout, given a synthetic log of 60,000 renewal notices",
       "level": "Applied",
       "evidence": "a result note with estimate, interval, checks and a recommendation"
     },
     {
       "id": "LO5",
-      "text": "Measure by simulation the false-positive rate caused by peeking, many metrics and analysis at the wrong unit, given simulated A/A tests with no true effect",
+      "text": "Measure by simulation the false wins produced by peeking, by analysis at the wrong unit and by choosing extreme units (regression to the mean), given simulated tests with no true effect",
       "level": "Applied",
       "evidence": "a table of false-win rates for each trap, with and without the correct procedure"
     },
@@ -266,7 +266,7 @@
       "deck": "slides/day2.html",
       "sessions": [
         {
-          "title": "Power and the minimum effect",
+          "title": "Power and a not-worse margin",
           "outcomes": [
             "Explain power and the two errors a test can make",
             "Compute the sample size per arm for a minimum effect by formula",
@@ -445,46 +445,46 @@
       "deck": "slides/day3.html",
       "sessions": [
         {
-          "title": "Did randomisation work",
+          "title": "Missing units and analysis as assigned",
           "outcomes": [
-            "Test whether the arm counts match the planned split",
-            "Read a balance table and locate the segment in which an assignment or logging fault sits",
-            "Decide which rows to analyse after a failed check and say why"
+            "Check the counts and the balance of the arms and locate where units went missing",
+            "Recognise differential dropout and measure the bias it adds to an estimate",
+            "Analyse as assigned (intention to treat) and explain how partial take-up dilutes the effect"
           ],
           "lo": [
             "LO4"
           ],
           "lab": {
             "id": "3.1",
-            "title": "Ratio and balance on the export",
-            "summary": "Run the sample ratio check and a balance table on the platform's export of the reminder test, find where rows went missing and decide what to analyse.",
+            "title": "Who is missing, and what to analyse",
+            "summary": "Count and balance the arms of the platform's export, locate the holders it lost, show that they differ from the rest, and set the export's estimate beside the estimate as assigned and its scaling by take-up.",
             "minutes": 25,
             "href": "D3_1_ratio_balance.ipynb",
             "steps": [
               {
-                "text": "The sample ratio check on the export",
-                "minutes": 5
+                "text": "Count the arms of the export",
+                "minutes": 4
               },
               {
                 "text": "A balance table of four covariates",
+                "minutes": 5
+              },
+              {
+                "text": "Locate the loss by channel and week",
+                "minutes": 5
+              },
+              {
+                "text": "Who is missing: compare with the test as assigned",
+                "minutes": 5
+              },
+              {
+                "text": "Three estimates: the export, as assigned, and per holder reached",
                 "minutes": 6
-              },
-              {
-                "text": "Locate the fault by channel and week",
-                "minutes": 6
-              },
-              {
-                "text": "Compare with the test as assigned",
-                "minutes": 4
-              },
-              {
-                "text": "Measure what the faulty export would have claimed",
-                "minutes": 4
               }
             ],
-            "stretch": "How often does a healthy 50/50 assignment of 60,000 fail the check at 0.001? Simulate it"
+            "stretch": "Drop 1,014 reminder-arm holders at random instead: how much bias is left?"
           },
-          "summary": "Before any result is read: the sample ratio check, the balance table and analysis as assigned"
+          "summary": "Before any result: counts, balance, who is missing, differential dropout and analysis as assigned"
         },
         {
           "title": "Estimate, interval and effect",
@@ -533,19 +533,19 @@
           "summary": "The difference in proportions with its interval, read against the minimum effect, with guardrails and one subgroup"
         },
         {
-          "title": "False wins by simulation",
+          "title": "False wins and regression to the mean",
           "outcomes": [
-            "Simulate A/A tests and count false wins",
-            "Measure the false-win rate of peeking, of twenty metrics and of analysis at the wrong unit",
-            "Apply the correct procedure to each trap and show that the rate returns to 5%"
+            "Simulate tests with no true effect and count false wins",
+            "Measure the false wins of peeking, of analysis at the wrong unit and of before-and-after comparisons on extreme units",
+            "Apply the correct procedure to each trap and show that the rate returns to about 5%"
           ],
           "lo": [
             "LO5"
           ],
           "lab": {
             "id": "3.3",
-            "title": "A thousand A/A tests",
-            "summary": "Run 1,000 A/A tests with no true effect under three traps, daily peeking, twenty metrics and page views analysed in place of applicants, and tabulate the false-win rate with and without the correct procedure.",
+            "title": "A thousand tests of nothing",
+            "summary": "Simulate 1,000 tests with no true effect under three traps, daily peeking, page views analysed in place of applicants and a letter judged by the holders chosen for being latest, and tabulate the false-win rate with and without the correct procedure.",
             "minutes": 25,
             "href": "D3_3_false_wins.ipynb",
             "steps": [
@@ -558,7 +558,7 @@
                 "minutes": 7
               },
               {
-                "text": "Twenty metrics: any win, then a correction",
+                "text": "Regression to the mean: the latest holders, measured again",
                 "minutes": 6
               },
               {
@@ -572,7 +572,7 @@
             ],
             "stretch": "Peek once a week only, four looks: how much of the damage remains?"
           },
-          "summary": "How peeking, many metrics and the wrong unit of analysis manufacture wins when nothing differs, measured by A/A tests"
+          "summary": "How peeking, the wrong unit and choosing extreme units manufacture wins when nothing differs"
         },
         {
           "title": "Reviewing a reported result",

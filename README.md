@@ -31,8 +31,8 @@ Participants design randomised experiments for a fictional municipal permits off
 | Unit | Title | Sessions | Slides |
 |---|---|---|---|
 | Day 1 | Design | Which claims need an experiment; Decision, hypothesis and metrics; Choosing the unit of randomisation; Pre-registration | [`slides/day1.html`](slides/day1.html) |
-| Day 2 | Size and run | Power and the minimum effect; Power by simulation; Cluster randomisation; Run time and seasonality | [`slides/day2.html`](slides/day2.html) |
-| Day 3 | Read the result | Did randomisation work; Estimate, interval and effect; False wins by simulation; Reviewing a reported result | [`slides/day3.html`](slides/day3.html) |
+| Day 2 | Size and run | Power and a not-worse margin; Power by simulation; Cluster randomisation; Run time and seasonality | [`slides/day2.html`](slides/day2.html) |
+| Day 3 | Read the result | Missing units and analysis as assigned; Estimate, interval and effect; False wins and regression to the mean; Reviewing a reported result | [`slides/day3.html`](slides/day3.html) |
 | Capstone | Capstone: the design and analysis pack and its defence |  | [`slides/capstone.html`](slides/capstone.html) |
 <!-- /academy:units -->
 
@@ -78,9 +78,9 @@ Every lab is a notebook in `labs/`. Open it in Google Colab from the course page
 | 2.2 | Day 2 · Session 2 | Power by simulation | [`D2_2_power_simulation.ipynb`](labs/D2_2_power_simulation.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_2_power_simulation.ipynb) |
 | 2.3 | Day 2 · Session 3 | 24 branches, 12 and 12 | [`D2_3_branch_clusters.ipynb`](labs/D2_3_branch_clusters.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_3_branch_clusters.ipynb) |
 | 2.4 | Day 2 · Session 4 | Choose the run time | [`D2_4_run_time.ipynb`](labs/D2_4_run_time.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_4_run_time.ipynb) |
-| 3.1 | Day 3 · Session 1 | Ratio and balance on the export | [`D3_1_ratio_balance.ipynb`](labs/D3_1_ratio_balance.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb) |
+| 3.1 | Day 3 · Session 1 | Who is missing, and what to analyse | [`D3_1_ratio_balance.ipynb`](labs/D3_1_ratio_balance.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb) |
 | 3.2 | Day 3 · Session 2 | Analyse the reminder test | [`D3_2_reminder_result.ipynb`](labs/D3_2_reminder_result.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_2_reminder_result.ipynb) |
-| 3.3 | Day 3 · Session 3 | A thousand A/A tests | [`D3_3_false_wins.ipynb`](labs/D3_3_false_wins.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb) |
+| 3.3 | Day 3 · Session 3 | A thousand tests of nothing | [`D3_3_false_wins.ipynb`](labs/D3_3_false_wins.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb) |
 | 3.4 | Day 3 · Session 4 | Review a write-up | [`D3_4_review_memo.ipynb`](labs/D3_4_review_memo.ipynb) · [Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_4_review_memo.ipynb) |
 <!-- /academy:labs -->
 

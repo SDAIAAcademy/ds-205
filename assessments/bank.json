@@ -29,7 +29,7 @@
       "session": 1,
       "slide": "three-designs",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -60,7 +60,7 @@
       "session": 1,
       "slide": "groups-that-chose",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -91,7 +91,7 @@
       "session": 1,
       "slide": "bias-is-not-noise",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -122,7 +122,7 @@
       "session": 1,
       "slide": "quasi-rests-on-an-assumption",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -153,7 +153,7 @@
       "session": 1,
       "slide": "three-designs",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -184,7 +184,7 @@
       "session": 1,
       "slide": "when-not-to-randomise",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -215,7 +215,7 @@
       "session": 2,
       "slide": "decision-first",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -234,7 +234,7 @@
       "session": 2,
       "slide": "minimum-effect-from-costs",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -265,7 +265,7 @@
       "session": 2,
       "slide": "minimum-effect-from-costs",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -296,7 +296,7 @@
       "session": 2,
       "slide": "guardrails-with-thresholds",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -327,7 +327,7 @@
       "session": 3,
       "slide": "notices-of-one-holder",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -358,7 +358,7 @@
       "session": 3,
       "slide": "interference-between-units",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -377,7 +377,7 @@
       "session": 3,
       "slide": "rows-are-not-units",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -408,7 +408,7 @@
       "session": 4,
       "slide": "analysis-plan",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -439,7 +439,7 @@
       "session": 4,
       "slide": "why-write-it-down",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -463,7 +463,7 @@
       "session": 4,
       "slide": "one-page-twelve-items",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -494,7 +494,7 @@
       "session": 1,
       "slide": "two-ways-to-be-wrong",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -513,7 +513,7 @@
       "session": 1,
       "slide": "halve-the-effect",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -544,7 +544,7 @@
       "session": 1,
       "slide": "what-drives-the-size",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -563,7 +563,7 @@
       "session": 1,
       "slide": "size-for-two-points",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -594,7 +594,7 @@
       "session": 1,
       "slide": "not-worse-four-results",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 90
     },
@@ -625,7 +625,7 @@
       "session": 2,
       "slide": "simulated-power",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -656,7 +656,7 @@
       "session": 2,
       "slide": "simulate-the-plan",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -675,7 +675,7 @@
       "session": 3,
       "slide": "design-effect",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -706,7 +706,7 @@
       "session": 3,
       "slide": "what-buys-power-in-clusters",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -737,7 +737,7 @@
       "session": 3,
       "slide": "visit-level-analysis",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -768,7 +768,7 @@
       "session": 3,
       "slide": "pairing-recovers-power",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -799,7 +799,7 @@
       "session": 4,
       "slide": "whole-cycles",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -830,7 +830,7 @@
       "session": 4,
       "slide": "short-test-different-question",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -861,7 +861,7 @@
       "session": 4,
       "slide": "outcome-window-and-novelty",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -892,7 +892,7 @@
       "session": 1,
       "slide": "checks-before-result",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -923,7 +923,7 @@
       "session": 1,
       "slide": "sample-ratio-check",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -952,9 +952,9 @@
       ],
       "day": "day3",
       "session": 1,
-      "slide": "coin-was-fair",
+      "slide": "intention-to-treat",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -973,7 +973,7 @@
       "session": 2,
       "slide": "estimate-and-interval",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1004,7 +1004,7 @@
       "session": 2,
       "slide": "reading-against-the-minimum",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1035,7 +1035,7 @@
       "session": 2,
       "slide": "guardrails-with-intervals",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1066,7 +1066,7 @@
       "session": 2,
       "slide": "subgroups-with-care",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1097,14 +1097,14 @@
       "session": 2,
       "slide": "result-in-two-sentences",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
     {
       "id": "q-traps-01",
       "type": "single",
-      "prompt": "A team runs 200 A/A tests on its platform, each analysed once at a 5% level with one metric at the right unit. About how many should come out significant if the platform is healthy?",
+      "prompt": "A team simulates 200 tests in which nothing differs between the arms, each analysed once at a 5% level with one metric at the right unit. About how many should come out significant if the platform is healthy?",
       "options": [
         "None, since the two arms get the same thing",
         "About 10",
@@ -1128,7 +1128,7 @@
       "session": 3,
       "slide": "aa-tests",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1159,57 +1159,7 @@
       "session": 3,
       "slide": "peeking",
       "level": "analyze",
-      "pool": "practice",
-      "weight": 1,
-      "timer": 75
-    },
-    {
-      "id": "q-traps-03",
-      "type": "numeric",
-      "prompt": "A dashboard shows 10 unrelated metrics for an A/A test, each tested at a 5% level. What is the chance, in per cent, that at least one is significant? Answer to the nearest whole number (0.95 to the power 10 is 0.599).",
-      "answer": 40,
-      "tolerance": 0.6,
-      "unit": "%",
-      "explanation": "The chance that none of ten crosses is 0.95 to the power 10 = 0.599. The chance that at least one does is 1 − 0.599 = 0.401, about 40%.",
-      "lo": [
-        "LO5"
-      ],
-      "day": "day3",
-      "session": 3,
-      "slide": "twenty-metrics",
-      "level": "apply",
-      "pool": "practice",
-      "weight": 1,
-      "timer": 75
-    },
-    {
-      "id": "q-traps-04",
-      "type": "single",
-      "prompt": "A team wants to look at 15 metrics after its test and still keep the chance of a false win near 5%. Which plan achieves that?",
-      "options": [
-        "Decide on one primary metric named in advance",
-        "Report whichever of the 15 has the smallest p-value",
-        "Test each of the 15 at 5% and report all that cross",
-        "Raise the sample size until one metric crosses"
-      ],
-      "correct": [
-        0
-      ],
-      "misconceptions": [
-        "",
-        "Selects the winner after the fact, which is the trap itself",
-        "Keeps 5% per metric and lets the chance of at least one false win grow past half",
-        "Adds peeking to many comparisons"
-      ],
-      "explanation": "Either one pre-registered primary metric carries the decision, or the 15 are corrected for their number, for example with Holm's method. The other metrics can still be reported as exploratory.",
-      "lo": [
-        "LO5"
-      ],
-      "day": "day3",
-      "session": 3,
-      "slide": "twenty-metrics",
-      "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1240,7 +1190,7 @@
       "session": 3,
       "slide": "wrong-unit-of-analysis",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1271,7 +1221,7 @@
       "session": 3,
       "slide": "one-planned-look",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1302,7 +1252,7 @@
       "session": 4,
       "slide": "review-order",
       "level": "understand",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1333,7 +1283,7 @@
       "session": 4,
       "slide": "seven-flaws",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1364,7 +1314,7 @@
       "session": 4,
       "slide": "recompute-two-claims",
       "level": "apply",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1395,7 +1345,7 @@
       "session": 4,
       "slide": "flaw-consequence-decision",
       "level": "evaluate",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
@@ -1426,40 +1376,507 @@
       "session": 4,
       "slide": "finding-nobody-wanted",
       "level": "analyze",
-      "pool": "practice",
+      "pool": "checkpoint",
       "weight": 1,
       "timer": 75
     },
     {
-      "id": "q-review-06",
+      "id": "q-design-21",
       "type": "single",
-      "prompt": "A new, brightly coloured button was tested for 5 days and raised clicks by 4 points. The write-up projects the gain over a full year. Which doubt should the review raise first?",
+      "prompt": "A city's permits office offered holders an optional online workshop on renewing their permits. Of 6,400 holders, 1,600 signed up for the workshop. They renewed on time 79% of the time, against 63% for the other 4,800 holders. Both groups had the same share of holders who were late at their previous renewal. What is the main reason to doubt that the workshop caused the 16-point gap?",
       "options": [
-        "The first reaction to something new may fade",
-        "Clicks cannot be measured reliably over five days",
-        "A gain of 4 points is too large to be believed",
-        "Buttons should be tested on branches, not on users"
+        "Holders who chose to sign up may differ in traits nobody measured, such as being organised.",
+        "With only 1,600 holders in the workshop, chance alone could easily produce a gap of 16 points.",
+        "The two groups have unequal sizes, 1,600 and 4,800, so their rates cannot be compared fairly.",
+        "The workshop was online, so holders without internet access were left out of both groups."
       ],
       "correct": [
         0
       ],
       "misconceptions": [
         "",
-        "Questions the measurement where the issue is what the window represents",
-        "Rejects a result for its size alone",
-        "Changes the unit without a reason from the design"
+        "Confuses bias with noise: the standard error of the gap is only about 1.2 points",
+        "Believes groups must be equal in size to be compared; unequal sizes widen the interval but do not bias it",
+        "Confuses whom the result applies to with how the two groups were formed"
       ],
-      "explanation": "A short test of a visible change measures the reaction at its peak. Projecting it over a year assumes that the novelty never wears off; the effect by week over a longer run would show whether it does.",
+      "explanation": "Holders chose whether to sign up, so the two groups can differ in traits such as being organised, which also drive on-time renewal. Matching on one measured trait (previous lateness) does not balance the traits nobody measured; only random assignment does that. Chance is not the issue: the standard error of the gap is √(0.79 × 0.21 / 1,600 + 0.63 × 0.37 / 4,800) = √(0.000104 + 0.000049) ≈ 0.012, about 1.2 points, so a 16-point gap is not noise. Unequal group sizes and who is covered do not bias a comparison.",
+      "lo": [
+        "LO1"
+      ],
+      "day": "day1",
+      "session": 1,
+      "slide": "groups-that-chose",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-metrics-21",
+      "type": "single",
+      "prompt": "A renewal reminder costs 0.36 SAR per holder, including the replies and complaints it brings. Each late renewal costs the office 15 SAR of staff time. On-time renewal is 68% today. What minimum effect should the pre-registration state?",
+      "options": [
+        "0.024 points: the cost of one reminder divided by the cost of one late renewal.",
+        "1.2 points: the smallest gain that the office's yearly traffic could detect with 80% power.",
+        "1.6 points: a gain of 2.4% of today's on-time renewal rate of 68%.",
+        "2.4 points: the gain at which reminders cost no more than the late renewals they save."
+      ],
+      "correct": [
+        3
+      ],
+      "misconceptions": [
+        "Leaves the cost ratio as a fraction and forgets to turn it into percentage points",
+        "Sets the minimum effect from what the data can detect instead of from what changes the decision",
+        "Reads the break-even as a relative change of the baseline rate instead of a gain in points",
+        ""
+      ],
+      "explanation": "Break-even is the cost per holder divided by the saving per late renewal avoided: 0.36 / 15 = 0.024, that is 2.4 percentage points (from 68% to 70.4%). Below 2.4 points the reminder costs more than it saves, so this is the smallest gain that changes the decision. 2.4% of 68% would be only 0.024 × 68 = 1.6 points, and what the traffic can detect sets the size of the test, not the minimum effect.",
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 2,
+      "slide": "minimum-effect-from-costs",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-unit-21",
+      "type": "single",
+      "prompt": "A city's vehicle licensing service will test a new counter routine in its 26 service centres. Visitors in a centre share one queue and one counter team. Four pairs of neighbouring centres share counter staff, who move between the two centres of their pair each week. The baseline log holds 12,480 visits over four weeks. How many units of randomisation does the test have?",
+      "options": [
+        "13 units: the half of the 26 centres that will receive the new counter routine.",
+        "22 units: each pair of centres that shares counter staff counts as one unit.",
+        "26 units: one coin for each centre, since staff who move still work in one centre a day.",
+        "12,480 units: one coin for each visit, since every visit has its own outcome."
+      ],
+      "correct": [
+        1
+      ],
+      "misconceptions": [
+        "Counts only the units in the new-routine arm, not all the units the coin is tossed for",
+        "",
+        "Believes staff who work in one centre a day cannot carry the routine to the other centre of their pair",
+        "Counts log rows as units, although visitors in a centre share one queue and one team"
+      ],
+      "explanation": "Visitors share a queue and a team, so the coin cannot be tossed per visit: the centre is the smallest possible unit. Staff move within four pairs, so each pair must land in one arm. The 8 paired centres form 4 units and the other 26 − 8 = 18 centres are 18 units: 18 + 4 = 22 units, 11 per arm. The 12,480 visits are rows, not units.",
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 3,
+      "slide": "interference-between-units",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-prereg-21",
+      "type": "multi",
+      "prompt": "A draft pre-registration for the online form test reads:\nDecision: adopt the new form if completion rises by at least 4 points; otherwise keep the old one.\nPrimary metric: completion within 7 days, or time on the form if completion does not move.\nStop rule: 21 days, with a look each week; stop early if the gain is significant.\nChecks: sample ratio and balance on device and language, before the result.\nWhich lines fail the reviewer's checklist? (Choose TWO.)",
+      "options": [
+        "The decision line, because the action for each result should be chosen once the data are in.",
+        "The primary metric line, because it leaves open which metric decides until the data are in.",
+        "The stop rule line, because a weekly look can end the test early on a chance win.",
+        "The checks line, because balance should be checked only when the result looks surprising."
+      ],
+      "correct": [
+        1,
+        2
+      ],
+      "misconceptions": [
+        "Believes the decision should wait for the data, which lets the result choose the action",
+        "",
+        "",
+        "Treats a check as something to run when the result disappoints, which turns it into a search for an excuse"
+      ],
+      "explanation": "The checklist needs exactly one primary metric with its window; 'or time on the form' lets the analyst choose the deciding metric after seeing the data. It also needs a fixed end with no early stop for success; weekly looks that can stop on a significant gain raise the false-win rate well above 5%. The decision and checks lines meet the checklist: an action for each result, and two checks promised before the result is read.",
+      "lo": [
+        "LO2"
+      ],
+      "day": "day1",
+      "session": 4,
+      "slide": "one-page-twelve-items",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-power-21",
+      "type": "single",
+      "prompt": "An analyst sized a test of a new payment reminder at 5,200 holders per arm. That size gives 80% power for a minimum effect of 2.5 points at a 5% level. The director now says the reminder pays for itself from a gain of 1.5 points. The baseline rate and both error rates stay the same. About how many holders per arm does the test need now?",
+      "options": [
+        "About 5,200 per arm, because the baseline rate and the error rates have not changed.",
+        "About 8,700 per arm, because the size grows in line with the ratio of 2.5 to 1.5.",
+        "About 10,400 per arm, because a smaller minimum effect needs twice the planned size.",
+        "About 14,400 per arm, because the size grows with the square of that ratio."
+      ],
+      "correct": [
+        3
+      ],
+      "misconceptions": [
+        "Believes the size depends only on the baseline and the error rates, not on the minimum effect",
+        "Scales the size in proportion to the effect ratio and forgets that the effect is squared",
+        "Applies a doubling rule of thumb instead of the ratio of the effects squared",
+        ""
+      ],
+      "explanation": "The minimum effect is squared in the denominator of the size formula, so the size scales with (2.5 / 1.5)² = 1.667² = 2.78. 5,200 × 2.78 ≈ 14,400 holders per arm. Kept at 5,200, the plan is underpowered for 1.5 points: the signal falls from 1.96 + 0.84 = 2.80 to 2.80 × 1.5 / 2.5 = 1.68 standard errors, so power ≈ P(Z > 1.96 − 1.68) = P(Z > 0.28) ≈ 39%.",
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "halve-the-effect",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-power-22",
+      "type": "single",
+      "prompt": "A city's licensing office wants to test a shorter renewal letter for food-truck permits. The decision is due in 8 weeks, and only 7,000 holders renew in that time, about 3,500 per arm. No other holders or weeks are available. The size formula says 14,000 holders per arm detect a 2.5-point gain with 80% power at a 5% level. The licensing manager says the letter pays for itself from a gain of 2.5 points. The manager asks the analyst to run the test anyway and see what happens. What should the analyst advise the licensing manager?",
+      "options": [
+        "Run it as planned: 3,500 holders per arm is a large test, so a real 2.5-point gain will show.",
+        "Run it as planned: if the result is not significant, it will show that the letter does not work.",
+        "Do not run it as planned: it detects about 5 points and finds a 2.5-point gain 3 times in 10.",
+        "Do not run it as planned: it detects about 10 points, so no realistic gain could show."
+      ],
+      "correct": [
+        2
+      ],
+      "misconceptions": [
+        "Judges a test by its thousands of holders instead of by its power for the effect that matters",
+        "Reads a non-significant result from an underpowered test as proof that the letter has no effect",
+        "",
+        "Scales the detectable effect with the size ratio itself instead of with its square root"
+      ],
+      "explanation": "The size scales with 1 / effect², so the detectable effect scales with 1 / √n: 2.5 × √(14,000 / 3,500) = 2.5 × √4 = 2.5 × 2 = 5 points. At a quarter of the size, a true 2.5-point gain sits (1.96 + 0.84) / 2 = 1.40 standard errors from zero, so power ≈ P(Z > 1.96 − 1.40) = P(Z > 0.56) ≈ 0.29: about 3 runs in 10 find it. A non-significant result from such a test would not show that the letter fails.",
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "what-drives-the-size",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "q-power-23",
+      "type": "single",
+      "prompt": "The permits office tested e-mail-only renewal notices in place of e-mail plus a posted paper copy, saving 1.10 SAR per holder. The pre-registration fixed a not-worse margin of 1.5 points on on-time renewal. With 9,400 holders per arm, the difference was −0.6 points, with a standard error of 0.66 points. The operations lead now proposes a margin of 2 points. Which conclusion does the evidence support?",
+      "options": [
+        "Not worse: the difference is not significant, so the two ways of sending work about the same.",
+        "Not worse: with the margin widened to 2 points, the whole interval now lies above −2.",
+        "Worse: the estimate is below zero, so e-mail only lowers on-time renewal by 0.6 points.",
+        "Not shown: the 95% interval reaches about −1.9 points, below minus the margin of 1.5."
+      ],
+      "correct": [
+        3
+      ],
+      "misconceptions": [
+        "Reads 'no significant difference' as 'not worse', although the interval still holds losses beyond the margin",
+        "Moves the margin after seeing the result, when it had to be fixed in advance with its cost reason",
+        "Reads the sign of the estimate as a verdict and ignores an interval that also holds zero",
+        ""
+      ],
+      "explanation": "The 95% interval is −0.6 ± 1.96 × 0.66 = −0.6 ± 1.29, from −1.89 to +0.69 points. 'Not worse' needs the whole interval above minus the margin, −1.5. The lower end, −1.89, is below it, so 'not worse' is not shown. A non-significant difference is not 'not worse', and the margin was fixed before the data with its cost reason, so it cannot be widened after the result. The interval also holds zero, so 'worse' is not shown either.",
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 1,
+      "slide": "not-worse-four-results",
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-sim-21",
+      "type": "single",
+      "prompt": "The formula's size promises 80% power. A simulation runs the planned analysis 400 times at that size, with the minimum effect as the true effect. 306 runs are significant. What should the analyst conclude?",
+      "options": [
+        "The design falls short of 80%, so add about 5% more holders per arm and stop there.",
+        "The power is exactly 76.5%, since the seed makes every rerun give the same count.",
+        "The result is within counting error of 80%; run more simulated tests to narrow it.",
+        "The seed was unlucky, so rerun with new seeds until one of the runs reaches 80%."
+      ],
+      "correct": [
+        2
+      ],
+      "misconceptions": [
+        "Treats a share counted over 400 runs as exact and ignores its counting error",
+        "Confuses a repeatable result with a precise one: the seed fixes the count, not its error",
+        "",
+        "Shops for a seed that gives the wanted answer, which hides the counting error instead of reducing it"
+      ],
+      "explanation": "306 / 400 = 76.5%. A share counted over 400 runs has a standard error of √(0.765 × 0.235 / 400) = √0.000449 ≈ 0.021, about 2.1 points. Two standard errors span about 72.3% to 80.7%, which includes the 80% the formula promises. More runs narrow it: 4,000 runs give about ±1.3 points (two standard errors of √(0.765 × 0.235 / 4,000) ≈ 0.0067).",
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 2,
+      "slide": "simulated-power",
+      "level": "understand",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-cluster-21",
+      "type": "single",
+      "prompt": "A city's water utility will test a new bill layout. Bills are printed by district office, so whole offices are randomised: 15 offices get the new layout and 15 keep the old one. Each office bills about 400 customers in the test month, so each arm has about 6,000 customers. Baseline data give an intraclass correlation (ICC) of 0.01 for paying on time. The formula says 1,500 independent customers per arm detect the minimum effect with 80% power. The utility has 40 district offices in all. What should the analyst tell the finance director?",
+      "options": [
+        "Run it as planned: 6,000 customers per arm are four times the 1,500 the formula needs.",
+        "Run it as planned: a design effect of about 1.01 still leaves about 5,940 per arm.",
+        "Too small: each arm is worth about 1,200 customers; use about 19 offices per arm.",
+        "Too small: run two months so each office doubles its customers and each arm reaches 2,400."
+      ],
+      "correct": [
+        2
+      ],
+      "misconceptions": [
+        "Ignores the clustering and counts every customer as an independent unit",
+        "Uses 1 + ICC as the design effect and leaves out the number of customers per office",
+        "",
+        "Assumes more customers per office add information in proportion, when the design effect grows with them"
+      ],
+      "explanation": "The design effect is 1 + (m − 1) × ICC = 1 + (400 − 1) × 0.01 = 4.99. Each arm is worth 6,000 / 4.99 ≈ 1,200 independent customers, short of 1,500. Offices needed per arm: 1,500 × 4.99 / 400 ≈ 18.7, so 19 per arm, 38 of the 40 offices (19 × 400 / 4.99 ≈ 1,523). Doubling customers per office does not do it: 1 + 799 × 0.01 = 8.99, and 12,000 / 8.99 ≈ 1,335 per arm.",
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 3,
+      "slide": "design-effect",
+      "level": "evaluate",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "q-runtime-21",
+      "type": "single",
+      "prompt": "A city's permits office will test a new renewal text. The size formula asks for 8,000 holders per arm, 16,000 in all. Notices reach about 1,500 holders a day from Sunday to Thursday, 600 on Friday and 900 on Saturday. Most permits fall due at the month-end, and from the 26th both traffic and the baseline rate change. The new text will be sent all year, month-ends included. The test starts on Sunday the 10th of a 30-day month. The primary metric is complete 10 days after the last notice. The director needs the result within 5 weeks of the start. How long should the test run?",
+      "options": [
+        "12 days, ending on the day that the planned 16,000 holders are reached.",
+        "14 days, two whole weeks that pass the planned size of 16,000 holders.",
+        "21 days, three whole weeks that take in the month-end days from the 26th.",
+        "28 days, four whole weeks so that the 10-day outcome window falls inside the test."
+      ],
+      "correct": [
+        2
+      ],
+      "misconceptions": [
+        "Stops when the size is reached, so the test covers part of a week and no month-end",
+        "Runs whole weeks but misses the month-end, when both traffic and the baseline rate change",
+        "",
+        "Mixes up the outcome window with the run: the window follows the last notice, and 28 + 10 = 38 days misses the deadline"
+      ],
+      "explanation": "Weekly traffic is 5 × 1,500 + 600 + 900 = 9,000. One week gives 9,000; four more weekdays at 1,500 give 15,000 and the fifth gives 16,500, so the size is reached on day 12, Thursday the 21st. Two whole weeks end on Saturday the 23rd, before the month-end. Three whole weeks end on Saturday the 30th and include the 26th to the 30th. The result is complete on day 21 + 10 = 31, inside the 35 days allowed.",
+      "lo": [
+        "LO3"
+      ],
+      "day": "day2",
+      "session": 4,
+      "slide": "whole-cycles",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 120
+    },
+    {
+      "id": "q-dropout-21",
+      "type": "multi",
+      "prompt": "A city's employment service tested a coaching call for job seekers, with course completion taken from a follow-up survey.\nAssigned by a seeded coin: 3,000 job seekers per arm; 54% of each arm had completed a previous course.\nReturned the survey: coaching 2,940; no coaching 2,460.\nCompleted a previous course, among those who returned it: coaching 54%; no coaching 59%.\nPrefers Arabic, at assignment: coaching 61.2%; no coaching 60.8% (p = 0.75).\nWhich findings show that the losses have broken the comparison between the arms? (Choose TWO.)",
+      "options": [
+        "The survey lost 18% of the job seekers without coaching, against 2% of those with coaching.",
+        "Those lost without coaching had completed far fewer previous courses than those who stayed.",
+        "The share preferring Arabic differs by 0.4 points between the arms, with p = 0.75.",
+        "Only 5,400 of the 6,000 surveys came back, which lowers the power of the test."
+      ],
+      "correct": [
+        0,
+        1
+      ],
+      "misconceptions": [
+        "",
+        "",
+        "Treats a small chance difference on a trait fixed before the test as a broken comparison",
+        "Confuses a loss of power with a loss of comparability: a smaller sample widens the interval but does not bias it"
+      ],
+      "explanation": "Losses after assignment: 3,000 − 2,460 = 540 (18%) without coaching and 3,000 − 2,940 = 60 (2%) with coaching. Those lost without coaching had completed a previous course at (0.54 × 3,000 − 0.59 × 2,460) / 540 = (1,620 − 1,451) / 540 ≈ 31%, against 59% of those who stayed. The no-coaching arm that remains is a selected, stronger group, so a comparison of course completion among those surveyed no longer compares like with like; with no outcome for those lost, analysing as assigned cannot repair it. A 0.4-point gap with p = 0.75 is chance, and a smaller sample lowers power without bias.",
+      "lo": [
+        "LO4"
+      ],
+      "day": "day3",
+      "session": 1,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90,
+      "slide": "differential-dropout"
+    },
+    {
+      "id": "q-dropout-22",
+      "type": "single",
+      "prompt": "A seeded coin chose which holders the permits office offered a free call to help them renew online. Renewal records exist for every holder.\nOffered the call: 6,000 holders; 71.0% renewed on time.\nOffered and took the call: 2,400 holders; 78.5% renewed on time.\nNot offered: 6,000 holders; 67.0% renewed on time.\nWhat effect should the result note report for offering the call to every holder next year?",
+      "options": [
+        "4.0 points: everyone offered the call against everyone not offered, whether they took it or not.",
+        "10.0 points: the 4-point difference divided by the 40% of the offered holders who took the call.",
+        "11.5 points: holders who took the call against all the holders who were not offered it.",
+        "11.9 points: holders who took the call against every holder who did not take it."
+      ],
+      "correct": [
+        0
+      ],
+      "misconceptions": [
+        "",
+        "Answers a different question: this estimates the effect on those who take the call, not the effect of offering it",
+        "Compares holders who chose to take the call with an arm that also holds holders who would have declined it",
+        "Compares by the call received, mixing holders who declined by their own choice with the arm that was not offered"
+      ],
+      "explanation": "The policy is the offer, and the coin assigned the offer, so its effect is the as-assigned difference: 71.0% − 67.0% = 4.0 points. Dividing by the take-up, 4.0 / (2,400 / 6,000) = 4.0 / 0.40 = 10.0 points, estimates the effect on those who take the call, and only if the offer cannot change anything for those who decline. Comparing takers with others compares holders who chose the call, so it is biased: 78.5% − 67.0% = 11.5 points against those not offered; against everyone who did not take it, the decliners renewed (0.710 × 6,000 − 0.785 × 2,400) = 4,260 − 1,884 = 2,376 times, so (2,376 + 4,020) / 9,600 = 66.6% and 78.5% − 66.6% = 11.9 points.",
+      "lo": [
+        "LO4"
+      ],
+      "day": "day3",
+      "session": 1,
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90,
+      "slide": "intention-to-treat"
+    },
+    {
+      "id": "q-interval-21",
+      "type": "single",
+      "prompt": "The permits office tested a shorter renewal notice. The pre-registered minimum effect is 2.5 points, and the ratio and balance checks passed.\nCurrent notice: 7,500 holders; 4,950 renewed on time (66.0%).\nShorter notice: 7,500 holders; 5,040 renewed on time (67.2%).\nDifference: +1.2 points; standard error 0.77 points.\nWhich sentence should lead the result note?",
+      "options": [
+        "The shorter notice has no effect: the interval includes zero, so the gain is not real.",
+        "The data fit no gain and also gains up to about 2.7 points, so the test cannot decide.",
+        "The shorter notice helps, but too little: the estimate of 1.2 is below the minimum of 2.5.",
+        "The shorter notice works: the estimate is positive and the test had 15,000 holders."
+      ],
+      "correct": [
+        1
+      ],
+      "misconceptions": [
+        "Reads an interval that contains zero as proof of no effect, although it also holds gains above the minimum",
+        "",
+        "Reads the estimate alone, as if the whole interval sat below the minimum effect",
+        "Takes a positive estimate from a large test as proof, without reading the interval"
+      ],
+      "explanation": "The 95% interval is 1.2 ± 1.96 × 0.77 = 1.2 ± 1.51, from −0.31 to +2.71 points. It contains zero and also reaches above the minimum of 2.5, so the data are consistent with no gain and with a gain large enough to act on; the test cannot decide between them, and the note must say so. Check of the standard error: √(0.66 × 0.34 / 7,500 + 0.672 × 0.328 / 7,500) = √0.0000593 ≈ 0.0077, that is 0.77 points.",
+      "lo": [
+        "LO4"
+      ],
+      "day": "day3",
+      "session": 2,
+      "slide": "reading-against-the-minimum",
+      "level": "apply",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90
+    },
+    {
+      "id": "q-falsewin-21",
+      "type": "single",
+      "prompt": "A team tested a new queue text at the permits office, planned as 21 days with one analysis at the end. The team read the p-value every morning instead and stopped on day 6, with p = 0.03 and a gain of 5.1 points. In 500 simulated A/A tests with identical arms, the same daily rule declared 112 wins. What is the best reading of the reported win?",
+      "options": [
+        "Weak: the daily rule gave false wins in about 22% of the tests with no true effect.",
+        "Weak: 6 days is too short a run, though the daily stop rule itself was sound.",
+        "Solid: a gain of 5.1 points is far too large to come from chance alone.",
+        "Solid: a p-value of 0.03 means only a 3% chance that this win is a false one."
+      ],
+      "correct": [
+        0
+      ],
+      "misconceptions": [
+        "",
+        "Sees the short run but accepts the stop rule, which is what raised the false-win rate",
+        "Forgets that a test stopped early on a chance swing also reports a large gain",
+        "Reads the p-value of one look as the false-win risk of a rule that looked every day"
+      ],
+      "explanation": "Under the daily rule the false-win rate is 112 / 500 = 22.4%, not 5%: each look gives a wandering p-value another chance to cross 0.05. Its counting error is about √(0.224 × 0.776 / 500) ≈ 0.019, about 1.9 points, so the rate is far above 5%. A test stopped early on a chance swing also shows a large gain, so a gain of 5.1 points is what the trap produces. One analysis on day 21, as planned, keeps the rate near 5%.",
+      "lo": [
+        "LO5"
+      ],
+      "day": "day3",
+      "session": 3,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90,
+      "slide": "peeking"
+    },
+    {
+      "id": "q-falsewin-22",
+      "type": "single",
+      "prompt": "The permits office picked the 600 holders with the most late renewals in the past two years. A seeded coin gave 300 of them a coaching call before their next renewal.\nLate in the two years before: coached 64%; not coached 64%.\nLate at the next renewal: coached 37%; not coached 45%; holders not picked 23%.\nWhat is the best estimate of the effect of the coaching call?",
+      "options": [
+        "Late renewal falls by 27 points: coached holders now against the same holders before.",
+        "Late renewal falls by 8 points: coached holders against picked holders not coached.",
+        "Late renewal rises by 14 points: coached holders against all the holders not picked.",
+        "No estimate is possible, since both picked groups improved by a large amount."
+      ],
+      "correct": [
+        1
+      ],
+      "misconceptions": [
+        "Reads a before-after change in a group picked for extreme values, which falls without any change",
+        "",
+        "Compares the picked holders with a different population that was never as late",
+        "Believes regression to the mean ruins the test, although the coin inside the picked group removes it"
+      ],
+      "explanation": "Holders picked for extreme lateness improve on re-measurement without any change: the picked holders who were not coached fell from 64% to 45%, 19 points, with nothing new. The coin made the two picked groups alike, so the effect is 37% − 45% = −8 points. The before-after fall of 64 − 37 = 27 points is 8 points of effect plus 19 points of regression to the mean. The 23% of holders not picked (37 − 23 = 14) is a different population.",
+      "lo": [
+        "LO5"
+      ],
+      "day": "day3",
+      "session": 3,
+      "level": "analyze",
+      "pool": "practice",
+      "weight": 1,
+      "timer": 90,
+      "slide": "regression-to-the-mean"
+    },
+    {
+      "id": "q-review-21",
+      "type": "single",
+      "prompt": "A write-up of a test in a city's 30 social-services centres reports:\nDesign: 15 centres got a new counter routine by a coin; 15 kept the old one.\nMinimum effect: a 3-minute cut in the average wait.\nResult: a 4.2-minute cut, p < 0.001, with 18,600 visits as the unit.\nClaim: roll out to all centres and to the phone line.\nRecomputed by centre: a 4.2-minute cut, standard error 2.6 minutes.\nWhat should the review memo recommend?",
+      "options": [
+        "No roll-out yet: counted by centre, the cut runs from about −0.9 to 9.3 minutes.",
+        "Adopt it in the 30 centres only: the claim about the phone line goes beyond the test.",
+        "Adopt it in all centres and on the phone line: the result is significant at p < 0.001.",
+        "Reject the routine: counted by centre, the cut is not significant, so the routine fails."
+      ],
+      "correct": [
+        0
+      ],
+      "misconceptions": [
+        "",
+        "Catches the overclaim but accepts a result computed with visits as the unit when centres were randomised",
+        "Accepts a p-value from the wrong unit, which treats 18,600 visits as if each had its own coin",
+        "Reads a non-significant result as proof of no effect, although the interval reaches above the minimum"
+      ],
+      "explanation": "Centres were randomised, so the analysis must count 30 centres, not 18,600 visits; the visit-level p-value is far too small. By centre, the 95% interval is 4.2 ± 1.96 × 2.6 = 4.2 ± 5.1, from −0.9 to 9.3 minutes: consistent with no cut and with cuts well above the 3-minute minimum. The evidence supports neither a roll-out nor a rejection; the next step is a test sized for centres, analysed by centre, with a claim limited to the counters it tested.",
       "lo": [
         "LO6"
       ],
       "day": "day3",
       "session": 4,
-      "slide": "novelty-and-attrition",
-      "level": "analyze",
+      "slide": "flaw-consequence-decision",
+      "level": "evaluate",
       "pool": "practice",
       "weight": 1,
-      "timer": 75
+      "timer": 90
     }
   ]
 }
