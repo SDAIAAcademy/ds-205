@@ -149,7 +149,7 @@ Lab 3.1 · 25 min
 
 Run the sample ratio check and a balance table on the platform's export of the reminder test, find where rows went missing and decide what to analyse.
 
-[D3_1_ratio_balance.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_1_ratio_balance.ipynb)
+[D3_1_ratio_balance.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb)
 
 - [ ] The sample ratio check on the export (5 min)
 - [ ] A balance table of four covariates (6 min)
@@ -263,7 +263,7 @@ Lab 3.2 · 25 min
 
 Analyse the 60,000 notices of the reminder test as assigned: estimate, interval, test, guardrails and one subgroup, then state the result in two sentences.
 
-[D3_2_reminder_result.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_2_reminder_result.ipynb)
+[D3_2_reminder_result.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_2_reminder_result.ipynb)
 
 - [ ] Counts and rates by arm (4 min)
 - [ ] Difference, standard error and 95% interval (6 min)
@@ -375,7 +375,7 @@ Lab 3.3 · 25 min
 
 Run 1,000 A/A tests with no true effect under three traps, daily peeking, twenty metrics and page views analysed in place of applicants, and tabulate the false-win rate with and without the correct procedure.
 
-[D3_3_false_wins.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_3_false_wins.ipynb)
+[D3_3_false_wins.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb)
 
 - [ ] One look at the end: the 5% you agreed to (4 min)
 - [ ] Peeking: a look every day for 28 days (7 min)
@@ -474,7 +474,7 @@ Lab 3.4 · 25 min
 
 Find the seeded flaws in the write-up of the form test, recompute two of its claims from the log, draft the review memo and choose a capstone case.
 
-[D3_4_review_memo.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_4_review_memo.ipynb)
+[D3_4_review_memo.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_4_review_memo.ipynb)
 
 - [ ] Read the write-up and mark the flaws (7 min)
 - [ ] Recompute two claims from the log (7 min)

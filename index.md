@@ -35,22 +35,22 @@ Slides: https://sdaiaacademy.github.io/ds-205/slides/day1.md
   - Explain what random assignment removes from a comparison
   - Classify a study as a randomised experiment, a quasi-experiment or an observational comparison
   - State the causal claim a study supports and the assumption it rests on
-  - [Lab 1.1: Six studies, three designs (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D1_1_six_studies.ipynb)
+  - [Lab 1.1: Six studies, three designs (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_1_six_studies.ipynb)
 - **Session 2: Decision, hypothesis and metrics**
   - Write the decision an experiment informs, with the action for each result
   - Choose one primary metric and set a minimum effect of interest from costs
   - Write guardrails with thresholds and a stop rule that protects holders
-  - [Lab 1.2: The first half of the pre-registration (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D1_2_decision_metrics.ipynb)
+  - [Lab 1.2: The first half of the pre-registration (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_2_decision_metrics.ipynb)
 - **Session 3: Choosing the unit of randomisation**
   - Choose a unit of randomisation that keeps each person in one arm
   - Distinguish simple, stratified and cluster assignment
   - Recognise interference between units and choose a unit that contains it
-  - [Lab 1.3: Three tests, three units (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D1_3_three_units.ipynb)
+  - [Lab 1.3: Three tests, three units (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_3_three_units.ipynb)
 - **Session 4: Pre-registration**
   - Complete a one-page pre-registration with an analysis plan and planned checks
   - State who is in each arm, why withholding is acceptable and how log data are minimised
   - Review a pre-registration against a checklist and say what fails and why
-  - [Lab 1.4: Complete and review a pre-registration (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D1_4_pre_registration.ipynb)
+  - [Lab 1.4: Complete and review a pre-registration (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_4_pre_registration.ipynb)
 
 ### Day 2: Size and run
 
@@ -61,22 +61,22 @@ Slides: https://sdaiaacademy.github.io/ds-205/slides/day2.md
   - Compute the sample size per arm for a minimum effect by formula
   - Show how the minimum effect drives the size and the days of traffic needed
   - Fix a not-worse margin in advance, size the test that can show it and read its interval against the margin
-  - [Lab 2.1: Sample sizes for three minimum effects (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D2_1_sample_sizes.ipynb)
+  - [Lab 2.1: Sample sizes for three minimum effects (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_1_sample_sizes.ipynb)
 - **Session 2: Power by simulation**
   - Simulate a planned two-arm test and its analysis with a seed
   - Estimate power by simulation and state its counting error
   - Draw a power curve and read the sample size from it
-  - [Lab 2.2: Power by simulation (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D2_2_power_simulation.ipynb)
+  - [Lab 2.2: Power by simulation (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_2_power_simulation.ipynb)
 - **Session 3: Cluster randomisation**
   - Estimate the intraclass correlation and the design effect from baseline data
   - Measure by simulation the power lost when branches are randomised in place of visitors
   - Analyse a cluster-randomised test at the cluster level and improve it by pairing
-  - [Lab 2.3: 24 branches, 12 and 12 (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D2_3_branch_clusters.ipynb)
+  - [Lab 2.3: 24 branches, 12 and 12 (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_3_branch_clusters.ipynb)
 - **Session 4: Run time and seasonality**
   - Describe the weekly cycle and the month-end peak in traffic and in the baseline rate
   - Turn a sample size into a duration of whole weeks that covers the month-end
   - Explain what a test estimates when it covers only part of a cycle
-  - [Lab 2.4: Choose the run time (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D2_4_run_time.ipynb)
+  - [Lab 2.4: Choose the run time (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_4_run_time.ipynb)
 
 ### Day 3: Read the result
 
@@ -86,22 +86,22 @@ Slides: https://sdaiaacademy.github.io/ds-205/slides/day3.md
   - Test whether the arm counts match the planned split
   - Read a balance table and locate the segment in which an assignment or logging fault sits
   - Decide which rows to analyse after a failed check and say why
-  - [Lab 3.1: Ratio and balance on the export (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D3_1_ratio_balance.ipynb)
+  - [Lab 3.1: Ratio and balance on the export (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb)
 - **Session 2: Estimate, interval and effect**
   - Compute a difference in proportions with its standard error and 95% interval
   - Read an interval against the minimum effect and separate statistical from practical significance
   - Report guardrails and a subgroup without overstating either
-  - [Lab 3.2: Analyse the reminder test (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D3_2_reminder_result.ipynb)
+  - [Lab 3.2: Analyse the reminder test (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_2_reminder_result.ipynb)
 - **Session 3: False wins by simulation**
   - Simulate A/A tests and count false wins
   - Measure the false-win rate of peeking, of twenty metrics and of analysis at the wrong unit
   - Apply the correct procedure to each trap and show that the rate returns to 5%
-  - [Lab 3.3: A thousand A/A tests (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D3_3_false_wins.ipynb)
+  - [Lab 3.3: A thousand A/A tests (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb)
 - **Session 4: Reviewing a reported result**
   - Review a write-up in a fixed order: design, checks, analysis, claim
   - Name each flaw with its consequence for the reported result
   - State the decision the evidence does support and defend it
-  - [Lab 3.4: Review a write-up (25 min)](https://sdaiaacademy.github.io/ds-205/labs/D3_4_review_memo.ipynb)
+  - [Lab 3.4: Review a write-up (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_4_review_memo.ipynb)
 
 ### Capstone: Capstone: the design and analysis pack and its defence
 
@@ -178,4 +178,4 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 
 SDAIA Academy · Data Science Track · Designing and Reading Experiments
 
-Course version 2027.2.0 · engine 1.0.0 · built 2026-12-09 · commit 66d55b9
+Course version 2027.2.0 · engine 1.0.2 · built 2026-12-14 · commit 0776819

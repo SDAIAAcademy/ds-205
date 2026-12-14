@@ -152,7 +152,7 @@ Lab 1.1 · 25 min
 
 Classify six studies from public services by design and by the causal claim each supports, mark the sheet, then simulate a comparison of volunteers beside a randomised one.
 
-[D1_1_six_studies.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D1_1_six_studies.ipynb)
+[D1_1_six_studies.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_1_six_studies.ipynb)
 
 - [ ] Read the six studies and name each design (7 min)
 - [ ] Name the claim each one supports (6 min)
@@ -257,7 +257,7 @@ Lab 1.2 · 25 min
 
 Write the decision, hypothesis, primary metric, minimum effect, guardrails and stop rule of the reminder test as a record that a checklist can read.
 
-[D1_2_decision_metrics.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D1_2_decision_metrics.ipynb)
+[D1_2_decision_metrics.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_2_decision_metrics.ipynb)
 
 - [ ] Write the decision and the hypothesis (6 min)
 - [ ] Choose the primary metric and measure its baseline (5 min)
@@ -359,7 +359,7 @@ Lab 1.3 · 25 min
 
 Choose the unit for the reminder test, the form test and the counter test from evidence in the data: notices per holder, page views per applicant and branches that share staff.
 
-[D1_3_three_units.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D1_3_three_units.ipynb)
+[D1_3_three_units.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_3_three_units.ipynb)
 
 - [ ] Reminder test: notices per holder and how alike they are (7 min)
 - [ ] Form test: page views per applicant (5 min)
@@ -467,7 +467,7 @@ Lab 1.4 · 25 min
 
 Complete the one-page pre-registration of the reminder test from a supplied first half, run the checklist on it, then review a neighbour's page against the same checklist.
 
-[D1_4_pre_registration.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D1_4_pre_registration.ipynb)
+[D1_4_pre_registration.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_4_pre_registration.ipynb)
 
 - [ ] Load the first half; add the unit, the size and the duration (5 min)
 - [ ] Write the analysis plan and the planned checks (6 min)
@@ -671,7 +671,7 @@ Lab 2.1 · 25 min
 
 Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 points by formula, check it against a library and turn each size into days of traffic.
 
-[D2_1_sample_sizes.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D2_1_sample_sizes.ipynb)
+[D2_1_sample_sizes.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_1_sample_sizes.ipynb)
 
 - [ ] Baseline rate and daily traffic from the history (4 min)
 - [ ] The formula by hand for 2 points (7 min)
@@ -782,7 +782,7 @@ Lab 2.2 · 25 min
 
 Simulate the reminder test and its analysis 1,000 times at the planned size, compare the simulated power with the formula, draw a power curve and count false positives when nothing differs.
 
-[D2_2_power_simulation.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D2_2_power_simulation.ipynb)
+[D2_2_power_simulation.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_2_power_simulation.ipynb)
 
 - [ ] Simulate one test and analyse it (5 min)
 - [ ] 1,000 tests at the planned size (6 min)
@@ -888,7 +888,7 @@ Lab 2.3 · 25 min
 
 Simulate the counter-service test with visitors randomised and with 24 branches randomised, measure the power lost, see what a visitor-level analysis does and recover power by pairing branches.
 
-[D2_3_branch_clusters.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D2_3_branch_clusters.ipynb)
+[D2_3_branch_clusters.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_3_branch_clusters.ipynb)
 
 - [ ] Intraclass correlation and design effect from baseline visits (5 min)
 - [ ] Visitors randomised: power (5 min)
@@ -991,7 +991,7 @@ Lab 2.4 · 25 min
 
 Read the weekly cycle and the month-end peak in 26 weeks of traffic, turn the planned size into days, and choose a duration of whole weeks that covers the month-end.
 
-[D2_4_run_time.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D2_4_run_time.ipynb)
+[D2_4_run_time.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_4_run_time.ipynb)
 
 - [ ] Traffic and renewal rate by weekday and at month-end (6 min)
 - [ ] Days needed for the planned size (4 min)
@@ -1155,7 +1155,7 @@ Lab 3.1 · 25 min
 
 Run the sample ratio check and a balance table on the platform's export of the reminder test, find where rows went missing and decide what to analyse.
 
-[D3_1_ratio_balance.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_1_ratio_balance.ipynb)
+[D3_1_ratio_balance.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb)
 
 - [ ] The sample ratio check on the export (5 min)
 - [ ] A balance table of four covariates (6 min)
@@ -1269,7 +1269,7 @@ Lab 3.2 · 25 min
 
 Analyse the 60,000 notices of the reminder test as assigned: estimate, interval, test, guardrails and one subgroup, then state the result in two sentences.
 
-[D3_2_reminder_result.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_2_reminder_result.ipynb)
+[D3_2_reminder_result.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_2_reminder_result.ipynb)
 
 - [ ] Counts and rates by arm (4 min)
 - [ ] Difference, standard error and 95% interval (6 min)
@@ -1381,7 +1381,7 @@ Lab 3.3 · 25 min
 
 Run 1,000 A/A tests with no true effect under three traps, daily peeking, twenty metrics and page views analysed in place of applicants, and tabulate the false-win rate with and without the correct procedure.
 
-[D3_3_false_wins.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_3_false_wins.ipynb)
+[D3_3_false_wins.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb)
 
 - [ ] One look at the end: the 5% you agreed to (4 min)
 - [ ] Peeking: a look every day for 28 days (7 min)
@@ -1480,7 +1480,7 @@ Lab 3.4 · 25 min
 
 Find the seeded flaws in the write-up of the form test, recompute two of its claims from the log, draft the review memo and choose a capstone case.
 
-[D3_4_review_memo.ipynb](https://sdaiaacademy.github.io/ds-205/labs/D3_4_review_memo.ipynb)
+[D3_4_review_memo.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_4_review_memo.ipynb)
 
 - [ ] Read the write-up and mark the flaws (7 min)
 - [ ] Recompute two claims from the log (7 min)
