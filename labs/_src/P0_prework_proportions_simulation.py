@@ -173,7 +173,7 @@ U.check(0.92 < cov < 0.98, "the interval keeps its promise, within the counting 
 # %%
 U.note("Checked against formulas: the proportion, its standard error and the interval.",
        f"Checked by simulation: the spread of a sample proportion and the coverage of its interval, over {REPS} samples.",
-       "If any step took you more than twenty minutes, revise DS-201 days 1 and 2 before the entry quiz.")
+       "If any step took you more than twenty minutes, revise standard errors and intervals in DS-201 before the entry quiz.")
 
 # %% [markdown]
 # ## Ready?

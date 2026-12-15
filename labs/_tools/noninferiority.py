@@ -82,14 +82,15 @@ def main():
         print(f"   {k}: new {x_new:,} ({x_new / n:.2%})  diff {d * 100:+.1f}  95% [{lo * 100:+.1f}, {hi * 100:+.1f}]"
               f"  p(no difference) {p:.2g}  -> {verdict(lo, hi, margin)}")
 
-    # ---- practice question: building works permits, an e-mail notice in place of a posted one
-    nq, pq, mq = 5000, 0.68, 0.015
+    # ---- practice question q-power-23: e-mail-only notices in place of e-mail plus a posted copy.
+    # The question gives no baseline; 72% gives its standard error of 0.66 points.
+    nq, pq, mq = 9400, 0.72, 0.015
     xq_old = round(pq * nq)
-    xq_new = xq_old - 20
+    xq_new = xq_old - 56
     d, lo, hi, p = interval(xq_old, nq, xq_new, nq)
-    print(f"[question] building works: {nq:,} per arm, old {xq_old:,}, new {xq_new:,}: diff {d * 100:+.1f}"
-          f"  95% [{lo * 100:+.1f}, {hi * 100:+.1f}]  p(no difference) {p:.2f}  margin {mq * 100:.1f}"
-          f"  -> {verdict(lo, hi, mq)}")
+    print(f"[question] e-mail only: {nq:,} per arm, old {xq_old:,}, new {xq_new:,}: diff {d * 100:+.1f}"
+          f"  SE {(hi - d) / 1.96 * 100:.2f}  95% [{lo * 100:+.1f}, {hi * 100:+.1f}]  p(no difference) {p:.2f}"
+          f"  margin {mq * 100:.1f}  -> {verdict(lo, hi, mq)}")
 
 
 if __name__ == "__main__":

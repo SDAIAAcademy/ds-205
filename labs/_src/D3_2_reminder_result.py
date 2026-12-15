@@ -176,7 +176,7 @@ U.keep("d3_2", "counter", [s_diff, s_lo, s_hi])
 print(f"secondary metric, counter visits: {s_diff * 100:+.2f} points ({s_lo * 100:+.2f} to {s_hi * 100:+.2f})")
 
 # %% [markdown]
-# **Look at.** A guardrail is read with its interval too: "no increase found" is weaker than "an increase above the threshold is ruled out". Here both hold. Look at the e-mail row: almost no effect, with a wide interval. No harm, so the guardrail holds, but a quarter of the e-mail holders in the reminder arm never got the reminder (lab 3.1). The secondary metric moved in a helpful direction, which supports the story and does not change the decision rule.
+# **Look at.** A guardrail is read with its interval too: "no increase found" is weaker than "an increase above the threshold is ruled out". Here both hold. Look at the e-mail row: almost no effect, with a wide interval. No harm, so the guardrail holds, but nearly a quarter of the e-mail holders in the reminder arm (1,014 of 4,492) never got the reminder (lab 3.1). The secondary metric moved in a helpful direction, which supports the story and does not change the decision rule.
 
 # %% [markdown]
 # ## 5 · One subgroup, read with care (3')
