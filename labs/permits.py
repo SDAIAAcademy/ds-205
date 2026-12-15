@@ -1,6 +1,6 @@
-"""Helpers for the DS-205 labs: the data of Mashraq Municipal Permits Office, checks and safety nets.
+"""Helpers for the DS-205 labs: the data of a municipal permits office in a fictional city (the case organisation), checks and safety nets.
 
-    import mashraq as U
+    import permits as U
 
 Plain NumPy, pandas, SciPy and the standard library. Nothing calls a model.
 

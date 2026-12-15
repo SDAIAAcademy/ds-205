@@ -3,7 +3,7 @@
 #
 # Before Day 1 · about two hours, with the reading.
 #
-# The course assumes three things from DS-201: you can compute a proportion and the difference of two, you can put an interval around each, and you can write a simulation loop with a seed. This notebook rehearses all three on 182 days of renewal notices from Mashraq Municipal Permits Office, the fictional office of the course. The supervised entry quiz covers the same ground and is done without an assistant.
+# The course assumes three things from DS-201: you can compute a proportion and the difference of two, you can put an interval around each, and you can write a simulation loop with a seed. This notebook rehearses all three on 182 days of renewal notices from a municipal permits office in a fictional city, the case organisation of the course. The supervised entry quiz covers the same ground and is done without an assistant.
 #
 # **AI policy.** AI-tutor, hints only: paste `tutor_instruction.md` into an assistant your Academy has approved. Better still, do it alone and see where you stand.
 #
@@ -28,13 +28,13 @@ if IN_COLAB:
     os.chdir("/content/ds-205/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("mashraq.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("permits.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import mashraq as U
+import permits as U
 print("mode:", U.MODE)
 
 hist = U.history()

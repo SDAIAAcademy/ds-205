@@ -3,7 +3,7 @@
 #
 # Day 1 · Session 3 (Choosing the unit of randomisation) · 25 min.
 #
-# Mashraq wants three tests: the renewal reminder, a redesigned online form (owner: the digital services lead) and a new way of serving visitors at the counters of 24 branches (owner: the head of branch services). For each you choose who or what the coin is tossed for. The logs suggest one answer, the rows; the data show why it is wrong each time.
+# A municipal permits office in a fictional city (the case organisation) wants three tests: the renewal reminder, a redesigned online form (owner: the digital services lead) and a new way of serving visitors at the counters of 24 branches (owner: the head of branch services). For each you choose who or what the coin is tossed for. The logs suggest one answer, the rows; the data show why it is wrong each time.
 #
 # **AI policy.** AI-tutor, hints only, for the dataframe code. The choice of unit and its reason are yours.
 #
@@ -29,13 +29,13 @@ if IN_COLAB:
     os.chdir("/content/ds-205/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("mashraq.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("permits.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import mashraq as U
+import permits as U
 print("mode:", U.MODE)
 
 # %% [markdown]

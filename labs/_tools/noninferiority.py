@@ -17,7 +17,7 @@ import numpy as np
 from scipy import stats
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-import mashraq as U  # noqa: E402
+import permits as U  # noqa: E402
 
 ALPHA_ONE_SIDED = 0.025
 POWER = 0.80

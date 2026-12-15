@@ -68,8 +68,8 @@
     }
   ],
   "case_study": {
-    "name": "Mashraq Municipal Permits Office",
-    "summary": "Mashraq Municipal Permits Office (مكتب المشرق للتصاريح البلدية) is a fictional city office that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted: a reminder message for renewals, a redesigned online form and a new way of serving visitors at the counters of 24 branches. All data are synthetic and generated with a fixed seed: 26 weeks of notice traffic with a weekly cycle and a month-end peak, a reminder test on 60,000 notices over 28 days whose platform export has a planted fault, a form test logged page view by page view, and four baseline weeks of counter visits in branches of which three pairs share staff. Participants work as the office's junior analyst; holders, applicants and visitors appear only as pseudonymised keys and every result is reported in aggregate."
+    "name": "A municipal permits office",
+    "summary": "The case organisation is a municipal permits office in a fictional city (مكتب للتصاريح البلدية في مدينة خيالية) that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted: a reminder message for renewals, a redesigned online form and a new way of serving visitors at the counters of 24 branches. All data are synthetic and generated with a fixed seed: 26 weeks of notice traffic with a weekly cycle and a month-end peak, a reminder test on 60,000 notices over 28 days whose platform export has a planted fault, a form test logged page view by page view, and four baseline weeks of counter visits in branches of which three pairs share staff. Participants work as the office's junior analyst; holders, applicants and visitors appear only as pseudonymised keys and every result is reported in aggregate."
   },
   "format": "intensive",
   "format_note": "Intensive: 3 teaching days of four sessions and a capstone day, with guided pre-work and a tracked follow-up task",

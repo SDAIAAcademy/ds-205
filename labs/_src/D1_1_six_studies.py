@@ -3,7 +3,7 @@
 #
 # Day 1 · Session 1 (Which claims need an experiment) · 25 min.
 #
-# The director of Mashraq Municipal Permits Office has six studies on her desk. Each ends with the word "works". You classify each one by its design and by the claim it can support, mark your sheet against the key, and then build two comparisons yourself: one of volunteers, one decided by a coin, in a small world where you know the true effect.
+# The director of a municipal permits office in a fictional city (the case organisation) has six studies on her desk. Each ends with the word "works". You classify each one by its design and by the claim it can support, mark your sheet against the key, and then build two comparisons yourself: one of volunteers, one decided by a coin, in a small world where you know the true effect.
 #
 # **AI policy.** AI-off for steps 1 to 3: the classification is the evidence of the first course outcome. AI-tutor, hints only, for the simulation of step 4.
 #
@@ -29,13 +29,13 @@ if IN_COLAB:
     os.chdir("/content/ds-205/labs")
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-r", "requirements-colab.txt"], check=True)
 else:
-    while not Path("mashraq.py").exists() and Path.cwd() != Path.cwd().parent:
+    while not Path("permits.py").exists() and Path.cwd() != Path.cwd().parent:
         os.chdir("..")  # solutions/ notebooks run from labs/
 sys.path.insert(0, os.getcwd())
 
 import numpy as np
 import pandas as pd
-import mashraq as U
+import permits as U
 np.set_printoptions(precision=3, suppress=True)
 print("mode:", U.MODE)
 

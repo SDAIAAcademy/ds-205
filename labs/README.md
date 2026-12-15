@@ -1,6 +1,6 @@
 # Designing and Reading Experiments: labs
 
-Hands-on notebooks for the SDAIA Academy course **DS-205 Designing and Reading Experiments (تصميم التجارب وقراءة نتائجها)**. Every lab works on **Mashraq Municipal Permits Office (مكتب المشرق للتصاريح البلدية)**, a fictional city office that wants three changes tested before it adopts them: a renewal reminder, a redesigned online form and a new routine at the counters of 24 branches. Each lab starts from supplied files, so none depends on an earlier one, and each ends with a short verification note: what was checked and what was not.
+Hands-on notebooks for the SDAIA Academy course **DS-205 Designing and Reading Experiments (تصميم التجارب وقراءة نتائجها)**. Every lab works on **a municipal permits office in a fictional city (مكتب للتصاريح البلدية في مدينة خيالية)**, the case organisation, which wants three changes tested before it adopts them: a renewal reminder, a redesigned online form and a new routine at the counters of 24 branches. Each lab starts from supplied files, so none depends on an earlier one, and each ends with a short verification note: what was checked and what was not.
 
 **Nothing calls or downloads a model.** A laptop processor or a Colab CPU runtime is enough. The optional hint-only tutor is an instruction file, `tutor_instruction.md`, that you paste into an assistant your Academy has approved.
 
@@ -44,7 +44,7 @@ Exercises are marked **✏️ Exercise** and raise `NotImplementedError` until y
 
 **Assistant policy.** Quizzes, the classification of lab 1.1, the two pre-registration labs (1.2 and 1.4), the first pass of the sample size (lab 2.1, steps 1 to 3) and of the analysis (lab 3.2, steps 1 to 3) and the flaw-finding of lab 3.4 are done without an assistant. In the simulation labs and the stretch items the tutor instruction may hint one step at a time; it never writes the simulation and never chooses a design. The capstone is open to an assistant and is defended live.
 
-## The case study: Mashraq Municipal Permits Office
+## The case study: a municipal permits office
 
 Synthetic and deterministic (seed 205), written by `prepare_data.py`. No real office, permit holder, applicant or branch is described.
 

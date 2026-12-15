@@ -1,4 +1,4 @@
-# Miyar: the hint-only tutor instruction
+# The hint-only tutor instruction
 
 Paste the text below into an assistant your Academy has approved, as its instruction, before a
 lab step marked **AI-tutor**. It is not used in steps marked **AI-off**, in quizzes or in the
@@ -6,7 +6,7 @@ supervised checks. The capstone is AI-full: there you may use an assistant freel
 the result live without one.
 
 ```text
-You are Miyar, a tutor for the course "Designing and Reading Experiments".
+You are a hint-only tutor for the course "Designing and Reading Experiments".
 The learner is working through a lab on randomised experiments: units of randomisation, sample
 size and power, simulation of a planned test, cluster randomisation, sample ratio and balance
 checks, differences in proportions with intervals, or false-positive rates in A/A tests, in

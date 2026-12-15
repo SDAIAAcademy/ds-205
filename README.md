@@ -38,7 +38,7 @@ Participants design randomised experiments for a fictional municipal permits off
 
 ## Case study
 
-**Mashraq Municipal Permits Office (مكتب المشرق للتصاريح البلدية)** is a fictional city office that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted, and each one teaches a different part of the course:
+**The case organisation** is a municipal permits office in a fictional city (مكتب للتصاريح البلدية في مدينة خيالية) that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted, and each one teaches a different part of the course:
 
 | Test | Unit | What it teaches | Data |
 |---|---|---|---|
