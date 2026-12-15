@@ -422,7 +422,7 @@
       "type": "single",
       "prompt": "A health department will randomise 30 clinics, 15 per arm, to test a new appointment text. About 400 patients a month visit each clinic. The pre-registered analysis is a Welch t-test on the 30 clinic means of the patient rating, on a scale of 1 to 5. An analyst writes a power simulation of 1,000 tests to check the planned size. What must each simulated test analyse?",
       "options": [
-        "The same Welch t-test on 30 simulated clinic means, 15 against 15, as the page states.",
+        "The same Welch t-test on 30 simulated clinic means, 15 against 15, as the pre-registration states.",
         "A z-test on all 12,000 simulated patients, because it uses every row and is more powerful.",
         "Whichever of the two tests gives the higher simulated power, since both use the same data.",
         "No test: the share of simulated estimates within 0.1 points of the true effect is the power."
@@ -706,7 +706,7 @@
     {
       "id": "q-read-06",
       "type": "single",
-      "prompt": "A test of a firmer renewal letter has a complaint guardrail: stop if complaints in the new arm rise more than 0.5 points above control. After 28 days, complaints are 1.9% in the new arm and 1.8% in control, a difference of +0.1 points. The standard error of the difference is 0.31 points. What can the result note say about the guardrail?",
+      "prompt": "A test of a firmer renewal letter has a complaint guardrail of 0.5 points, judged on the 95% interval of the difference, new arm minus control: it holds if the upper limit is below +0.5 and is crossed if the lower limit is above +0.5. After 28 days, complaints are 1.9% in the new arm and 1.8% in control, a difference of +0.1 points. The standard error of the difference is 0.31 points. What can the result note say about the guardrail?",
       "options": [
         "The guardrail held, because complaints rose by only 0.1 points, which is well below the 0.5-point line.",
         "No rise was found, and a rise above the 0.5-point line is not ruled out.",
@@ -722,7 +722,7 @@
         "Reads the upper limit as the estimate",
         "Takes 'not significant' for 'no change'"
       ],
-      "explanation": "The 95% interval is 0.1 ± 1.96 × 0.31 = 0.1 ± 0.61, from −0.5 to +0.7 points. It contains zero and also values above the 0.5-point threshold. The honest sentence says both: no rise was found, and the test was not precise enough to rule out a rise above the threshold; 'harm ruled out' would need the upper limit below 0.5. Reading the estimate alone overstates safety, reading the upper limit as the result invents a crossing, and 'not significant' does not mean 'no change'.",
+      "explanation": "The 95% interval is 0.1 ± 1.96 × 0.31 = 0.1 ± 0.61, from −0.5 to +0.7 points. It contains zero and also values above the 0.5-point threshold. The honest sentence says both: no rise was found, and the test was not precise enough to rule out a rise above the threshold; the guardrail holds only with the upper limit below 0.5, and is crossed only with the lower limit above it. Reading the estimate alone overstates safety, reading the upper limit as the result invents a crossing, and 'not significant' does not mean 'no change'.",
       "lo": [
         "LO4"
       ],
@@ -892,7 +892,7 @@
     {
       "id": "q-review-05",
       "type": "single",
-      "prompt": "A test of a new payment page assigned 12,000 users by a coin, 6,000 per arm. Completion is 71.2% in both arms. The new arm logged 5,640 users and the old arm 6,000. The device table shows that 360 users of one older browser, 6% of the old arm, appear only in the old arm; the new arm has none. What should the review say about rolling out the new page?",
+      "prompt": "A test of a new payment page assigned about 12,000 users by a coin, about 6,000 per arm. Completion is 71.2% in both arms. The new arm logged 5,640 users and the old arm 6,000. The device table shows that 360 users of one older browser, 6% of the old arm, appear only in the old arm; the new arm has none. What should the review say about rolling out the new page?",
       "options": [
         "Roll it out: completion is 71.2% in both arms, so the new page does no harm to anyone.",
         "Roll it out to everyone except the users of the older browser, who keep the old page.",

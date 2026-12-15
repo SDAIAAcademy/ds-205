@@ -10,6 +10,7 @@ Source: an independent review of the 2027.3.0 alignment.
 - Fixed: the false-win notes give a 95% margin; the e-mail take-up figure is exact (1,014 of 4,492, nearly a quarter) on `guardrails-with-intervals` and in lab 3.2.
 - Fixed: references to DS-201 and DS-302 name topics, not days or labs; the subgroup rule on `subgroups-with-care` no longer cites DS-201, which does not teach it; a stale note on `one-primary-metric` about twenty metrics on Day 3.
 - Labs: the pre-work notebook names DS-201 topics; `labs/_tools/noninferiority.py` computes the figures of `q-power-23`, which replaces the retired `q-not-worse-01`.
+- Questions, after a cold solve by a second reader: `q-read-06` states that the guardrail is judged on the 95% interval; `q-size-06` names the pre-registration; `q-review-05` says about 6,000 per arm.
 
 ## 2027.3.0 (2026-12-14)
 
