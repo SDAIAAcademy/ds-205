@@ -189,7 +189,7 @@ Lab 2.1 · 25 min
 
 Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 points by formula, check it against a library and turn each size into days of traffic.
 
-[D2_1_sample_sizes.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_1_sample_sizes.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_1_sample_sizes.ipynb)
 
 - [ ] Baseline rate and daily traffic from the history (4 min)
 - [ ] The formula by hand for 2 points (7 min)
@@ -297,7 +297,7 @@ Lab 2.2 · 25 min
 
 Simulate the reminder test and its analysis 1,000 times at the planned size, compare the simulated power with the formula, draw a power curve and count false positives when nothing differs.
 
-[D2_2_power_simulation.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_2_power_simulation.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_2_power_simulation.ipynb)
 
 - [ ] Simulate one test and analyse it (5 min)
 - [ ] 1,000 tests at the planned size (6 min)
@@ -403,7 +403,7 @@ Lab 2.3 · 25 min
 
 Simulate the counter-service test with visitors randomised and with 24 branches randomised, measure the power lost, see what a visitor-level analysis does and recover power by pairing branches.
 
-[D2_3_branch_clusters.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_3_branch_clusters.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_3_branch_clusters.ipynb)
 
 - [ ] Intraclass correlation and design effect from baseline visits (5 min)
 - [ ] Visitors randomised: power (5 min)
@@ -507,7 +507,7 @@ Lab 2.4 · 25 min
 
 Read the weekly cycle and the month-end peak in 26 weeks of traffic, turn the planned size into days, and choose a duration of whole weeks that covers the month-end.
 
-[D2_4_run_time.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_4_run_time.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D2_4_run_time.ipynb)
 
 - [ ] Traffic and renewal rate by weekday and at month-end (6 min)
 - [ ] Days needed for the planned size (4 min)

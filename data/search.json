@@ -1,6 +1,6 @@
 {
   "v": 1,
-  "engine": "1.0.4",
+  "engine": "1.0.5",
   "build": {
     "at": "2026-12-15T10:19:25Z",
     "version": "2027.3.1",
@@ -114,7 +114,7 @@
       "n": 12,
       "session": 1,
       "title": "Six studies, three designs",
-      "text": "Lab 1.1 · 25 min Six studies, three designs Classify six studies from public services by design and by the causal claim each supports, mark the sheet, then simulate a comparison of volunteers beside a randomised one. D1_1_six_studies.ipynb Read the six studies and name each design 7 min Name the claim each one supports 6 min Mark the sheet against the key 3 min Simulate volunteers beside a coin 6 min Write the claim the app survey supports 3 min ✱ Stretch: Make the hidden trait stronger and watch which of the two gaps moves",
+      "text": "Lab 1.1 · 25 min Six studies, three designs Classify six studies from public services by design and by the causal claim each supports, mark the sheet, then simulate a comparison of volunteers beside a randomised one. Open in Colab Read the six studies and name each design 7 min Name the claim each one supports 6 min Mark the sheet against the key 3 min Simulate volunteers beside a coin 6 min Write the claim the app survey supports 3 min ✱ Stretch: Make the hidden trait stronger and watch which of the two gaps moves",
       "href": "../slides/day1.html#lab-1-1"
     },
     {
@@ -195,7 +195,7 @@
       "n": 21,
       "session": 2,
       "title": "The first half of the pre-registration",
-      "text": "Lab 1.2 · 25 min The first half of the pre-registration Write the decision, hypothesis, primary metric, minimum effect, guardrails and stop rule of the reminder test as a record that a checklist can read. D1_2_decision_metrics.ipynb Write the decision and the hypothesis 6 min Choose the primary metric and measure its baseline 5 min Set the minimum effect from the cost table 5 min Write two guardrails with thresholds and actions 5 min Write the stop rule and run the checklist 4 min ✱ Stretch: Add a secondary metric and say why it is not a second primary metric",
+      "text": "Lab 1.2 · 25 min The first half of the pre-registration Write the decision, hypothesis, primary metric, minimum effect, guardrails and stop rule of the reminder test as a record that a checklist can read. Open in Colab Write the decision and the hypothesis 6 min Choose the primary metric and measure its baseline 5 min Set the minimum effect from the cost table 5 min Write two guardrails with thresholds and actions 5 min Write the stop rule and run the checklist 4 min ✱ Stretch: Add a secondary metric and say why it is not a second primary metric",
       "href": "../slides/day1.html#lab-1-2"
     },
     {
@@ -276,7 +276,7 @@
       "n": 30,
       "session": 3,
       "title": "Three tests, three units",
-      "text": "Lab 1.3 · 25 min Three tests, three units Choose the unit for the reminder test, the form test and the counter test from evidence in the data: notices per holder, page views per applicant and branches that share staff. D1_3_three_units.ipynb Reminder test: notices per holder and how alike they are 7 min Form test: page views per applicant 5 min Counter test: branches and shared staff 6 min Record the unit of each test with its reason 4 min Count the units each test really has 3 min ✱ Stretch: If the coin were tossed per notice, what share of holders with several permits would get both versions?",
+      "text": "Lab 1.3 · 25 min Three tests, three units Choose the unit for the reminder test, the form test and the counter test from evidence in the data: notices per holder, page views per applicant and branches that share staff. Open in Colab Reminder test: notices per holder and how alike they are 7 min Form test: page views per applicant 5 min Counter test: branches and shared staff 6 min Record the unit of each test with its reason 4 min Count the units each test really has 3 min ✱ Stretch: If the coin were tossed per notice, what share of holders with several permits would get both versions?",
       "href": "../slides/day1.html#lab-1-3"
     },
     {
@@ -357,7 +357,7 @@
       "n": 39,
       "session": 4,
       "title": "Complete and review a pre-registration",
-      "text": "Lab 1.4 · 25 min Complete and review a pre-registration Complete the one-page pre-registration of the reminder test from a supplied first half, run the checklist on it, then review a neighbour's page against the same checklist. D1_4_pre_registration.ipynb Load the first half; add the unit, the size and the duration 5 min Write the analysis plan and the planned checks 6 min Write the data paragraph 4 min Run the checklist on your page 3 min Review the neighbour's page against the checklist 7 min ✱ Stretch: Rewrite the neighbour's primary metric and stop rule so that they pass",
+      "text": "Lab 1.4 · 25 min Complete and review a pre-registration Complete the one-page pre-registration of the reminder test from a supplied first half, run the checklist on it, then review a neighbour's page against the same checklist. Open in Colab Load the first half; add the unit, the size and the duration 5 min Write the analysis plan and the planned checks 6 min Write the data paragraph 4 min Run the checklist on your page 3 min Review the neighbour's page against the checklist 7 min ✱ Stretch: Rewrite the neighbour's primary metric and stop rule so that they pass",
       "href": "../slides/day1.html#lab-1-4"
     },
     {
@@ -510,7 +510,7 @@
       "n": 15,
       "session": 1,
       "title": "Sample sizes for three minimum effects",
-      "text": "Lab 2.1 · 25 min Sample sizes for three minimum effects Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 points by formula, check it against a library and turn each size into days of traffic. D2_1_sample_sizes.ipynb Baseline rate and daily traffic from the history 4 min The formula by hand for 2 points 7 min Three minimum effects: 1, 2 and 4 points 5 min Check against a library 4 min Turn sizes into days of traffic 5 min ✱ Stretch: Repeat for 90% power and say what the extra ten points cost",
+      "text": "Lab 2.1 · 25 min Sample sizes for three minimum effects Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 points by formula, check it against a library and turn each size into days of traffic. Open in Colab Baseline rate and daily traffic from the history 4 min The formula by hand for 2 points 7 min Three minimum effects: 1, 2 and 4 points 5 min Check against a library 4 min Turn sizes into days of traffic 5 min ✱ Stretch: Repeat for 90% power and say what the extra ten points cost",
       "href": "../slides/day2.html#lab-2-1"
     },
     {
@@ -591,7 +591,7 @@
       "n": 24,
       "session": 2,
       "title": "Power by simulation",
-      "text": "Lab 2.2 · 25 min Power by simulation Simulate the reminder test and its analysis 1,000 times at the planned size, compare the simulated power with the formula, draw a power curve and count false positives when nothing differs. D2_2_power_simulation.ipynb Simulate one test and analyse it 5 min 1,000 tests at the planned size 6 min The counting error of the simulation 3 min A power curve over sample sizes 7 min No effect: the false-positive rate 4 min ✱ Stretch: Keep the planned size and let the true baseline be 50% or 70%: what happens to power?",
+      "text": "Lab 2.2 · 25 min Power by simulation Simulate the reminder test and its analysis 1,000 times at the planned size, compare the simulated power with the formula, draw a power curve and count false positives when nothing differs. Open in Colab Simulate one test and analyse it 5 min 1,000 tests at the planned size 6 min The counting error of the simulation 3 min A power curve over sample sizes 7 min No effect: the false-positive rate 4 min ✱ Stretch: Keep the planned size and let the true baseline be 50% or 70%: what happens to power?",
       "href": "../slides/day2.html#lab-2-2"
     },
     {
@@ -672,7 +672,7 @@
       "n": 33,
       "session": 3,
       "title": "24 branches, 12 and 12",
-      "text": "Lab 2.3 · 25 min 24 branches, 12 and 12 Simulate the counter-service test with visitors randomised and with 24 branches randomised, measure the power lost, see what a visitor-level analysis does and recover power by pairing branches. D2_3_branch_clusters.ipynb Intraclass correlation and design effect from baseline visits 5 min Visitors randomised: power 5 min Branches randomised, analysed by branch: power 7 min The visitor-level analysis under no effect 4 min Pair branches by baseline and measure power again 4 min ✱ Stretch: Treat each pair of branches that share staff as one unit and measure the power of 21 units",
+      "text": "Lab 2.3 · 25 min 24 branches, 12 and 12 Simulate the counter-service test with visitors randomised and with 24 branches randomised, measure the power lost, see what a visitor-level analysis does and recover power by pairing branches. Open in Colab Intraclass correlation and design effect from baseline visits 5 min Visitors randomised: power 5 min Branches randomised, analysed by branch: power 7 min The visitor-level analysis under no effect 4 min Pair branches by baseline and measure power again 4 min ✱ Stretch: Treat each pair of branches that share staff as one unit and measure the power of 21 units",
       "href": "../slides/day2.html#lab-2-3"
     },
     {
@@ -753,7 +753,7 @@
       "n": 42,
       "session": 4,
       "title": "Choose the run time",
-      "text": "Lab 2.4 · 25 min Choose the run time Read the weekly cycle and the month-end peak in 26 weeks of traffic, turn the planned size into days, and choose a duration of whole weeks that covers the month-end. D2_4_run_time.ipynb Traffic and renewal rate by weekday and at month-end 6 min Days needed for the planned size 4 min Whole weeks that cover the month-end 4 min What tests of 9, 14 and 28 days would estimate 7 min Record the duration and its reason 4 min ✱ Stretch: Start the 9-day test on the 24th of the month and compare its estimate",
+      "text": "Lab 2.4 · 25 min Choose the run time Read the weekly cycle and the month-end peak in 26 weeks of traffic, turn the planned size into days, and choose a duration of whole weeks that covers the month-end. Open in Colab Traffic and renewal rate by weekday and at month-end 6 min Days needed for the planned size 4 min Whole weeks that cover the month-end 4 min What tests of 9, 14 and 28 days would estimate 7 min Record the duration and its reason 4 min ✱ Stretch: Start the 9-day test on the 24th of the month and compare its estimate",
       "href": "../slides/day2.html#lab-2-4"
     },
     {
@@ -897,7 +897,7 @@
       "n": 14,
       "session": 1,
       "title": "Who is missing, and what to analyse",
-      "text": "Lab 3.1 · 25 min Who is missing, and what to analyse Count and balance the arms of the platform's export, locate the holders it lost, show that they differ from the rest, and set the export's estimate beside the estimate as assigned and its scaling by take-up. D3_1_ratio_balance.ipynb Count the arms of the export 4 min A balance table of four covariates 5 min Locate the loss by channel and week 5 min Who is missing: compare with the test as assigned 5 min Three estimates: the export, as assigned, and per holder reached 6 min ✱ Stretch: Drop 1,014 reminder-arm holders at random instead: how much bias is left?",
+      "text": "Lab 3.1 · 25 min Who is missing, and what to analyse Count and balance the arms of the platform's export, locate the holders it lost, show that they differ from the rest, and set the export's estimate beside the estimate as assigned and its scaling by take-up. Open in Colab Count the arms of the export 4 min A balance table of four covariates 5 min Locate the loss by channel and week 5 min Who is missing: compare with the test as assigned 5 min Three estimates: the export, as assigned, and per holder reached 6 min ✱ Stretch: Drop 1,014 reminder-arm holders at random instead: how much bias is left?",
       "href": "../slides/day3.html#lab-3-1"
     },
     {
@@ -978,7 +978,7 @@
       "n": 23,
       "session": 2,
       "title": "Analyse the reminder test",
-      "text": "Lab 3.2 · 25 min Analyse the reminder test Analyse the 60,000 notices of the reminder test as assigned: estimate, interval, test, guardrails and one subgroup, then state the result in two sentences. D3_2_reminder_result.ipynb Counts and rates by arm 4 min Difference, standard error and 95% interval 6 min The test and the minimum effect 4 min Guardrails and the secondary metric 4 min One subgroup, read with care 3 min The result in two sentences 4 min ✱ Stretch: Bootstrap the difference over holders and compare the two intervals",
+      "text": "Lab 3.2 · 25 min Analyse the reminder test Analyse the 60,000 notices of the reminder test as assigned: estimate, interval, test, guardrails and one subgroup, then state the result in two sentences. Open in Colab Counts and rates by arm 4 min Difference, standard error and 95% interval 6 min The test and the minimum effect 4 min Guardrails and the secondary metric 4 min One subgroup, read with care 3 min The result in two sentences 4 min ✱ Stretch: Bootstrap the difference over holders and compare the two intervals",
       "href": "../slides/day3.html#lab-3-2"
     },
     {
@@ -1068,7 +1068,7 @@
       "n": 33,
       "session": 3,
       "title": "A thousand tests of nothing",
-      "text": "Lab 3.3 · 25 min A thousand tests of nothing Simulate 1,000 tests with no true effect under three traps, daily peeking, page views analysed in place of applicants and a letter judged by the holders chosen for being latest, and tabulate the false-win rate with and without the correct procedure. D3_3_false_wins.ipynb One look at the end: the 5% you agreed to 4 min Peeking: a look every day for 28 days 7 min Regression to the mean: the latest holders, measured again 6 min Wrong unit: page views against applicants 5 min The table of false-win rates 3 min ✱ Stretch: Peek once a week only, four looks: how much of the damage remains?",
+      "text": "Lab 3.3 · 25 min A thousand tests of nothing Simulate 1,000 tests with no true effect under three traps, daily peeking, page views analysed in place of applicants and a letter judged by the holders chosen for being latest, and tabulate the false-win rate with and without the correct procedure. Open in Colab One look at the end: the 5% you agreed to 4 min Peeking: a look every day for 28 days 7 min Regression to the mean: the latest holders, measured again 6 min Wrong unit: page views against applicants 5 min The table of false-win rates 3 min ✱ Stretch: Peek once a week only, four looks: how much of the damage remains?",
       "href": "../slides/day3.html#lab-3-3"
     },
     {
@@ -1149,7 +1149,7 @@
       "n": 42,
       "session": 4,
       "title": "Review a write-up",
-      "text": "Lab 3.4 · 25 min Review a write-up Find the seeded flaws in the write-up of the form test, recompute two of its claims from the log, draft the review memo and choose a capstone case. D3_4_review_memo.ipynb Read the write-up and mark the flaws 7 min Recompute two claims from the log 7 min Draft the memo: flaw, consequence, supported decision 8 min Choose your capstone case 3 min ✱ Stretch: Compare completion only on devices that were logged in both arms",
+      "text": "Lab 3.4 · 25 min Review a write-up Find the seeded flaws in the write-up of the form test, recompute two of its claims from the log, draft the review memo and choose a capstone case. Open in Colab Read the write-up and mark the flaws 7 min Recompute two claims from the log 7 min Draft the memo: flaw, consequence, supported decision 8 min Choose your capstone case 3 min ✱ Stretch: Compare completion only on devices that were logged in both arms",
       "href": "../slides/day3.html#lab-3-4"
     },
     {

@@ -136,7 +136,7 @@ Lab 1.1 · 25 min
 
 Classify six studies from public services by design and by the causal claim each supports, mark the sheet, then simulate a comparison of volunteers beside a randomised one.
 
-[D1_1_six_studies.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_1_six_studies.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_1_six_studies.ipynb)
 
 - [ ] Read the six studies and name each design (7 min)
 - [ ] Name the claim each one supports (6 min)
@@ -241,7 +241,7 @@ Lab 1.2 · 25 min
 
 Write the decision, hypothesis, primary metric, minimum effect, guardrails and stop rule of the reminder test as a record that a checklist can read.
 
-[D1_2_decision_metrics.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_2_decision_metrics.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_2_decision_metrics.ipynb)
 
 - [ ] Write the decision and the hypothesis (6 min)
 - [ ] Choose the primary metric and measure its baseline (5 min)
@@ -343,7 +343,7 @@ Lab 1.3 · 25 min
 
 Choose the unit for the reminder test, the form test and the counter test from evidence in the data: notices per holder, page views per applicant and branches that share staff.
 
-[D1_3_three_units.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_3_three_units.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_3_three_units.ipynb)
 
 - [ ] Reminder test: notices per holder and how alike they are (7 min)
 - [ ] Form test: page views per applicant (5 min)
@@ -451,7 +451,7 @@ Lab 1.4 · 25 min
 
 Complete the one-page pre-registration of the reminder test from a supplied first half, run the checklist on it, then review a neighbour's page against the same checklist.
 
-[D1_4_pre_registration.ipynb](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_4_pre_registration.ipynb)
+[Open in Colab](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D1_4_pre_registration.ipynb)
 
 - [ ] Load the first half; add the unit, the size and the duration (5 min)
 - [ ] Write the analysis plan and the planned checks (6 min)
