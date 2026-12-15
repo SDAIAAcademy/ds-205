@@ -178,4 +178,4 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 
 SDAIA Academy · Data Science Track · Designing and Reading Experiments
 
-Course version 2027.2.0 · engine 1.0.2 · built 2026-12-14 · commit 0776819
+Course version 2027.2.0 · engine 1.0.4 · built 2026-12-14 · commit 0776819
