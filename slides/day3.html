@@ -244,7 +244,7 @@
     <tr><td>Counter visits (secondary)</td><td>−1.79 points</td><td>−2.34 to −1.24</td><td>none</td></tr>
   </table>
   <div class="callout note mt"><b>"No harm found" is weaker than "harm above the threshold ruled out".</b> Here the stronger sentence holds.</div>
-  <aside class="notes"><p>The upper limit for complaints, +0.30, is below the threshold of +0.50, so harm above the threshold is ruled out. The e-mail row deserves a minute: almost no effect, with a wide interval. No harm, so the guardrail holds. But a quarter of the e-mail holders in the reminder arm never got the reminder, which dilutes that row. It is a reason to ask the platform team for a clean e-mail run, not a finding that e-mail reminders do not work.</p></aside>
+  <aside class="notes"><p>The upper limit for complaints, +0.30, is below the threshold of +0.50, so harm above the threshold is ruled out. The e-mail row deserves a minute: almost no effect, with a wide interval. No harm, so the guardrail holds. But nearly a quarter of the e-mail holders in the reminder arm (1,014 of 4,492) never got the reminder, which dilutes that row. It is a reason to ask the platform team for a clean e-mail run, not a finding that e-mail reminders do not work.</p></aside>
 </section>
 
 <section class="slide" id="subgroups-with-care" data-lo="LO4" data-label="Subgroups">
@@ -263,7 +263,7 @@
     </ul>
   </div>
   <div class="callout warn mt"><b>What goes wrong.</b> "It works for holders who were late before."</div>
-  <aside class="notes"><p>The smaller subgroup has the wider interval. Six subgroups are six more chances of a striking number; DS-302 treats subgroups found after the fact in depth. The rule from DS-201 day 3 applies: "significant in one group and not in the other" is not evidence that the groups differ. The trainer knows something the participants do not: the generator did give late holders a larger true effect. The test cannot show it with this many holders. That is the honest state of knowledge after one test.</p></aside>
+  <aside class="notes"><p>The smaller subgroup has the wider interval. Six subgroups are six more chances of a striking number; DS-302 treats subgroups found after the fact in depth. The rule: "significant in one group and not in the other" is not evidence that the groups differ; only the interval of the difference between the groups can show that. The trainer knows something the participants do not: the generator did give late holders a larger true effect. The test cannot show it with this many holders. That is the honest state of knowledge after one test.</p></aside>
 </section>
 
 <section class="slide" id="result-in-two-sentences" data-lo="LO4" data-label="Two sentences">
@@ -401,7 +401,7 @@
     <div class="stat"><div class="big">5.8%</div><div class="lbl">when the 5,068 applicants are analysed, as randomised</div></div>
   </div>
   <ul class="bullets mt">
-    <li>The page-level test believes it has ten times the information it has, so its standard error is too small.</li>
+    <li>The page-level test counts every page view as a separate unit, ten times more rows than applicants, so its standard error is too small.</li>
     <li>Ordinary luck in which struggling applicants landed where then looks like an effect.</li>
   </ul>
   <aside class="notes"><p>This A/A test uses real rows: the form log, with the true arms forgotten and each applicant dealt a new coin 1,000 times. The applicant-level analysis is a Welch t-test on each applicant's own share of page views with an error. Yesterday's branch test showed the same trap at 68.9%: the larger the cluster, the worse.</p></aside>
@@ -417,7 +417,7 @@
     <tr><td>Regression to the mean: the latest 10%, before and after</td><td>100%</td><td>4.6% (randomise the chosen holders)</td></tr>
   </table>
   <div class="callout warn mt"><b>None of the three needs a wrong formula.</b> Many metrics are a fourth habit of the same family: DS-201 corrects for it.</div>
-  <aside class="notes"><p>This table is the evidence of the fifth outcome. Each rate is a count over 1,000 simulated tests, with an error of about 1.4 points near 5% and about 3 points near 50%. Ask the room which of the three they have seen at work. Twenty metrics tested at 5% give at least one false win in 64% of tests (1 - 0.95 to the power 20); DS-201 taught the corrections, and DS-302 applies them to scorecards of many metrics.</p></aside>
+  <aside class="notes"><p>This table is the evidence of the fifth outcome. Each rate is a count over 1,000 simulated tests, with a 95% margin of about ±1.4 points near 5% and about ±3 points near 50%. Ask the room which of the three they have seen at work. Twenty metrics tested at 5% give at least one false win in 64% of tests (1 - 0.95 to the power 20); DS-201 taught the corrections, and DS-302 applies them to scorecards of many metrics.</p></aside>
 </section>
 
 <section class="slide" id="where-regression-hides" data-lo="LO5 LO6" data-label="Where it hides">
