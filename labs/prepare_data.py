@@ -1,8 +1,8 @@
-"""Write the synthetic data of Mashraq Municipal Permits Office into labs/data/ and labs/capstone/.
+"""Write the synthetic data of the case organisation, a municipal permits office in a fictional city, into labs/data/ and labs/capstone/.
 
     uv run python prepare_data.py
 
-Fixed seed, the same bytes on every run. Mashraq is fictional: no real office, permit holder,
+Fixed seed, the same bytes on every run. The permits office is fictional: no real office, permit holder,
 applicant or branch is described. The files are committed; run this only to rebuild them.
 
 What is planted, and which lab finds it, is listed in solutions/answer_key.md. The true values

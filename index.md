@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.2.0"
+version: "2027.3.1"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-205/index.html"
@@ -23,7 +23,7 @@ Participants design randomised experiments for a fictional municipal permits off
 
 ## The case study
 
-**Mashraq Municipal Permits Office.** Mashraq Municipal Permits Office (مكتب المشرق للتصاريح البلدية) is a fictional city office that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted: a reminder message for renewals, a redesigned online form and a new way of serving visitors at the counters of 24 branches. All data are synthetic and generated with a fixed seed: 26 weeks of notice traffic with a weekly cycle and a month-end peak, a reminder test on 60,000 notices over 28 days whose platform export has a planted fault, a form test logged page view by page view, and four baseline weeks of counter visits in branches of which three pairs share staff. Participants work as the office's junior analyst; holders, applicants and visitors appear only as pseudonymised keys and every result is reported in aggregate.
+**A municipal permits office.** The case organisation is a municipal permits office in a fictional city (مكتب للتصاريح البلدية في مدينة خيالية) that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted: a reminder message for renewals, a redesigned online form and a new way of serving visitors at the counters of 24 branches. All data are synthetic and generated with a fixed seed: 26 weeks of notice traffic with a weekly cycle and a month-end peak, a reminder test on 60,000 notices over 28 days whose platform export has a planted fault, a form test logged page view by page view, and four baseline weeks of counter visits in branches of which three pairs share staff. Participants work as the office's junior analyst; holders, applicants and visitors appear only as pseudonymised keys and every result is reported in aggregate.
 
 ## The course
 
@@ -56,7 +56,7 @@ Slides: https://sdaiaacademy.github.io/ds-205/slides/day1.md
 
 Slides: https://sdaiaacademy.github.io/ds-205/slides/day2.md
 
-- **Session 1: Power and the minimum effect**
+- **Session 1: Power and a not-worse margin**
   - Explain power and the two errors a test can make
   - Compute the sample size per arm for a minimum effect by formula
   - Show how the minimum effect drives the size and the days of traffic needed
@@ -82,21 +82,21 @@ Slides: https://sdaiaacademy.github.io/ds-205/slides/day2.md
 
 Slides: https://sdaiaacademy.github.io/ds-205/slides/day3.md
 
-- **Session 1: Did randomisation work**
-  - Test whether the arm counts match the planned split
-  - Read a balance table and locate the segment in which an assignment or logging fault sits
-  - Decide which rows to analyse after a failed check and say why
-  - [Lab 3.1: Ratio and balance on the export (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb)
+- **Session 1: Missing units and analysis as assigned**
+  - Check the counts and the balance of the arms and locate where units went missing
+  - Recognise differential dropout and measure the bias it adds to an estimate
+  - Analyse as assigned (intention to treat) and explain how partial take-up dilutes the effect
+  - [Lab 3.1: Who is missing, and what to analyse (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_1_ratio_balance.ipynb)
 - **Session 2: Estimate, interval and effect**
   - Compute a difference in proportions with its standard error and 95% interval
   - Read an interval against the minimum effect and separate statistical from practical significance
   - Report guardrails and a subgroup without overstating either
   - [Lab 3.2: Analyse the reminder test (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_2_reminder_result.ipynb)
-- **Session 3: False wins by simulation**
-  - Simulate A/A tests and count false wins
-  - Measure the false-win rate of peeking, of twenty metrics and of analysis at the wrong unit
-  - Apply the correct procedure to each trap and show that the rate returns to 5%
-  - [Lab 3.3: A thousand A/A tests (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb)
+- **Session 3: False wins and regression to the mean**
+  - Simulate tests with no true effect and count false wins
+  - Measure the false wins of peeking, of analysis at the wrong unit and of before-and-after comparisons on extreme units
+  - Apply the correct procedure to each trap and show that the rate returns to about 5%
+  - [Lab 3.3: A thousand tests of nothing (25 min)](https://colab.research.google.com/github/SDAIAAcademy/ds-205/blob/main/labs/D3_3_false_wins.ipynb)
 - **Session 4: Reviewing a reported result**
   - Review a write-up in a fixed order: design, checks, analysis, claim
   - Name each flaw with its consequence for the reported result
@@ -126,8 +126,8 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 - **LO1** Distinguish a randomised experiment, a quasi-experiment and an observational comparison, and explain the causal claim each supports, given six study descriptions from public services (Awareness) Evidence: a classification with the supported claim, at least five of six correct
 - **LO2** Draft a pre-registration stating the decision, hypothesis, unit of randomisation, primary and guardrail metrics, stop rule and analysis plan, given the office's question about renewal reminders (Applied) Evidence: a one-page pre-registration that passes a reviewer's checklist
 - **LO3** Compute the sample size and run time needed to detect a minimum effect of interest and check it by simulation, given baseline renewal rates, daily traffic and the office's minimum effect (Applied) Evidence: a notebook with the formula result, a simulated power curve and the chosen duration
-- **LO4** Analyse a completed two-arm experiment with a difference in proportions, a confidence interval and a sample ratio mismatch test, given a synthetic log of 60,000 renewal notices (Applied) Evidence: a result note with estimate, interval, checks and a recommendation
-- **LO5** Measure by simulation the false-positive rate caused by peeking, many metrics and analysis at the wrong unit, given simulated A/A tests with no true effect (Applied) Evidence: a table of false-win rates for each trap, with and without the correct procedure
+- **LO4** Analyse a completed two-arm experiment as assigned (intention to treat), with a difference in proportions, a confidence interval and checks for missing units and differential dropout, given a synthetic log of 60,000 renewal notices (Applied) Evidence: a result note with estimate, interval, checks and a recommendation
+- **LO5** Measure by simulation the false wins produced by peeking, by analysis at the wrong unit and by choosing extreme units (regression to the mean), given simulated tests with no true effect (Applied) Evidence: a table of false-win rates for each trap, with and without the correct procedure
 - **LO6** Review a reported experiment and decide whether it supports the decision it claims to support, given write-ups with seeded flaws, one in class and one in the capstone (Performance) Evidence: a review memo per write-up naming each flaw, its consequence and the decision the evidence does support, defended live
 
 ## Tools
@@ -178,4 +178,4 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 
 SDAIA Academy · Data Science Track · Designing and Reading Experiments
 
-Course version 2027.2.0 · engine 1.0.4 · built 2026-12-14 · commit 0776819
+Course version 2027.3.1 · engine 1.0.4 · built 2026-12-15 · commit 7a12825

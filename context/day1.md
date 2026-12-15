@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.2.0"
+version: "2027.3.1"
 deck: "day1"
 day: 1
 language: "en"
@@ -46,23 +46,23 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 *The word on every report*
 
-- The director of Mashraq Municipal Permits Office has six studies on her desk. They all end with "works".
+- The director of a municipal permits office in a fictional city (the case organisation) has six studies. All end with "works".
 - "Works" means: holders did better **than they would have done** without the change.
-- Nobody can observe one holder with and without a reminder, so every study compares two groups.
+- Nobody sees one holder both with and without a reminder, so studies compare groups.
 - The question is how the groups came to differ.
 
-- **The case of this course.** A fictional city permits office. Three changes wait for a decision: a renewal reminder, a redesigned online form, a new routine at the counters of 24 branches. You are the office's junior analyst. All data are synthetic.
+- **The case of this course.** A fictional city permits office weighs three changes. They are a renewal reminder, a new online form and a new counter routine in 24 branches. You are its analyst; the data are synthetic.
 
 #### [day1#groups-that-chose] Groups that chose differ in more than the thing they chose
 
 *Lab 1.1, step 4*
 
-- **+3.0** points: the true effect of the app on on-time renewal, set by us in a simulated world
-- **+17.0** points: the gap between app users and the others when holders choose
+- **+3.0** points: the app's true effect, set in a simulation
+- **+17.0** points: the gap when holders choose the app
 - **+2.5** points: the gap when a coin decides who gets the app
 
-- Organised holders install the app more often and renew on time more often, app or no app.
-- The volunteer gap measures mostly that hidden trait. Statisticians call it **confounding**.
+- Organised holders install the app more and renew on time more, app or no app.
+- The volunteer gap mostly measures that hidden trait: **confounding**.
 
 #### [day1#what-a-coin-buys] A coin makes the two groups alike in everything, seen and unseen
 
@@ -70,60 +70,60 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 1. **1 · One pool** every holder due a notice in the window
 2. **2 · A seeded coin** per holder, not per clerk, branch or weekday
-3. **3 · Two arms** the same mix of organised and disorganised, old and new, apart from chance
-4. **4 · One difference** the change itself; what remains is sampling error, which has a size
+3. **3 · Two arms** the same mix of holders, apart from chance
+4. **4 · One difference** the change itself, plus sampling error of known size
 
-> **The coin does not know who is organised.** That is the whole point: it cannot favour a trait nobody measured.
+> **The coin does not know who is organised.** It cannot favour a trait nobody measured.
 
 #### [day1#bias-is-not-noise] More data cure noise. They do not cure bias
 
-*Lab 1.1, step 4, repeated 200 times*
+*Lab 1.1, step 4 · 200 repetitions*
 
 | Comparison | Mean gap over 200 repetitions | Smallest | Largest | True effect |
 | --- | --- | --- | --- | --- |
 | Holders choose | +18.1 points | +16.0 | +20.2 | +3.0 |
 | A coin decides | +3.0 points | +1.0 | +4.8 |  |
 
-- **Bias.** All 200 volunteer comparisons agree with each other, and all are wrong by about 15 points. A larger survey would be wrong more precisely.
-- **Noise.** The coin comparisons scatter around the truth. Day 2 chooses a sample size that makes the scatter small enough.
+- **Bias.** All 200 volunteer gaps agree, and all miss by about 15 points. A larger survey is wrong more precisely.
+- **Noise.** Coin comparisons scatter around the truth. Day 2 sizes the sample to shrink the scatter.
 
 #### [day1#three-designs] Three designs support three different claims
 
-*The vocabulary of the first outcome*
+*Vocabulary of the first outcome*
 
-| Design | How the groups came to differ | Claim it supports | Example at Mashraq |
+| Design | How the groups came to differ | Claim it supports | Example at the permits office |
 | --- | --- | --- | --- |
 | **Randomised experiment** | Chance alone | The change caused the difference, for the units in the test | A seeded coin per holder; a slot lottery |
 | **Quasi-experiment** | A rule or a date nobody chose for themselves | Caused, *if* a stated assumption holds | A fee that starts at 10 square metres; booking switched on in six branches |
 | **Observational comparison** | People or managers chose | The groups differ; the study cannot say why | App users against the others; volunteer branches |
 
-> **The assignment makes the design, not the intention.** A lottery run for fairness is still an experiment.
+> **Assignment makes the design, not intention.** A fairness lottery is still an experiment.
 
 #### [day1#quasi-rests-on-an-assumption] A quasi-experiment is as strong as the assumption you can defend
 
 *Reading a quasi-experiment*
 
-- **The fee line at 10 square metres.** Stalls of 9.9 and 10.0 square metres are alike, so the gap in renewal is the fee. **If** nothing else changes at the line, and **if** holders cannot pick their side of it.
-- **Online booking in six branches.** Compare the change in missed appointments there with the change elsewhere. **If** both groups would have moved in parallel without it.
+- **The fee line at 10 square metres.** Stalls of 9.9 and 10.0 square metres are alike, so the renewal gap is the fee. **If** nothing else changes at the line and holders cannot pick their side.
+- **Online booking in six branches.** Compare the change in missed appointments there and elsewhere. **If** both would have moved in parallel without it.
 
-> **What goes wrong.** The assumption is left unsaid and the result is reported as if a coin had been tossed. Ask for the sentence that starts with "if".
+> **What goes wrong.** The assumption goes unsaid and the result reads as if a coin was tossed. Ask for the "if" sentence.
 
 #### [day1#when-not-to-randomise] Some questions should not be answered with an experiment
 
 *Before you propose a test*
 
-- **The benefit is already known.** Withholding something proven from half of the citizens is not acceptable.
-- **No decision depends on it.** If the office will adopt the change whatever the result, do not test it.
-- **There are too few units.** Three regions cannot be randomised into anything a test can read.
+- **The benefit is already known.** Withholding it from half the citizens is not acceptable.
+- **No decision depends on it.** If the office adopts the change anyway, do not test.
+- **There are too few units.** A test cannot read three randomised regions.
 - **The harm cannot be undone.** A test needs a guardrail that can stop it in time.
 
-> **At Mashraq every design answers four questions.** Who is in each arm? Why is withholding acceptable? Which data are used? Which guardrail stops the test if a group is harmed?
+> **Every design answers four questions.** Who is in each arm? Why is withholding acceptable? Which data are used? Which guardrail stops the test if a group is harmed?
 
 #### [day1#check-which-design] Which study lets the office say "caused"?
 
 *Checkpoint*
 
-**Question:** The head of branch services wants to know whether evening opening shortens waits. Four studies are possible. Which one supports "evening opening caused shorter waits" without a further assumption?
+**Question:** The head of branch services asks whether evening opening shortens waits. Which study supports "evening opening caused shorter waits" without a further assumption?
 
 - A. Compare the branches whose managers asked for evening opening with the rest
 - B. Draw 12 of the 24 branches by a recorded lottery for evening opening and compare with the other 12
@@ -159,22 +159,22 @@ Classify six studies from public services by design and by the causal claim each
 
 *Where a design starts*
 
-1. **1 · Decision** who decides, and what they do for each result
+1. **1 · Decision** who decides what, for each result
 2. **2 · Hypothesis** the change, the metric, the direction
 3. **3 · Metrics** one primary, guardrails, a minimum effect
-4. **4 · Stop rule** when the test ends and what may end it sooner
+4. **4 · Stop rule** the end, and what may end it sooner
 
-> **The director's question.** "Would a reminder seven days before a permit expires get more holders to renew on time?" Today a holder gets one notice, 30 days before expiry, and nothing after it.
+> **The director's question.** "Would a reminder seven days before expiry get more holders to renew on time?" Today holders get one notice, 30 days before expiry.
 
 #### [day1#hypothesis-and-estimand] The estimand says exactly which number the test estimates
 
 *One number in a named population*
 
-- **Hypothesis:** holders who get the reminder renew on time more often than holders who get only the standard notice.
-- **Estimand:** the difference in the share renewing on time, reminder minus control, among holders sent a notice in the test window.
-- It names the metric, the two arms, the direction of the subtraction and the population.
+- **Hypothesis:** holders sent the reminder renew on time more often than those sent only the standard notice.
+- **Estimand:** the difference in on-time renewal share, reminder minus control, among holders sent a notice in the test window.
+- It names the metric, the arms, the direction of subtraction and the population.
 
-- **What it leaves out on purpose.** Other permit offices. Other seasons. Holders who got no notice in the window. The result will be about the holders in the test; everything else is an argument you make afterwards, in words.
+- **What it leaves out on purpose.** Other offices, other seasons, holders with no notice in the window. The result is about the test's holders only.
 
 #### [day1#one-primary-metric] One metric carries the decision; the others explain or protect
 
@@ -186,49 +186,49 @@ Classify six studies from public services by design and by the causal claim each
 | **Secondary** | Explains the result. Reported whatever it shows. | Counter visits within 30 days of the notice. |
 | **Guardrail** | Must not get worse. Has a threshold and an action. | Complaint rate; on-time renewal in each group of holders. |
 
-> **What goes wrong.** Two "primary" metrics, and the report leads with whichever improved. Two metrics are two chances of a false win.
+> **What goes wrong.** Two "primary" metrics, and the report leads with whichever improved: two chances of a false win.
 
 #### [day1#minimum-effect-from-costs] The minimum effect is the smallest gain that changes the decision
 
 *Lab 1.2, step 3*
 
-- **0.40** riyals per holder: the reminder and the replies and complaints it brings
-- **20** riyals: staff time to process one late renewal and its fee
-- **2 points** break-even: 0.40 / 20. Below it the reminder costs more than it saves
+- **0.40** riyals per holder: the reminder, replies and complaints
+- **20** riyals: staff time to process one late renewal
+- **2 points** break-even: 0.40 / 20. Below it, the reminder loses money
 
-- It comes from costs and from what the director would act on, never from what the data can detect.
-- Say **points**: from 61.6% to 63.6%. "2 per cent" could also mean 2% of 61.6%, which is 1.2 points.
+- It comes from costs and the director's decision, never from what the data can detect.
+- Say **points**: 61.6% to 63.6%. "2 per cent" could also mean 2% of 61.6%, only 1.2 points.
 
 #### [day1#guardrails-with-thresholds] A guardrail has a metric, a threshold and an action
 
 *What must not get worse*
 
-- **Complaint rate.** **Threshold:** the reminder arm exceeds control by more than 0.5 points.
+- **Complaint rate.** **Threshold:** reminder arm above control by more than 0.5 points.
   **Action:** stop the test and review the wording.
-- **On-time renewal in each group.** **Groups:** channel (text message, e-mail) and holder type.
-  **Threshold:** a group falls more than 3 points below control.
-  **Action:** stop the reminder for that group and tell the data protection officer.
+- **On-time renewal in each group.** **Groups:** channel and holder type.
+  **Threshold:** a group falls over 3 points below control.
+  **Action:** stop the reminder there and tell the data protection officer.
 
-> **An average can hide a harmed group.** The second guardrail is how the design applies fairness: it names the groups before anyone looks.
+> **An average can hide a harmed group.** The second guardrail names the groups before anyone looks.
 
-#### [day1#stop-rule-before-start] The stop rule fixes the end and says what may end the test sooner
+#### [day1#stop-rule-before-start] The stop rule fixes the end and what may end the test sooner
 
-*Written before the first notice goes out*
+*Written before the first notice*
 
-- The test runs 28 days and ends on the planned date.
+- The test runs 28 days and ends as planned.
 - One analysis of the primary metric, at the end.
 - One safety look on day 14 reads the guardrails only.
 - No early stop for a good result.
 
-- **Who is in each arm.** **Control:** the standard notice, as today. **Reminder:** the same notice plus one message seven days before expiry. Nobody loses a service; the reminder is untested.
+- **Who is in each arm.** **Control:** today's standard notice. **Reminder:** the same, plus one message seven days before expiry. Nobody loses a service; the reminder is untested.
 
-> **What goes wrong.** "We stop when the result is significant." Day 3 counts how often that rule declares a win when nothing differs.
+> **What goes wrong.** "We stop when the result is significant." Day 3 counts the false wins this rule makes.
 
 #### [day1#check-primary-metric] Which metric should carry the decision?
 
 *Checkpoint*
 
-**Question:** The digital services team redesigned the online application form so that more applicants finish it. Which is the primary metric of the test?
+**Question:** The online application form was redesigned so that more applicants finish it. Which is the test's primary metric?
 
 - A. Mean time spent on each page of the form
 - B. Validation errors per page view
@@ -264,11 +264,11 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 
 *Two units that must agree*
 
-- **Unit of randomisation:** the thing that lands in an arm as a whole: a holder, an applicant, a branch.
-- **Unit of analysis:** the thing you count when you compute the result.
-- They should be the same. When the analysis counts something smaller, the test looks larger than it is.
+- **Unit of randomisation:** what lands in an arm as a whole: a holder, an applicant, a branch.
+- **Unit of analysis:** what you count to compute the result.
+- They should match. Counting something smaller makes the test look larger than it is.
 
-- **The log tempts you.** Logs have one row per notice, per page view, per visit. Rows are what systems record. They are rarely what a person experiences as "getting the new version".
+- **The log tempts you.** Logs have one row per notice, page view or visit. Rows are what systems record, not what people experience.
 
 #### [day1#notices-of-one-holder] One holder in five has several permits, and their notices move together
 
@@ -276,10 +276,10 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 
 - **20.0%** of holders have several notices
 - **38.5%** of all notices go to those holders
-- **70.7%** of pairs share one outcome; 52.9% would if two notices of a holder were unrelated
+- **70.7%** of pairs share one outcome, against 52.9% if unrelated
 
-- A coin per notice would send both versions to 60.3% of these holders. Once reminded, a holder is reminded for every permit.
-- The unit is the **holder**. The test enrols each holder once, at the first notice in the window.
+- A coin per notice sends both versions to 60.3% of these holders. Once reminded, they are reminded for every permit.
+- The unit is the **holder**, enrolled once, at the first notice in the window.
 
 #### [day1#pages-of-one-applicant] 53,514 page views come from 5,068 applicants
 
@@ -291,30 +291,30 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 | Maximum | 70 |
 | Share of all rows from the busiest tenth | 28.8% |
 
-- Among applicants with 10 or more page views, a quarter never trigger a validation error and a quarter trigger one on at least 20% of their views.
+- Applicants with 10 or more views differ. A quarter never see a validation error; a quarter see one on 20% of views or more.
 - A page view tells you mostly about its applicant.
-- The unit is the **applicant**: one form from the first page to the last.
+- The unit is the **applicant**: one form, first page to last.
 
 #### [day1#simple-stratified-cluster] Simple, stratified and cluster assignment answer different needs
 
 *How the coin is tossed*
 
 - **Simple.** One coin per unit. Right when units are many and independent: 60,000 holders.
-- **Stratified.** Sort units into groups that matter (channel, baseline level), then toss within each group. The arms match on that trait by construction. Worth it when units are few.
-- **Cluster.** Toss for a whole group: a branch and everyone who visits it. Needed when people in a group affect each other. It costs power: Day 2 measures how much.
+- **Stratified.** Toss within groups that matter (channel, baseline level). The arms then match on that trait. Worth it when units are few.
+- **Cluster.** Toss for a whole group: a branch and all its visitors. Needed when group members affect each other. It costs power; Day 2 measures how much.
 
-> **Whichever you choose, the coin is seeded and recorded.** Alternating days, odd and even keys chosen by hand, or "the first half of the list" are not coins.
+> **Always seed and record the coin.** Alternating days or "the first half of the list" are not coins.
 
 #### [day1#interference-between-units] If one unit's treatment reaches another, the unit is too small
 
 *When units touch each other*
 
-- **Inside a branch.** The counter change is a triage desk at the entrance. Visitors share one queue and one team. Sending every second visitor to the desk changes the wait of the others too. The visitor cannot be the unit.
-- **Between branches.** B03 and B04 share counter staff, as do B11 and B12, B19 and B20. A clerk carries the new routine next door, and staff moved to the desk are missing there. Each pair is one unit.
+- **Inside a branch.** The counter change is a triage desk at the entrance. Visitors share one queue, so the desk changes everyone's wait. The visitor cannot be the unit.
+- **Between branches.** B03 and B04 share counter staff, as do B11 and B12, B19 and B20. Clerks carry the routine next door. Each pair is one unit.
 
-> **24 branches, 21 staff pools.** The unit of the counter test is the staff pool.
+> **24 branches, 21 staff pools:** the staff pool is the unit.
 
-#### [day1#rows-are-not-units] The size of a test is its number of units, not its number of rows
+#### [day1#rows-are-not-units] A test's size is its number of units, not rows
 
 *Lab 1.3, step 5*
 
@@ -330,7 +330,7 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 
 *Checkpoint*
 
-**Question:** The office wants to test a shorter text on the ticket that the queue machine prints. All visitors of a branch wait in one hall and watch one display. What is the unit of randomisation?
+**Question:** The office tests a shorter text on the queue machine's ticket. A branch's visitors share one hall and one display. What is the unit of randomisation?
 
 - A. The branch, or the staff pool where branches share staff
 - B. The visitor: each ticket printed gets a coin
@@ -362,15 +362,15 @@ Choose the unit for the reminder test, the form test and the counter test from e
 - State who is in each arm, why withholding is acceptable and how log data are minimised
 - Review a pre-registration against a checklist and say what fails and why
 
-#### [day1#why-write-it-down] A pre-registration removes the choices you would make after seeing the data
+#### [day1#why-write-it-down] A pre-registration removes choices made after seeing the data
 
 *The reason for the page*
 
 - Which metric leads the report? Which holders are excluded? When does the test stop? Which subgroup is shown?
-- Each choice is reasonable. Made after the data are in, each one leans towards the result you hoped for.
+- Each choice is reasonable. Made after seeing the data, each leans towards the hoped-for result.
 - Nobody has to cheat. An honest analyst who chooses late still finds too many wins.
 
-- **What the page is.** One page, dated, written before the first unit is assigned, that fixes the decision, the unit, the metrics, the size, the stop rule and the analysis. It can be amended, with a date and a reason, before the test starts. Not after.
+- **What the page is.** One dated page, written before the first unit is assigned. It fixes the decision, unit, metrics, size, stop rule and analysis. Amend it before the start, never after.
 
 #### [day1#one-page-twelve-items] One page, twelve items
 
@@ -394,9 +394,9 @@ Choose the unit for the reminder test, the form test and the counter test from e
 
 *C9*
 
-- **The paragraph.** "A two-proportion z-test and a 95% interval for the difference in on-time renewal, with holders as the unit, analysed as assigned whether or not the reminder was delivered. Subgroups by channel and by prior lateness are exploratory and are reported as such."
+- **The paragraph.** "A two-proportion z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned, reminder delivered or not. Subgroups by channel and prior lateness are exploratory."
 
-- **The test and the interval** are named, so they cannot be picked afterwards.
+- **The test and the interval** are named, not picked later.
 - **The unit of analysis** is the unit of randomisation.
 - **As assigned:** every holder counts in the arm the coin chose.
 - **Subgroups** are named now and labelled exploratory.
@@ -405,12 +405,12 @@ Choose the unit for the reminder test, the form test and the counter test from e
 
 *C10*
 
-- **Sample ratio.** A fair coin over 60,000 holders gives about 30,000 in each arm. The page states the test and the line: a chi-square test against 50/50, failed below p = 0.001.
-- **Balance.** The arms should look alike on traits fixed before the test: channel, holder type, prior lateness, tenure. The page names the traits.
+- **Sample ratio.** A fair coin over 60,000 holders gives about 30,000 per arm. The page names the test: chi-square against 50/50, failed below p = 0.001.
+- **Balance.** The arms should match on traits fixed before the test: channel, holder type, prior lateness, tenure.
 
-> **Why promise them in advance?** A check that runs only when the result disappoints is not a check. It is a search for an excuse.
+> **Why promise them in advance?** A check run only when the result disappoints is a search for an excuse.
 
-#### [day1#data-paragraph] The page says which data are used and how holders stay unidentifiable
+#### [day1#data-paragraph] The page names the data used and keeps holders unidentifiable
 
 *C12 · the logs describe people*
 
@@ -421,24 +421,24 @@ Choose the unit for the reminder test, the form test and the counter test from e
 | How are results reported? | In aggregate, never by holder; small groups are not shown. |
 | When is the extract deleted? | When the report is signed. |
 
-> **Who signs.** The data protection officer. The logs were collected to send notices; analysing them for a test is a further use, and he decides whether the page covers it.
+> **Who signs.** The data protection officer, who decides if this further use of the logs is covered.
 
-#### [day1#checklist-needs-a-reader] A script can check that a unit is written, not that it is the right one
+#### [day1#checklist-needs-a-reader] A script checks that a unit is written, not that it is right
 
 *Lab 1.4, step 5*
 
-- The neighbour's page states a unit: the renewal notice. The mechanical check gives it a tick.
+- The neighbour's page names a unit, the renewal notice. The script ticks it.
 - A reader fails it: a holder with three permits sits in both arms.
-- Its "primary metric" is two metrics with the choice left open. The script sees a name and a definition.
+- Its "primary metric" is two metrics, the choice left open. The script ticks that too.
 - By the key, the page fails 8 of the 12 items.
 
-- **The rule for reviews.** The checklist is a list of questions for a person. Read the page, answer each question in your own words, and sign only what you could defend to the director.
+- **The rule for reviews.** The checklist is questions for a person. Answer each in your own words; sign only what you could defend to the director.
 
 #### [day1#check-after-data] The test is running. What may still change?
 
 *Checkpoint*
 
-**Question:** On day 10 of the reminder test the team has three ideas. Which one is compatible with the pre-registration?
+**Question:** On day 10 of the reminder test the team has four ideas. Which one is compatible with the pre-registration?
 
 - A. Make counter visits the primary metric, because they are moving more clearly
 - B. End the test today, because the difference is already significant
@@ -464,15 +464,15 @@ Complete the one-page pre-registration of the reminder test from a supplied firs
 
 *Day 1*
 
-- **The coin makes the claim.** Only random assignment removes what you did not measure. A volunteer comparison was wrong by 15 points in every one of 200 repetitions.
+- **The coin makes the claim.** Only random assignment removes what you did not measure. Volunteer gaps missed by 15 points in all 200 runs.
 - **The unit is who lands in an arm.** Holders, applicants, staff pools. 10,888 visits are 21 units.
-- **Decide before you look.** One primary metric, a minimum effect with a reason, guardrails with thresholds, a fixed end, an analysis plan. On one page, read by someone else.
+- **Decide before you look.** One primary metric, a reasoned minimum effect, guardrails with thresholds, a fixed end, an analysis plan. One page, read by someone else.
 
 #### [day1#next] Is 9,200 per arm right?
 
 *Before Day 2*
 
-Your page says 9,200 holders per arm and 28 days. Tomorrow you compute the first number, check it by simulation, and find out why the second is three times longer than the first requires.
+Your page says 9,200 holders per arm and 28 days. Tomorrow you compute and simulate the first number, and see why 28 days is three times what it needs.
 
 - Keep your completed pre-registration at hand.
 - Recall from DS-201: the standard error of a proportion, and what a p-value is.

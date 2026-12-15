@@ -3,7 +3,7 @@
   "id": "A",
   "title": "A reminder message for the annual stall inspection",
   "question": "Market-stall holders must book a hygiene inspection each year. Would a notice that states the deadline and the fine get more holders to book within 14 days, without raising complaints?",
-  "owner": "The inspections team of Mashraq Municipal Permits Office",
+  "owner": "The inspections team of the permits office",
   "minimum_effect": "3 points of booking within 14 days",
   "design_challenge": "Some holders have two stalls and receive two notices. A complaint guardrail matters: the new wording is sterner.",
   "files": ["data/a_history.csv", "data/a_experiment.csv", "a_writeup.md"]
