@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.3.1"
+version: "2027.4.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-205/index.html"
@@ -178,4 +178,4 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 
 SDAIA Academy · Data Science Track · Designing and Reading Experiments
 
-Course version 2027.3.1 · engine 1.0.5 · built 2026-12-15 · commit 7a12825
+Course version 2027.4.0 · engine 1.1.1 · built 2026-12-16 · commit 3e2e174

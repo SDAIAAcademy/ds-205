@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.3.1"
+version: "2027.4.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -48,6 +48,10 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - **Session 3 · Choosing the unit of randomisation**: The unit that is randomised, the unit that is analysed, and what happens when units affect each other
 - **Session 4 · Pre-registration**: What a pre-registration fixes before the data exist, how personal data are handled, and how a reviewer reads it
 
+#### [day1#course-map] The course at a glance
+
+*Designing and Reading Experiments*
+
 ### Session 1: Which claims need an experiment
 
 #### [day1#s1] Which claims need an experiment
@@ -58,59 +62,71 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Classify a study as a randomised experiment, a quasi-experiment or an observational comparison
 - State the causal claim a study supports and the assumption it rests on
 
-#### [day1#works-is-a-causal-claim] "It works" is a claim about what would have happened without it
+Course map: Day 1 of 3, session 1 of 4
+
+#### [day1#course-assumes] Five ideas this course takes as known
+
+*A refresher*
+
+- A gap between two percentages is counted in percentage points, or points, not in per cent of the first.
+- A seed fixes where a random generator starts, so a simulation repeats exactly.
+- The typical miss of an estimate from sample to sample is its standard error; larger samples shrink it.
+- A 95% confidence interval, the estimate ± about 2 standard errors, is built to catch the truth in 95% of samples.
+- A p-value is the chance of a gap at least this large if nothing differed; below 0.05 the result is called significant.
+
+#### [day1#works-is-a-causal-claim] What does "it works" claim?
 
 *The word on every report*
 
-- The director of a municipal permits office in a fictional city (the case organisation) has six studies. All end with "works".
+- The office's director has six studies. All end with "works".
 - "Works" means: holders did better **than they would have done** without the change.
 - Nobody sees one holder both with and without a reminder, so studies compare groups.
 - The question is how the groups came to differ.
 
-- **The case of this course.** A fictional city permits office weighs three changes. They are a renewal reminder, a new online form and a new counter routine in 24 branches. You are its analyst; the data are synthetic.
+- **The case of this course.** A fictional city's permits office weighs three changes: a renewal reminder, a new online form, a new counter routine in 24 branches. You are its analyst; data are synthetic.
 
-#### [day1#groups-that-chose] Groups that chose differ in more than the thing they chose
+#### [day1#groups-that-chose] An app's effect, measured two ways
 
-*Lab 1.1, step 4*
+*Volunteers against a coin*
 
-- **+3.0** points: the app's true effect, set in a simulation
+- **+3.0** points: the true effect, set in the simulation
 - **+17.0** points: the gap when holders choose the app
 - **+2.5** points: the gap when a coin decides who gets the app
 
 - Organised holders install the app more and renew on time more, app or no app.
-- The volunteer gap mostly measures that hidden trait: **confounding**.
+- A hidden trait that drives both the choice and the outcome mixes into the gap: confounding.
 
-#### [day1#what-a-coin-buys] A coin makes the two groups alike in everything, seen and unseen
+#### [day1#what-a-coin-buys] A coin makes the groups alike, seen and unseen
 
-*Random assignment*
+*Why toss a coin*
 
 1. **1 · One pool** every holder due a notice in the window
 2. **2 · A seeded coin** per holder, not per clerk, branch or weekday
-3. **3 · Two arms** the same mix of holders, apart from chance
-4. **4 · One difference** the change itself, plus sampling error of known size
+3. **3 · Two arms** groups with the same mix of holders, apart from chance
+4. **4 · One difference** the change itself, plus chance of a known size
 
-> **The coin does not know who is organised.** It cannot favour a trait nobody measured.
+Letting a coin decide who gets the change is random assignment: it cannot favour a trait nobody measured.
 
-#### [day1#bias-is-not-noise] More data cure noise. They do not cure bias
+#### [day1#bias-is-not-noise] Two comparisons, each repeated 200 times
 
-*Lab 1.1, step 4 · 200 repetitions*
+*200 repeated studies*
 
-| Comparison | Mean gap over 200 repetitions | Smallest | Largest | True effect |
+| Comparison | Mean gap | Smallest | Largest | True effect |
 | --- | --- | --- | --- | --- |
 | Holders choose | +18.1 points | +16.0 | +20.2 | +3.0 |
 | A coin decides | +3.0 points | +1.0 | +4.8 |  |
 
-- **Bias.** All 200 volunteer gaps agree, and all miss by about 15 points. A larger survey is wrong more precisely.
-- **Noise.** Coin comparisons scatter around the truth. Day 2 sizes the sample to shrink the scatter.
+- **Bias.** All 200 volunteer gaps miss by about 15 points. A miss that more data do not shrink is bias.
+- **Noise.** Coin comparisons scatter around the truth; more data shrink the scatter.
 
 #### [day1#three-designs] Three designs support three different claims
 
-*Vocabulary of the first outcome*
+*Reading a study*
 
-| Design | How the groups came to differ | Claim it supports | Example at the permits office |
+| Design | Groups formed by | Claim it supports | At the office |
 | --- | --- | --- | --- |
-| **Randomised experiment** | Chance alone | The change caused the difference, for the units in the test | A seeded coin per holder; a slot lottery |
-| **Quasi-experiment** | A rule or a date nobody chose for themselves | Caused, *if* a stated assumption holds | A fee that starts at 10 square metres; booking switched on in six branches |
+| **Randomised experiment** | Chance alone | The change caused the difference, for the units tested | A seeded coin per holder; a slot lottery |
+| **Quasi-experiment** | A rule or a date nobody chose | Caused, *if* a stated assumption holds | A fee from 10 square metres; booking in six branches |
 | **Observational comparison** | People or managers chose | The groups differ; the study cannot say why | App users against the others; volunteer branches |
 
 > **Assignment makes the design, not intention.** A fairness lottery is still an experiment.
@@ -122,18 +138,18 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - **The fee line at 10 square metres.** Stalls of 9.9 and 10.0 square metres are alike, so the renewal gap is the fee. **If** nothing else changes at the line and holders cannot pick their side.
 - **Online booking in six branches.** Compare the change in missed appointments there and elsewhere. **If** both would have moved in parallel without it.
 
-> **What goes wrong.** The assumption goes unsaid and the result reads as if a coin was tossed. Ask for the "if" sentence.
+> **Ask for the "if" sentence.** Unsaid, the result reads as if a coin was tossed.
 
 #### [day1#when-not-to-randomise] Some questions should not be answered with an experiment
 
 *Before you propose a test*
 
 - **The benefit is already known.** Withholding it from half the citizens is not acceptable.
-- **No decision depends on it.** If the office adopts the change anyway, do not test.
+- **No decision depends on it.** The office will adopt the change anyway.
 - **There are too few units.** A test cannot read three randomised regions.
-- **The harm cannot be undone.** A test needs a guardrail that can stop it in time.
+- **The harm cannot be undone.** Nothing could stop the test in time.
 
-> **Every design answers four questions.** Who is in each arm? Why is withholding acceptable? Which data are used? Which guardrail stops the test if a group is harmed?
+> **Every design answers four questions.** Who is in each arm? Why is withholding acceptable? Which data are used? What stops the test if a group is harmed?
 
 #### [day1#check-which-design] Which study lets the office say "caused"?
 
@@ -171,26 +187,29 @@ Classify six studies from public services by design and by the causal claim each
 - Choose one primary metric and set a minimum effect of interest from costs
 - Write guardrails with thresholds and a stop rule that protects holders
 
+Course map: Day 1 of 3, session 2 of 4
+
 #### [day1#decision-first] Start from the decision the result will change
 
 *Where a design starts*
 
-1. **1 · Decision** who decides what, for each result
-2. **2 · Hypothesis** the change, the metric, the direction
-3. **3 · Metrics** one primary, guardrails, a minimum effect
-4. **4 · Stop rule** the end, and what may end it sooner
-
 > **The director's question.** "Would a reminder seven days before expiry get more holders to renew on time?" Today holders get one notice, 30 days before expiry.
+
+1. **1 · Decision** who decides what, for each result
+2. **2 · Hypothesis** the change, the measure, the direction
+3. **3 · Measures** what decides, what must not get worse, the smallest gain worth having
+4. **4 · The end** when it stops, and what may stop it sooner
+
+All four go on one dated page, written before the test: its pre-registration.
 
 #### [day1#hypothesis-and-estimand] The estimand says exactly which number the test estimates
 
 *One number in a named population*
 
-- **Hypothesis:** holders sent the reminder renew on time more often than those sent only the standard notice.
+- **Hypothesis:** holders sent the reminder renew on time more often than the **control** arm, sent only the standard notice.
 - **Estimand:** the difference in on-time renewal share, reminder minus control, among holders sent a notice in the test window.
-- It names the metric, the arms, the direction of subtraction and the population.
 
-- **What it leaves out on purpose.** Other offices, other seasons, holders with no notice in the window. The result is about the test's holders only.
+- **What it leaves out on purpose.** Other offices, other seasons, holders with no notice in the window: the result is about the test's holders only.
 
 #### [day1#one-primary-metric] One metric carries the decision; the others explain or protect
 
@@ -198,22 +217,21 @@ Classify six studies from public services by design and by the causal claim each
 
 | Kind | Its job | In the reminder test |
 | --- | --- | --- |
-| **Primary** | Decides. Exactly one, defined with its time window. | On-time renewal: renewed on or before the expiry date. Baseline 61.6%. |
+| **Primary** | Decides. Exactly one, defined with its time window. | On-time renewal: renewed on or before the expiry date; today 61.6%. |
 | **Secondary** | Explains the result. Reported whatever it shows. | Counter visits within 30 days of the notice. |
-| **Guardrail** | Must not get worse. Has a threshold and an action. | Complaint rate; on-time renewal in each group of holders. |
+| **Guardrail** | Must not get worse. Has a threshold and an action. | Complaint rate; on-time renewal in each group. |
 
-> **What goes wrong.** Two "primary" metrics, and the report leads with whichever improved: two chances of a false win.
+> **What goes wrong.** Two "primary" metrics, and the report leads with whichever improved: two chances of a win produced by luck.
 
 #### [day1#minimum-effect-from-costs] The minimum effect is the smallest gain that changes the decision
 
-*Lab 1.2, step 3*
+*Costs set the number*
 
 - **0.40** riyals per holder: the reminder, replies and complaints
 - **20** riyals: staff time to process one late renewal
 - **2 points** break-even: 0.40 / 20. Below it, the reminder loses money
 
-- It comes from costs and the director's decision, never from what the data can detect.
-- Say **points**: 61.6% to 63.6%. "2 per cent" could also mean 2% of 61.6%, only 1.2 points.
+- It comes from costs and the director's decision, not from what data can detect.
 
 #### [day1#guardrails-with-thresholds] A guardrail has a metric, a threshold and an action
 
@@ -225,7 +243,7 @@ Classify six studies from public services by design and by the causal claim each
   **Threshold:** a group falls over 3 points below control.
   **Action:** stop the reminder there and tell the data protection officer.
 
-> **An average can hide a harmed group.** The second guardrail names the groups before anyone looks.
+> **An average can hide a harmed group,** so the groups are named before anyone looks.
 
 #### [day1#stop-rule-before-start] The stop rule fixes the end and what may end the test sooner
 
@@ -236,9 +254,7 @@ Classify six studies from public services by design and by the causal claim each
 - One safety look on day 14 reads the guardrails only.
 - No early stop for a good result.
 
-- **Who is in each arm.** **Control:** today's standard notice. **Reminder:** the same, plus one message seven days before expiry. Nobody loses a service; the reminder is untested.
-
-> **What goes wrong.** "We stop when the result is significant." Day 3 counts the false wins this rule makes.
+> **What goes wrong.** "We stop when the result is significant." Day 3 counts the wins it makes when nothing differs.
 
 #### [day1#check-primary-metric] Which metric should carry the decision?
 
@@ -276,30 +292,32 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 - Distinguish simple, stratified and cluster assignment
 - Recognise interference between units and choose a unit that contains it
 
+Course map: Day 1 of 3, session 3 of 4
+
 #### [day1#unit-is-the-coin] The unit of randomisation is whoever the coin is tossed for
 
 *Two units that must agree*
 
-- **Unit of randomisation:** what lands in an arm as a whole: a holder, an applicant, a branch.
-- **Unit of analysis:** what you count to compute the result.
-- They should match. Counting something smaller makes the test look larger than it is.
+- It lands in an arm as a whole: a holder, an applicant, a branch.
+- The unit of analysis is what you count to compute the result.
+- They should match: counting something smaller makes a test look larger.
 
-- **The log tempts you.** Logs have one row per notice, page view or visit. Rows are what systems record, not what people experience.
+- **The log tempts you.** Logs have one row per notice, page view or visit: what systems record, not what people experience.
 
-#### [day1#notices-of-one-holder] One holder in five has several permits, and their notices move together
+#### [day1#notices-of-one-holder] Last year's notices, holder by holder
 
-*Lab 1.3, step 1 · 20,000 past notices*
+*20,000 past notices*
 
 - **20.0%** of holders have several notices
 - **38.5%** of all notices go to those holders
 - **70.7%** of pairs share one outcome, against 52.9% if unrelated
 
-- A coin per notice sends both versions to 60.3% of these holders. Once reminded, they are reminded for every permit.
+- A coin per notice would send both versions to 60.3% of these holders.
 - The unit is the **holder**, enrolled once, at the first notice in the window.
 
 #### [day1#pages-of-one-applicant] 53,514 page views come from 5,068 applicants
 
-*Lab 1.3, step 2 · the form log*
+*The form log*
 
 | Per applicant | Page views |
 | --- | --- |
@@ -307,32 +325,32 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 | Maximum | 70 |
 | Share of all rows from the busiest tenth | 28.8% |
 
-- Applicants with 10 or more views differ. A quarter never see a validation error; a quarter see one on 20% of views or more.
+- Busy applicants differ: a quarter never see an error, a quarter see one on a fifth of views.
 - A page view tells you mostly about its applicant.
 - The unit is the **applicant**: one form, first page to last.
 
-#### [day1#simple-stratified-cluster] Simple, stratified and cluster assignment answer different needs
+#### [day1#simple-stratified-cluster] Three ways to toss the coin answer different needs
 
 *How the coin is tossed*
 
 - **Simple.** One coin per unit. Right when units are many and independent: 60,000 holders.
-- **Stratified.** Toss within groups that matter (channel, baseline level). The arms then match on that trait. Worth it when units are few.
-- **Cluster.** Toss for a whole group: a branch and all its visitors. Needed when group members affect each other. It costs power; Day 2 measures how much.
+- **Stratified.** Toss within groups that matter, such as channel; the arms then match on them. Worth it when units are few.
+- **Cluster.** Toss for a whole group: a branch and its visitors. Needed when members affect each other; it costs precision.
 
 > **Always seed and record the coin.** Alternating days or "the first half of the list" are not coins.
 
-#### [day1#interference-between-units] If one unit's treatment reaches another, the unit is too small
+#### [day1#interference-between-units] When one unit's treatment changes another unit's outcome, that is interference
 
 *When units touch each other*
 
-- **Inside a branch.** The counter change is a triage desk at the entrance. Visitors share one queue, so the desk changes everyone's wait. The visitor cannot be the unit.
-- **Between branches.** B03 and B04 share counter staff, as do B11 and B12, B19 and B20. Clerks carry the routine next door. Each pair is one unit.
+- **Inside a branch.** The counter change is a triage desk. Visitors share one queue, so it changes everyone's wait.
+- **Between branches.** B03 and B04 share counter staff, as do B11 and B12, B19 and B20. Clerks carry the routine next door.
 
-> **24 branches, 21 staff pools:** the staff pool is the unit.
+> **The unit must contain the interference.** 24 branches, 21 staff pools: the staff pool is the unit.
 
-#### [day1#rows-are-not-units] A test's size is its number of units, not rows
+#### [day1#rows-are-not-units] Rows in the log, units in the test
 
-*Lab 1.3, step 5*
+*Counting the test's size*
 
 | Test | Rows in the log | Unit | Units | Rows per unit |
 | --- | --- | --- | --- | --- |
@@ -340,7 +358,7 @@ Write the decision, hypothesis, primary metric, minimum effect, guardrails and s
 | Form | 53,514 page views | Applicant | 5,068 | 10.6 |
 | Counter | 10,888 visits | Staff pool | 21 | 518.5 |
 
-> **What goes wrong.** "We have over ten thousand visits, so the test is well powered." It has 21 coin tosses.
+> **A test's size is its units, not its rows.** "Over ten thousand visits" is 21 coin tosses.
 
 #### [day1#check-unit] Whom do you toss the coin for?
 
@@ -378,15 +396,49 @@ Choose the unit for the reminder test, the form test and the counter test from e
 - State who is in each arm, why withholding is acceptable and how log data are minimised
 - Review a pre-registration against a checklist and say what fails and why
 
-#### [day1#why-write-it-down] A pre-registration removes choices made after seeing the data
+Course map: Day 1 of 3, session 4 of 4
+
+#### [day1#why-write-it-down] Choices made after seeing the data
 
 *The reason for the page*
 
 - Which metric leads the report? Which holders are excluded? When does the test stop? Which subgroup is shown?
 - Each choice is reasonable. Made after seeing the data, each leans towards the hoped-for result.
-- Nobody has to cheat. An honest analyst who chooses late still finds too many wins.
+- Nobody has to cheat. An honest analyst who chooses late still finds too many false wins: wins produced by luck.
 
-- **What the page is.** One dated page, written before the first unit is assigned. It fixes the decision, unit, metrics, size, stop rule and analysis. Amend it before the start, never after.
+- **The remedy.** The pre-registration, dated before the first unit is assigned, fixes every one of these choices.
+
+#### [day1#analysis-plan] An analysis plan leaves you no choice later
+
+*The analysis, fixed in advance*
+
+- Here a z-test compares two shares; the plan names it, with a 95% interval.
+- **The unit of analysis** is the unit of randomisation.
+- **As assigned:** every holder counts in the arm the coin chose, reached or not.
+- **Subgroups** are named now and labelled exploratory.
+
+- **The paragraph.** "A two-proportion z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned. Subgroups by channel and prior lateness are exploratory."
+
+#### [day1#planned-checks] Two checks are promised before anyone reads the result
+
+*Checks before the result*
+
+- **The counts.** A fair coin over 60,000 holders gives about 30,000 per arm. The sample ratio check tests the counts against 50/50 with a chi-square test and fails below p = 0.001.
+- **The arms alike.** Arms that match on traits fixed before the test, such as channel and prior lateness, pass the balance check.
+
+> **Why promise them in advance?** A check run only when the result disappoints is a search for an excuse.
+
+#### [day1#data-paragraph] The page names the data and keeps holders unidentifiable
+
+*The logs describe people*
+
+| Question | On the reminder test's page |
+| --- | --- |
+| Which fields? | Notice key, send date, permit type, holder type, channel, prior lateness, tenure, arm, outcomes. Nothing else. |
+| Can the analyst identify a holder? | No. Keys are pseudonymised, replaced by codes; no name, phone number or address leaves the messaging platform. |
+| How are results reported? | In aggregate, never by holder; small groups are not shown. |
+
+> **Who signs.** The data protection officer, who rules on this further use of the logs.
 
 #### [day1#one-page-twelve-items] One page, twelve items
 
@@ -406,49 +458,16 @@ Choose the unit for the reminder test, the form test and the counter test from e
 - **C11 Arms and fairness:** who, why withholding is acceptable, the group guardrail
 - **C12 Data:** fields, pseudonymised keys, aggregate reporting
 
-#### [day1#analysis-plan] The analysis plan is one paragraph that leaves you no choice later
+#### [day1#checklist-needs-a-reader] Two readers of the neighbour's page
 
-*C9*
-
-- **The paragraph.** "A two-proportion z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned, reminder delivered or not. Subgroups by channel and prior lateness are exploratory."
-
-- **The test and the interval** are named, not picked later.
-- **The unit of analysis** is the unit of randomisation.
-- **As assigned:** every holder counts in the arm the coin chose.
-- **Subgroups** are named now and labelled exploratory.
-
-#### [day1#planned-checks] Two checks are promised before anyone reads the result
-
-*C10*
-
-- **Sample ratio.** A fair coin over 60,000 holders gives about 30,000 per arm. The page names the test: chi-square against 50/50, failed below p = 0.001.
-- **Balance.** The arms should match on traits fixed before the test: channel, holder type, prior lateness, tenure.
-
-> **Why promise them in advance?** A check run only when the result disappoints is a search for an excuse.
-
-#### [day1#data-paragraph] The page names the data used and keeps holders unidentifiable
-
-*C12 · the logs describe people*
-
-| Question | On the reminder test's page |
-| --- | --- |
-| Which fields? | Notice key, send date, permit type, holder type, channel, prior lateness, tenure, arm, outcomes. Nothing else. |
-| Can the analyst identify a holder? | No. Keys are pseudonymised; no name, phone number or address leaves the messaging platform. |
-| How are results reported? | In aggregate, never by holder; small groups are not shown. |
-| When is the extract deleted? | When the report is signed. |
-
-> **Who signs.** The data protection officer, who decides if this further use of the logs is covered.
-
-#### [day1#checklist-needs-a-reader] A script checks that a unit is written, not that it is right
-
-*Lab 1.4, step 5*
+*A script against a reader*
 
 - The neighbour's page names a unit, the renewal notice. The script ticks it.
 - A reader fails it: a holder with three permits sits in both arms.
-- Its "primary metric" is two metrics, the choice left open. The script ticks that too.
+- Its "primary metric" is two metrics; the script ticks that too.
 - By the key, the page fails 8 of the 12 items.
 
-- **The rule for reviews.** The checklist is questions for a person. Answer each in your own words; sign only what you could defend to the director.
+- **The rule for reviews.** A script sees that a unit is written, not that it is right. Answer each item in your own words.
 
 #### [day1#check-after-data] The test is running. What may still change?
 
@@ -480,18 +499,18 @@ Complete the one-page pre-registration of the reminder test from a supplied firs
 
 *Day 1*
 
-- **The coin makes the claim.** Only random assignment removes what you did not measure. Volunteer gaps missed by 15 points in all 200 runs.
+- **The coin makes the claim.** Only random assignment removes what you did not measure.
 - **The unit is who lands in an arm.** Holders, applicants, staff pools. 10,888 visits are 21 units.
-- **Decide before you look.** One primary metric, a reasoned minimum effect, guardrails with thresholds, a fixed end, an analysis plan. One page, read by someone else.
+- **Decide before you look.** One primary metric, a reasoned minimum effect, guardrails with thresholds, a fixed end, an analysis plan, on one page read by someone else.
 
 #### [day1#next] Is 9,200 per arm right?
 
 *Before Day 2*
 
-Your page says 9,200 holders per arm and 28 days. Tomorrow you compute and simulate the first number, and see why 28 days is three times what it needs.
+Your page says 9,200 holders per arm and 28 days. Tomorrow you check both numbers.
 
 - Keep your completed pre-registration at hand.
-- Recall from DS-201: the standard error of a proportion, and what a p-value is.
+- Reread the refresher: the standard error and the p-value.
 
 ## Day 2: Size and run
 
@@ -536,20 +555,11 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Show how the minimum effect drives the size and the days of traffic needed
 - Fix a not-worse margin in advance, size the test that can show it and read its interval against the margin
 
-#### [day2#two-ways-to-be-wrong] A test can be wrong in two ways; you set both rates in advance
+Course map: Day 2 of 3, session 1 of 4
 
-*Before any data*
+#### [day2#power-is-about-many-tests] The same true effect, five simulated tests
 
-|  | The test says "effect" | The test says "no clear effect" |
-| --- | --- | --- |
-| **The reminder does nothing** | *False win.* You accept 5% of these: the level, α. | Correct. |
-| **The reminder adds 2 points** | Correct. The chance of landing here is the **power**: 80% by convention. | *Missed effect.* 20% of the time at 80% power. |
-
-> **Both rates are prices.** A false win adopts a reminder that does not pay. A missed effect drops one that would.
-
-#### [day2#power-is-about-many-tests] The same true effect gives a different estimate in every test
-
-*Lab 2.2, step 1*
+*Five tests of one truth*
 
 | Simulated test | Estimate | p-value |
 | --- | --- | --- |
@@ -560,10 +570,21 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 | 5 | +0.83 points | 0.2466 |
 
 - The truth is +2 points in all five. Four find it; test 5 is unlucky.
-- **Power** is the share of such tests that find the effect.
+- The share of such tests that find the effect is the design's power.
 - It belongs to a design and an effect, never to one result.
 
-#### [day2#what-drives-the-size] Three things drive the sample size, and one of them is squared
+#### [day2#two-ways-to-be-wrong] A test can be wrong in two ways; you set both rates in advance
+
+*Before any data*
+
+|  | The test says "effect" | The test says "no clear effect" |
+| --- | --- | --- |
+| **The reminder does nothing** | *False win.* You accept 5% of these: the significance level, α. | Correct. |
+| **The reminder adds 2 points** | Correct: the power, 80% by convention. | *Missed effect.* 20% of the time at 80% power. |
+
+> **Both rates are prices.** A false win adopts a reminder that does not pay. A missed effect drops one that would.
+
+#### [day2#what-drives-the-size] What drives the sample size?
 
 *Two proportions, two arms*
 
@@ -583,9 +604,9 @@ def n_per_arm(p1, delta,
 - **The minimum effect**, squared, in the denominator.
 - Only the third is the director's to discuss.
 
-#### [day2#size-for-two-points] Two points on a baseline of 61.58% need 9,187 holders per arm
+#### [day2#size-for-two-points] How many holders does 2 points need?
 
-*Lab 2.1, steps 1 and 2*
+*The reminder test's size*
 
 - **61.58%** baseline on-time renewal, from 391,802 notices in 182 days
 - **9,187** holders per arm for 2 points at 5% and 80%
@@ -593,9 +614,9 @@ def n_per_arm(p1, delta,
 
 > **The page said 9,200.** It was this calculation, rounded.
 
-#### [day2#halve-the-effect] Halve the minimum effect and the test needs four times the holders
+#### [day2#halve-the-effect] The size for minimum effects of 4, 2 and 1 points
 
-*Lab 2.1, steps 3 and 5*
+*Three minimum effects*
 
 | Minimum effect | Holders per arm | Against 2 points | Days of average traffic |
 | --- | --- | --- | --- |
@@ -607,7 +628,7 @@ def n_per_arm(p1, delta,
 
 #### [day2#size-is-an-estimate] A sample size is an estimate, not a count to the last holder
 
-*Lab 2.1, step 4 and stretch*
+*False precision*
 
 | For 2 points | Per arm |
 | --- | --- |
@@ -619,21 +640,21 @@ def n_per_arm(p1, delta,
 - Ten more points of power cost a third more holders.
 - Say "about 9,200 per arm".
 
-#### [day2#not-worse-question] A cheaper change must keep any loss inside a margin set in advance
+#### [day2#not-worse-question] Better, or not worse?
 
 *A cheaper version*
 
+> **Outdoor seating permits.** Stop posting paper notices to holders who also get them by text? 74% renew on time today.
+
 |  | Is it better? | Is it not worse? (non-inferiority) |
 | --- | --- | --- |
+| **Set before the data** | The minimum effect | The margin: the largest loss the saving pays for, here 2 points |
 | **What the test must rule out** | No difference | A loss of the margin or more |
-| **Set before the data** | The minimum effect | The margin: the largest loss the saving pays for |
 | **A win says** | The interval lies above 0 | The interval lies above minus the margin |
 
-> **Outdoor seating permits.** Stop posting paper notices to holders who also get them by text? 74% renew on time today. The margin, fixed from costs: 2 points.
+#### [day2#not-worse-four-results] Four finished tests, one margin of 2 points
 
-#### [day2#not-worse-four-results] Four finished tests, one margin of 2 points: only the interval decides
-
-*Read the lower end of the interval*
+*Four verdicts*
 
 | Test | New minus old, points (95% interval) | p, no difference | Verdict |
 | --- | --- | --- | --- |
@@ -648,11 +669,11 @@ def n_per_arm(p1, delta,
 
 *The power to show it*
 
-- **7,551** per arm to show "not worse by 2 points" when truly equal (one-sided 2.5%, 80% power)
+- **7,551** per arm to show "not worse by 2 points" when truly equal (2.5% false-win rate, 80% power)
 - **13,507** per arm if truly 0.5 points worse: 1.5 points of margin left
 - **80.8%** of 4,000 simulated tests at 7,551 showed "not worse" when equal; 2.5% when truly 2 points worse
 
-> **Lab 2.1's formula, two changes:** (margin + true difference)² replaces δ², and the spread uses the planned rates.
+> **The same formula, two changes:** (margin + true difference)² replaces the squared minimum effect, and the spread uses the planned rates.
 
 #### [day2#check-halving] What does a smaller minimum effect cost?
 
@@ -690,9 +711,11 @@ Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 p
 - Estimate power by simulation and state its counting error
 - Draw a power curve and read the sample size from it
 
+Course map: Day 2 of 3, session 2 of 4
+
 #### [day2#simulate-the-plan] To check a design, run it a thousand times in a world you built
 
-*DS-201's habit, before the test*
+*Rehearse the test*
 
 1. **1 · Build a world** baseline 61.58%; the reminder truly adds 2 points
 2. **2 · Run the plan** 9,187 holders per arm, the pre-registered test
@@ -701,9 +724,9 @@ Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 p
 
 > **That share is the power:** about 80%, if the formula is right.
 
-#### [day2#one-simulated-test] One simulated test is two binomial draws and the planned analysis
+#### [day2#one-simulated-test] One simulated test is two random draws and the planned analysis
 
-*Lab 2.2, steps 1 and 2*
+*One test in code*
 
 ```python
 def power_sim(gen, n, p1, delta, reps):
@@ -714,16 +737,17 @@ def power_sim(gen, n, p1, delta, reps):
     return (p < 0.05).mean()
 
 power_sim(U.rng(22), 9187,
-          0.6158, 0.02, 1000)   # 0.806
+          0.6158, 0.02, 1000)
 ```
 
 - Each draw counts on-time renewals among n holders in one arm.
 - The analysis is the pre-registered one, not a shortcut.
-- The seed makes your 0.806 your neighbour's 0.806.
 
-#### [day2#simulated-power] Simulation agrees with the formula, within its counting error
+> **Recap.** A t-test compares the means of two groups of numbers; Welch's version allows unequal spreads.
 
-*Lab 2.2, steps 2 and 3*
+#### [day2#simulated-power] Does the simulation agree with the formula?
+
+*Checking the formula*
 
 - **80%** power by formula at 9,187 per arm
 - **80.6%** of 1,000 simulated tests were significant
@@ -731,9 +755,9 @@ power_sim(U.rng(22), 9187,
 
 - A simulated share is an estimate too. Quote it with its error.
 
-#### [day2#power-curve] The power curve is steep at first and flat at the end
+#### [day2#power-curve] A power curve plots a design's power against its size
 
-*Lab 2.2, step 4*
+*Power by size*
 
 Figure: Power to detect 2 points; baseline 61.58%.
 
@@ -742,9 +766,9 @@ Figure: Power to detect 2 points; baseline 61.58%.
 - 30,000 per arm: every simulated test found it.
 - The first 9,000 buy 80 points of power. The next 21,000 buy 20.
 
-#### [day2#false-positives-by-count] In a world with no effect, one test in twenty still wins
+#### [day2#false-positives-by-count] How often does a test win when nothing differs?
 
-*Lab 2.2, step 5*
+*A world with no effect*
 
 **5.3%** of 1,000 simulated tests were significant with no effect
 
@@ -798,7 +822,9 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - Measure by simulation the power lost when branches are randomised in place of visitors
 - Analyse a cluster-randomised test at the cluster level and improve it by pairing
 
-#### [day2#visitors-of-one-branch] Visitors of one branch resemble each other
+Course map: Day 2 of 3, session 3 of 4
+
+#### [day2#visitors-of-one-branch] How alike are visitors of one branch?
 
 *The counter test*
 
@@ -807,43 +833,44 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - Four baseline weeks: 10,888 visits, 62.2% served within 15 minutes.
 - By branch the rate runs from 43.7% to 80.3%.
 
-- **Intraclass correlation.** The share of variance **between** branches. Here 0.033: 3% of the variation is which branch you walked into.
+> **Recap.** The variance measures spread: the average squared distance of values from their mean.
 
-#### [day2#design-effect] A small correlation times a large branch is a large penalty
+- **Intraclass correlation (ICC).** The share of variance **between** branches. Here 0.033: 3% of the variation is which branch you walked into.
 
-*Lab 2.3, step 1*
+#### [day2#design-effect] What does a correlation of 0.033 cost?
+
+*The price of clusters*
 
 - **0.033** intraclass correlation of the 15-minute outcome
 - **454** average visits per branch in four weeks
-- **15.8** design effect: 1 + (454 − 1) × 0.0326
+- **15.8** 1 + (454 − 1) × 0.0326
 
-- The **design effect**: how many times the variance grows when branches, not visitors, are randomised.
+- The design effect is how many times the variance grows when branches, not visitors, are randomised.
 - 10,888 visits in 24 branches carry the information of about 691 independent visits.
 
-#### [day2#power-lost] Randomising branches costs 77 points of power
+#### [day2#power-lost] Power for 5 points, visitors against branches
 
-*Lab 2.3, steps 2 and 3*
+*The cost in power*
 
 - **100%** power for 5 points if 10,888 visitors could be randomised one by one
 - **22.8%** power with 12 branches against 12, analysed by branch
 
 > **Same visits, same effect, same four weeks.** But the test has 24 units, and branches differ by far more than 5 points.
 
-#### [day2#visit-level-analysis] Analysing visits from a branch-randomised test manufactures wins
+#### [day2#visit-level-analysis] Why not analyse all 10,888 visits?
 
-*Lab 2.3, step 4*
+*The tempting repair*
 
 **68.9%** of tests "significant" with no effect, analysing visits as if each had its own coin
 
-- The tempting repair: "we have 10,888 visits, use them all".
 - The visit-level test reads the luck of the branch draw as an effect of the desk.
 - It is not more powerful. It is wrong.
 
 > **Analyse what you randomised.** One rate per branch, 24 numbers.
 
-#### [day2#pairing-recovers-power] Pairing like branches recovers much of the lost power
+#### [day2#pairing-recovers-power] What does pairing like branches buy?
 
-*Lab 2.3, step 5*
+*Pairs of like branches*
 
 | Design | Analysis | Power for 5 points | False wins, no effect |
 | --- | --- | --- | --- |
@@ -855,7 +882,7 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - Sort branches by baseline rate, pair neighbours, toss a coin inside each pair.
 - The stable differences between branches cancel inside the pairs.
 
-#### [day2#what-buys-power-in-clusters] More branches help; more visits per branch hardly do
+#### [day2#what-buys-power-in-clusters] What else buys power when units are few?
 
 *When power is still short*
 
@@ -865,8 +892,6 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - **A larger minimum effect:** honest if the desk is only worth a large gain.
 
 - **And fewer units than you think.** Three branch pairs share staff: 21 units, not 24. Randomised 10 against 11 without pairing, power is 20.6%.
-
-> **Not on the list:** a cleverer analysis of the same coin tosses.
 
 #### [day2#check-clusters] How large is this test?
 
@@ -904,9 +929,11 @@ Simulate the counter-service test with visitors randomised and with 24 branches 
 - Turn a sample size into a duration of whole weeks that covers the month-end
 - Explain what a test estimates when it covers only part of a cycle
 
+Course map: Day 2 of 3, session 4 of 4
+
 #### [day2#two-cycles] The office's traffic has a weekly cycle and a month-end peak
 
-*Lab 2.4, step 1*
+*The calendar*
 
 Figure: Notices sent per day, eight weeks of the synthetic history.
 
@@ -914,9 +941,9 @@ Figure: Notices sent per day, eight weeks of the synthetic history.
 - Friday and Saturday: about 1,100 and 1,400.
 - From the 26th: about 1.5 times a normal day, as most permits fall due at month-end.
 
-#### [day2#cycles-move-the-rate] The cycles move the baseline rate, not only the traffic
+#### [day2#cycles-move-the-rate] Does the renewal rate move with the calendar too?
 
-*Lab 2.4, step 1*
+*Rates by day type*
 
 | Notices sent on | Mean notices a day | Renewed on time |
 | --- | --- | --- |
@@ -928,19 +955,19 @@ Figure: Notices sent per day, eight weeks of the synthetic history.
 
 > **Different days, different holders:** the baseline differs by 5 points, so the effect may too.
 
-#### [day2#size-reached-on-day-nine] The planned size is reached on day 9, a Monday
+#### [day2#size-reached-on-day-nine] When does the test reach 18,374 holders?
 
-*Lab 2.4, step 2*
+*Size against the calendar*
 
 - The test starts on Sunday 6 September; a forecast gives each day's traffic.
-- 18,374 holders are reached on test day 9.
+- 18,374 holders are reached on test day 9, a Monday.
 - By then it has seen two Sundays, two Mondays, one Friday and no month-end.
 
 - **What a 9-day test would estimate.** The reminder's effect for holders notified in early September, Sundays and Mondays counted twice. Nobody asked that.
 
 #### [day2#whole-cycles] Run whole weeks, and cover the month-end
 
-*Lab 2.4, step 3*
+*Whole cycles*
 
 - **28 days** four whole weeks from 6 September, month-end inside
 - **60,694** holders expected, about 30,000 per arm
@@ -949,24 +976,26 @@ Figure: Notices sent per day, eight weeks of the synthetic history.
 - The calendar set the duration; the formula set only its minimum.
 - The extra holders narrow the interval around the estimate.
 
-#### [day2#short-test-different-question] A short test answers a different question
+#### [day2#short-test-different-question] What does a short test estimate?
 
-*Lab 2.4, step 4 · a planning assumption*
+*A planning assumption*
 
-| Test | Holders | Month-end days | Expected estimate | 95% margin |
+> **Assume** the reminder adds 2 points on ordinary days, 4 at month-end, 1 at weekends.
+
+| Test | Holders | Month-end days | Expected estimate | 95% interval |
 | --- | --- | --- | --- | --- |
 | 9 days from 6 September | 18,484 | 0 | 1.86 points | ±1.40 |
 | 14 days from 6 September | 27,682 | 0 | 1.82 points | ±1.15 |
 | **28 days from 6 September** | **60,694** | **5** | **2.35 points** | **±0.77** |
 | 9 days from 24 September | 22,430 | 5 | 3.23 points | ±1.27 |
 
-> **Assume** the reminder adds 2 points on ordinary days, 4 at month-end, 1 at weekends. Two short tests then report 1.9 and 3.2, both called "the effect".
+Two short tests report 1.9 and 3.2, both called "the effect": each answers for its own days.
 
-#### [day2#outcome-window-and-novelty] The outcome window decides when the test is really over
+#### [day2#outcome-window-and-novelty] The outcome window is the time each unit needs to complete the metric
 
 *After the last notice*
 
-- **The outcome window.** Notices go out 30 days before expiry; on-time renewal is known only at expiry. The last holders complete the metric 30 days after day 28. Read earlier, a result misses late renewers.
+- **For the reminder test.** Notices go out 30 days before expiry; on-time renewal is known only at expiry. The last holders complete the metric 30 days after day 28. Read earlier, a result misses late renewers.
 
 A short test can also catch a first reaction to something new at its peak. DS-302 measures how it fades.
 
@@ -1013,7 +1042,7 @@ Read the weekly cycle and the month-end peak in 26 weeks of traffic, turn the pl
 Tomorrow the 28 days are over. The platform has exported its log, and something in it is wrong.
 
 - Reread the checks your page promised: sample ratio and balance.
-- Recall from DS-201: the interval for a difference, and Holm's correction.
+- Reread the refresher: the confidence interval.
 
 ## Day 3: Read the result
 
@@ -1057,46 +1086,48 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Recognise differential dropout and measure the bias it adds to an estimate
 - Analyse as assigned (intention to treat) and explain how partial take-up dilutes the effect
 
+Course map: Day 3 of 3, session 1 of 4
+
 #### [day3#checks-before-result] Check the assignment before you look at the outcome
 
 *The order of reading*
 
 1. **1 · Counts** are the arms the size the coin gave?
-2. **2 · Balance** do the arms look alike on traits fixed before the test?
-3. **3 · Who is missing** is every assigned unit there, with its outcome?
+2. **2 · Balance** do the arms look alike before the test?
+3. **3 · Who is missing** is every assigned unit there?
 4. **4 · The result** only now
 
-> **Why this order.** After a pleasing result, every check that threatens it looks like pedantry.
+> **Why this order.** After a pleasing result, any check that threatens it looks pedantic.
 
-#### [day3#sample-ratio-check] 49.05% in the reminder arm is not what a fair coin gives
+#### [day3#sample-ratio-check] Do the export's counts match a fair coin?
 
-*Lab 3.1, step 1 · the platform's export*
+*The platform's export*
 
 - **30,054** rows in the control arm of the export
-- **28,932** rows in the reminder arm
-- **0.000004** p-value against 50/50; the page set the line at 0.001
+- **28,932** rows in the reminder arm: 49.05%
+- **0.000004** p-value against 50/50; the page's line: 0.001
 
-- With 59,000 rows, a fair coin lands this far from 50% about four times in a million.
-- Something other than the coin decided who is in the export.
+- A fair coin lands this far from 50% about four times in a million.
+- Counts a fair coin would almost never give are a sample ratio mismatch: something else decided who is in the export.
 
-#### [day3#balance-names-a-suspect] The balance table names a suspect
+#### [day3#balance-names-a-suspect] Which trait differs between the arms?
 
-*Lab 3.1, step 2*
+*The arms alike?*
 
 | Trait fixed before the test | Control | Reminder | p |
 | --- | --- | --- | --- |
-| **E-mail channel** | **15.04%** | **12.02%** | **below 0.0001** |
 | Business holder | 38.57% | 38.34% | 0.56 |
 | Late at the previous renewal | 21.95% | 21.96% | 0.97 |
 | Tenure, years | 4.63 | 4.60 | 0.17 |
+| **E-mail channel** | **15.04%** | **12.02%** | **below 0.0001** |
 
-> **Reading it.** With four traits, one p-value near 0.05 would mean little. One that is far beyond any chance, on one trait, says where to look.
+> **Reading it.** One p-value near 0.05 among four would mean little; one far beyond chance says where to look.
 
-#### [day3#one-empty-cell] One cell of the export is empty
+#### [day3#one-empty-cell] The export, split by channel and week
 
-*Lab 3.1, step 3*
+*Locating the fault*
 
-| Channel | Week | Control rows | Reminder rows | Share in the reminder arm |
+| Channel | Week | Control rows | Reminder rows | Reminder share |
 | --- | --- | --- | --- | --- |
 | **E-mail** | **1** | **1,071** | **0** | **0.0%** |
 | E-mail | 2 | 1,017 | 1,075 | 51.4% |
@@ -1106,19 +1137,19 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 > **What happened.** In week 1 the reminder job failed for e-mail. Those holders vanished from the export.
 
-#### [day3#differential-dropout] The coin was fair; one arm then lost a different kind of holder
+#### [day3#differential-dropout] A faulty coin, or holders lost afterwards?
 
-*Lab 3.1, step 4*
+*Who is missing*
 
 - The assignment record is sound: 30,054 and 29,946 holders.
-- 1,014 holders are missing from the export, all reminder-arm e-mail holders of week 1.
+- 1,014 holders are missing: all reminder-arm e-mail holders of week 1.
 - 49.6% of them renewed on time, against 63.5% of all holders.
 
 - **Differential dropout.** Units lost after assignment from one arm, and unlike the rest. The arms stop being comparable.
 
-#### [day3#what-the-fault-would-claim] Dropping the unreached adds half a point to the reminder's credit
+#### [day3#what-the-fault-would-claim] The export's effect against the effect as assigned
 
-*Lab 3.1, step 5*
+*The cost of the fault*
 
 - **+2.69** points: the effect computed from the export
 - **+2.17** points: the effect as assigned, on all 60,000 holders
@@ -1126,14 +1157,14 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 
 > **The export did by accident what a per-protocol analysis does on purpose:** it kept only the holders the reminder reached.
 
-#### [day3#intention-to-treat] Analyse as assigned; divide by take-up only for those reached
+#### [day3#intention-to-treat] One test, three numbers
 
-*Lab 3.1, step 5 · partial take-up*
+*Three analyses*
 
 | Analysis | Effect, points | What it estimates |
 | --- | --- | --- |
-| **As assigned (intention to treat)**: all 60,000 | **+2.17** | The effect of deciding to send reminders, failures included |
-| As assigned ÷ take-up of 96.6% | +2.24 | The effect on holders reached, if the reminder changes nothing for the others |
+| **Intention to treat**: all 60,000 as assigned | **+2.17** | The effect of deciding to send reminders, failures included |
+| Divided by take-up, the share reached: 96.6% | +2.24 | The effect on holders reached, if the reminder changes nothing for the others |
 | Per protocol: the unreached dropped | +2.69 | No clear quantity: the arms now hold different holders |
 
 > **Partial take-up dilutes the effect. Dropping people biases it.**
@@ -1143,9 +1174,9 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 *What to do*
 
 - **Stop reading results.**
-- **Find the cell.** Split by segment and by time until the loss is located.
+- **Find the cell.** Split by segment and time until the loss is located.
 - **Go back to the assignment record.** If it is sound and outcomes exist for everyone, analyse as assigned.
-- **If the assignment was faulty,** or outcomes are missing, fix the cause and run the test again.
+- **If the assignment was faulty** or outcomes are missing, fix the cause and rerun the test.
 - **Write it in the result note.**
 
 #### [day3#check-as-assigned] Which estimate answers the director?
@@ -1184,9 +1215,11 @@ Count and balance the arms of the platform's export, locate the holders it lost,
 - Read an interval against the minimum effect and separate statistical from practical significance
 - Report guardrails and a subgroup without overstating either
 
-#### [day3#estimate-and-interval] The reminder raised on-time renewal by 2.17 points, give or take 0.77
+Course map: Day 3 of 3, session 2 of 4
 
-*Lab 3.2, steps 1 and 2 · 60,000 holders as assigned*
+#### [day3#estimate-and-interval] What did the reminder do?
+
+*60,000 holders as assigned*
 
 | Arm | Holders | Renewed on time | Rate |
 | --- | --- | --- | --- |
@@ -1199,9 +1232,9 @@ Count and balance the arms of the platform's export, locate the holders it lost,
 
 #### [day3#two-questions] "Is there an effect?" and "Is it large enough?" are different questions
 
-*Lab 3.2, step 3*
+*Two questions*
 
-Figure: The effect as assigned, and what the faulty export would have shown.
+Figure: As assigned, and from the faulty export.
 
 - **Is there an effect?** Yes: zero is far outside the interval.
 - **Is it at least 2 points?** Not settled: the interval runs from 1.4 to 2.9.
@@ -1215,28 +1248,28 @@ Figure: The effect as assigned, and what the faulty export would have shown.
 | Wholly above the minimum effect | The gain is at least the minimum, beyond reasonable doubt. |
 | **Above zero, straddling the minimum** | **There is a gain. Whether it reaches the minimum is not settled.** |
 | Above zero, wholly below the minimum | There is a gain, and it is too small to act on. |
-| Containing zero | The data are consistent with no effect, and with effects up to the upper limit. Say which. |
+| Containing zero | Consistent with no effect and with effects up to the upper limit. Say which. |
 
-> **What goes wrong.** "Significant" or "not significant" merges the first three rows and misdescribes the fourth.
+> **What goes wrong.** "Significant" merges the first three rows; "not significant" misdescribes the fourth.
 
 #### [day3#guardrails-with-intervals] Guardrails are read with their intervals too
 
-*Lab 3.2, step 4*
+*What must not get worse*
 
-| Guardrail or metric | Effect of the reminder | 95% interval | Threshold |
+| Guardrail or metric | Effect, points | 95% interval | Threshold |
 | --- | --- | --- | --- |
-| Complaint rate | +0.14 points | up to +0.30 | +0.50: held |
-| On-time renewal, e-mail holders | +0.20 points | −1.86 to +2.26 | −3.00: held in every group |
-| On-time renewal, text-message holders | +2.51 points | +1.68 to +3.33 |  |
-| On-time renewal, business holders | +1.37 points | +0.11 to +2.63 |  |
-| On-time renewal, resident holders | +2.65 points | +1.68 to +3.62 |  |
-| Counter visits (secondary) | −1.79 points | −2.34 to −1.24 | none |
+| Complaint rate | +0.14 | up to +0.30 | +0.50: held |
+| On-time renewal: e-mail holders | +0.20 | −1.86 to +2.26 | −3.00: held in every group |
+| text-message holders | +2.51 | +1.68 to +3.33 |  |
+| business holders | +1.37 | +0.11 to +2.63 |  |
+| resident holders | +2.65 | +1.68 to +3.62 |  |
+| Counter visits (secondary) | −1.79 | −2.34 to −1.24 | none |
 
-> **"No harm found" is weaker than "harm above the threshold ruled out".** Here the stronger sentence holds.
+> **"No harm found" is weaker than "harm above the threshold ruled out".** Here the stronger one holds.
 
 #### [day3#subgroups-with-care] Compare subgroups by the interval of their difference
 
-*Lab 3.2, step 5 · exploratory, as the page said*
+*Exploratory, as the page said*
 
 | Holders | Effect | 95% interval |
 | --- | --- | --- |
@@ -1249,9 +1282,9 @@ Figure: The effect as assigned, and what the faulty export would have shown.
 
 > **What goes wrong.** "It works for holders who were late before."
 
-#### [day3#result-in-two-sentences] The result note leads with two sentences the director can act on
+#### [day3#result-in-two-sentences] A result note leads with two sentences to act on
 
-*Lab 3.2, step 6*
+*The result note*
 
 - **The two sentences.** "The reminder raised on-time renewal by 2.2 points, and the data are consistent with a gain between 1.4 and 2.9 points. The estimate meets the minimum effect of 2 points, though the gain may be somewhat smaller, and no guardrail was crossed, so the evidence supports adopting the reminder."
 
@@ -1296,70 +1329,71 @@ Analyse the 60,000 notices of the reminder test as assigned: estimate, interval,
 - Measure the false wins of peeking, of analysis at the wrong unit and of before-and-after comparisons on extreme units
 - Apply the correct procedure to each trap and show that the rate returns to about 5%
 
+Course map: Day 3 of 3, session 3 of 4
+
 #### [day3#aa-tests] In a world with no effect, every win is false
 
-*The measuring instrument of this session*
+*The instrument of this session*
 
-- Both arms get the same thing: the true effect is zero.
-- Simulate 1,000 such tests and count the "significant" ones.
+- Both arms get the same thing, so the true effect is zero: an A/A test.
+- Simulate 1,000 and count the "significant" ones.
 - One planned analysis of one metric at the right unit: **5.5%**.
 - That is the 5% you agreed to. Anything above it was added by a habit.
 
-- **Three habits, three counts.** Looking every day. Counting page views for applicants. Judging a letter by the holders chosen because they were the latest.
+- **Three habits, three counts.** Looking every day. Counting page views for applicants. Judging a letter by the latest holders.
 
-#### [day3#peeking] A p-value wanders, and 28 looks give it 28 chances to cross 0.05
+#### [day3#peeking] Every daily look is another chance to cross 0.05
 
-*Lab 3.3, step 2*
+*Looking every day*
 
 Figure: Three A/A tests that dipped below 0.05 and came back.
 
-- Rule: stop on the first day the p-value is below 0.05.
+- Acting on a look, here stopping the first day p is below 0.05, is peeking, or optional stopping.
 - **27.8%** of 1,000 A/A tests declare a win.
-- Half of those false wins are declared by day 5.
+- Half of those are declared by day 5.
 
-#### [day3#one-planned-look] One analysis at the planned end restores the 5%
+#### [day3#one-planned-look] False wins by the number of looks
 
-*The correct procedure, in this course*
+*The remedy*
 
-- **27.8%** false wins: 28 daily looks, stop at the first p below 0.05
+- **27.8%** false wins: 28 daily looks
 - **14.5%** false wins: four weekly looks
 - **5.5%** false wins: one look, on day 28
 
 - A test stopped early on a false win also reports a large "effect".
-- Planned interim looks need methods that spend the 5% across them: DS-302.
 
-#### [day3#regression-to-the-mean] The latest holders improve without any letter
+#### [day3#regression-to-the-mean] A letter to last year's latest holders
 
-*Lab 3.3, step 3 · a letter that does nothing*
+*A letter that does nothing*
 
 - **100%** of programmes "work": the latest 10%, this year against last year
 - **5.0** days earlier on average, with no effect at all
-- **4.6%** "work" when the chosen holders are split at random
 
-- A delay is a lasting habit plus a year's luck. The latest holders had bad luck last year.
-- This year their luck is ordinary, so they move back towards the mean.
+- A delay is a habit plus a year's luck; the latest had bad luck last year.
+- This year their luck is ordinary, so they move back: regression to the mean.
+- Split the chosen holders at random, and 4.6% "work".
 
-#### [day3#wrong-unit-of-analysis] Counting page views for applicants turns luck into significance
+#### [day3#wrong-unit-of-analysis] Page views or applicants?
 
-*Lab 3.3, step 4 · the form log, with applicants dealt a fresh coin*
+*The form log, a fresh coin*
 
-- **34.0%** of A/A tests are significant when 53,514 page views are analysed as independent
+- **34.0%** of A/A tests significant when 53,514 page views count as independent
 - **5.8%** when the 5,068 applicants are analysed, as randomised
 
-- The page-level test counts every page view as a separate unit, ten times more rows than applicants, so its standard error is too small.
-- Ordinary luck in which struggling applicants landed where then looks like an effect.
+- Counting each page view as a unit gives ten times the rows, so the standard error is too small.
+- Luck in where struggling applicants landed then looks like an effect.
 
-#### [day3#false-win-table] Each habit multiplies the false-win rate; each correct procedure restores it
+#### [day3#false-win-table] Three traps, three remedies
 
-*Lab 3.3, step 5*
+*Three habits*
 
-| Trap | False wins with the trap | With the correct procedure |
+| Trap | False wins with the trap | With the remedy |
 | --- | --- | --- |
-| Peeking: 28 daily looks, stop at the first p below 0.05 | 27.8% | 5.5% (one look at the planned end) |
+| Peeking: 28 daily looks | 27.8% | 5.5% (one look at the planned end) |
 | Wrong unit: page views for applicants | 34.0% | 5.8% (analyse applicants) |
 | Regression to the mean: the latest 10%, before and after | 100% | 4.6% (randomise the chosen holders) |
 
-> **None of the three needs a wrong formula.** Many metrics are a fourth habit of the same family: DS-201 corrects for it.
+> **None of the three needs a wrong formula.** Testing many metrics is a fourth habit.
 
 #### [day3#where-regression-hides] Whenever the worst are chosen, they improve on their own
 
@@ -1369,7 +1403,7 @@ Figure: Three A/A tests that dipped below 0.05 and came back.
 - The month with the most complaints is followed by a "successful" campaign.
 - The weakest applicants get coaching and then score higher.
 
-- **The cure.** Choose the units as before, then split them at random. Or compare with similar units chosen the same way and left alone.
+- **The cure.** Choose the units as before, then split them at random, or compare with similar units chosen the same way.
 
 #### [day3#check-which-trap] Which habit produced this win?
 
@@ -1407,6 +1441,8 @@ Simulate 1,000 tests with no true effect under three traps, daily peeking, page 
 - Name each flaw with its consequence for the reported result
 - State the decision the evidence does support and defend it
 
+Course map: Day 3 of 3, session 4 of 4
+
 #### [day3#review-order] Review in a fixed order: design, checks, analysis, claim
 
 *Reading someone else's result*
@@ -1420,30 +1456,30 @@ Simulate 1,000 tests with no true effect under three traps, daily peeking, page 
 
 #### [day3#the-write-up] "The redesigned form works. Roll it out to every form."
 
-*Lab 3.4 · the form redesign test*
+*The form redesign test*
 
-- **What was planned.** Primary metric: the share of applicants who complete the application. Minimum effect: 3 points. Unit: the applicant. A run of 28 days with one analysis at the end.
+- **What was planned.** Primary metric: the share of applicants who complete. Minimum effect: 3 points. Unit: the applicant. 28 days, one analysis at the end.
 - **What the write-up reports.** "We watched the dashboard every morning; on day 8 validation errors were clearly significant, so we stopped." Errors per page view 13.0% against 12.0% over 53,514 page views. Completion 58.5% against 59.3%, p = 0.54. "We examined 14 metrics." "Fewer applicants on the redesign: chance."
 
 #### [day3#seven-flaws] Seven flaws, each with a place in the text
 
-*Lab 3.4, step 1*
+*The review*
 
 | Flaw | Where in the write-up |
 | --- | --- |
-| Metric switch | The headline is errors per page view; the page promised completion |
+| Metric switch | Headline: errors per page view; the page promised completion |
 | Wrong unit | A z-test on page views; applicants were randomised |
 | Peeking | Watched every morning, stopped on a significant day |
-| Ratio mismatch and attrition | 2,738 against 2,330 applicants, "put down to chance" |
+| Ratio mismatch and dropout | 2,738 against 2,330 applicants, "put down to chance" |
 | Many comparisons | 14 metrics, and the strongest subgroup |
 | Short run | 8 days of a planned 28: one weekend, no month-end |
 | Overclaim | "Proven"; all forms; 9,000 more applications a year |
 
-> **And three it does not have:** a control arm, a seeded coin, arms measured alike. A review that cries wolf loses its reader.
+> **And three it does not have:** a control arm, a seeded coin, arms measured alike.
 
 #### [day3#recompute-two-claims] A review that only reads is an opinion: recompute
 
-*Lab 3.4, step 2*
+*Recompute*
 
 - **"We put this down to chance".** 2,738 against 2,330 applicants: ratio check p = 0.00000001. By device: 379 applicants on old mobile browsers in the current arm, **none** in the redesigned arm.
 - **"Highly significant with 53,514 page views".** Per page view: 13.0% against 12.0%, p = 0.0002. Per applicant, as randomised: 13.0% against 12.3%, **p = 0.25**.
@@ -1452,7 +1488,7 @@ Simulate 1,000 tests with no true effect under three traps, daily peeking, page 
 
 #### [day3#flaw-consequence-decision] The memo goes from each flaw to its consequence to a decision
 
-*Lab 3.4, step 3*
+*The memo*
 
 - **1 · Flaw and consequence.** Not "the unit is wrong" but "per applicant, the difference in errors is not significant".
 - **2 · What the evidence supports.** "No roll-out: no reliable difference in completion, and the redesign fails on old mobile browsers."
@@ -1462,11 +1498,11 @@ Simulate 1,000 tests with no true effect under three traps, daily peeking, page 
 
 #### [day3#finding-nobody-wanted] The test did find something, and the write-up put it down to chance
 
-*Lab 3.4, steps 2 and stretch*
+*What the test did find*
 
-- The redesign does not work on old mobile browsers: 379 such applicants used the current form in eight days.
+- The redesign fails on old mobile browsers: 379 such applicants used the current form in eight days.
 - On devices logged in both arms, completion is 61.0% against 59.3%: the "right direction" disappears.
-- That comparison is a repair after the fact. It shows the claim is fragile; it does not prove the reverse.
+- A repair after the fact: it shows the claim is fragile, not the reverse.
 
 - **A reviewer's best contribution.** Not the list of errors: what the data said that the author did not want to hear.
 
@@ -1507,7 +1543,7 @@ Find the seeded flaws in the write-up of the form test, recompute two of its cla
 
 *Before the capstone day*
 
-Your pack: a pre-registration, a sample-size notebook with a power curve, an analysis notebook, a result note and a review memo, in a public repository.
+Your pack: a pre-registration, a sample-size notebook with a power curve, an analysis notebook, a result note and a review memo.
 
 - Commit the pre-registration before you open the experiment log.
 - You may use an assistant for the work. You defend it without one.

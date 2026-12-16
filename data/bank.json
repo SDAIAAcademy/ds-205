@@ -6,7 +6,7 @@
     "code": "DS-205",
     "title": "Designing and Reading Experiments",
     "lang": "en",
-    "version": "2027.3.1"
+    "version": "2027.4.0"
   },
   "questions": [
     {
@@ -266,7 +266,7 @@
         "Stops when the size is reached and ignores that the window holds unequal numbers of each weekday",
         "Covers whole weeks and still misses the days after the 27th, when behaviour differs",
         "",
-        "Runs until the result is clear, which is peeking by another name"
+        "Stops when the result looks good, which the stop rule forbids and which inflates false wins"
       ],
       "lo": [
         "LO3"
@@ -296,7 +296,7 @@
         "Reaches the size and counts some weekdays twice and others once, with no month-end",
         "",
         "Halves the size, which cuts the power for the stated minimum effect far below 80%",
-        "Lets the result decide the duration, which is peeking"
+        "Lets the result decide the duration, a stop rule that inflates false wins"
       ],
       "lo": [
         "LO3"
@@ -683,7 +683,7 @@
         "Customers with several meters would see both versions",
         "The arms will have unequal numbers of bills",
         "Bills cannot be analysed because they are not people",
-        "The test will need four times as many bills to reach the same power"
+        "The test will need four times as many bills to detect the same effect"
       ],
       "correct": [
         0
@@ -808,7 +808,7 @@
       ],
       "explanation": "Spread for office A: 0.50 × 0.50 + 0.52 × 0.48 = 0.4996. Spread for office B: 0.90 × 0.10 + 0.92 × 0.08 = 0.1636. Sizes: 7.85 × 0.4996 / 0.0004 ≈ 9,800 and 7.85 × 0.1636 / 0.0004 ≈ 3,200 holders per arm. A yes-or-no outcome varies most near 50%, so office A needs about three times as many holders. A high rate does not make a test in points harder; it makes it easier. The test is planned in points, so the share of 90% that 2 points represents does not enter the formula, and the same minimum effect does not give the same size when the spreads differ.",
       "misconceptions": [
-        "Reasons about ceilings and not about the variance of the outcome, and swaps the two sizes",
+        "Reasons about ceilings and not about the spread of the outcome, and swaps the two sizes",
         "Forgets that the spread of a yes-or-no outcome depends on its rate",
         "Thinks in relative terms when the test is planned in points",
         ""
@@ -1362,7 +1362,7 @@
       "correct": [
         0
       ],
-      "explanation": "Holders chose whether to sign up, so the two groups can differ in traits such as being organised, which also drive on-time renewal. Matching on one measured trait (previous lateness) does not balance the traits nobody measured; only random assignment does that. Chance is not the issue: the standard error of the gap is √(0.79 × 0.21 / 1,600 + 0.63 × 0.37 / 4,800) = √(0.000104 + 0.000049) ≈ 0.012, about 1.2 points, so a 16-point gap is not noise. Unequal group sizes and who is covered do not bias a comparison.",
+      "explanation": "Holders chose whether to sign up, so the two groups can differ in traits such as being organised, which also drive on-time renewal. Matching on one measured trait (previous lateness) does not even out the traits nobody measured; only random assignment does that. Chance is not the issue: the standard error of the gap is √(0.79 × 0.21 / 1,600 + 0.63 × 0.37 / 4,800) = √(0.000104 + 0.000049) ≈ 0.012, about 1.2 points, so a 16-point gap is not noise. Unequal group sizes and who is covered do not bias a comparison.",
       "misconceptions": [
         "",
         "Confuses bias with noise: the standard error of the gap is only about 1.2 points",
@@ -1386,7 +1386,7 @@
       "prompt": "A renewal reminder costs 0.36 SAR per holder, including the replies and complaints it brings. Each late renewal costs the office 15 SAR of staff time. On-time renewal is 68% today. What minimum effect should the pre-registration state?",
       "options": [
         "0.024 points: the cost of one reminder divided by the cost of one late renewal.",
-        "1.2 points: the smallest gain that the office's yearly traffic could detect with 80% power.",
+        "1.2 points: the smallest gain that the office's yearly traffic could reliably detect.",
         "1.6 points: a gain of 2.4% of today's on-time renewal rate of 68%.",
         "2.4 points: the gain at which reminders cost no more than the late renewals they save."
       ],

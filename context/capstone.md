@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.3.1"
+version: "2027.4.0"
 deck: "capstone"
 day: 4
 language: "en"

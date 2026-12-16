@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.3.1"
+version: "2027.4.0"
 deck: "day2"
 day: 2
 language: "en"
@@ -54,20 +54,11 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 - Show how the minimum effect drives the size and the days of traffic needed
 - Fix a not-worse margin in advance, size the test that can show it and read its interval against the margin
 
-#### [day2#two-ways-to-be-wrong] A test can be wrong in two ways; you set both rates in advance
+Course map: Day 2 of 3, session 1 of 4
 
-*Before any data*
+#### [day2#power-is-about-many-tests] The same true effect, five simulated tests
 
-|  | The test says "effect" | The test says "no clear effect" |
-| --- | --- | --- |
-| **The reminder does nothing** | *False win.* You accept 5% of these: the level, α. | Correct. |
-| **The reminder adds 2 points** | Correct. The chance of landing here is the **power**: 80% by convention. | *Missed effect.* 20% of the time at 80% power. |
-
-> **Both rates are prices.** A false win adopts a reminder that does not pay. A missed effect drops one that would.
-
-#### [day2#power-is-about-many-tests] The same true effect gives a different estimate in every test
-
-*Lab 2.2, step 1*
+*Five tests of one truth*
 
 | Simulated test | Estimate | p-value |
 | --- | --- | --- |
@@ -78,10 +69,21 @@ Data Science Track · 3 teaching days + capstone day · 4 sessions · 4 labs · 
 | 5 | +0.83 points | 0.2466 |
 
 - The truth is +2 points in all five. Four find it; test 5 is unlucky.
-- **Power** is the share of such tests that find the effect.
+- The share of such tests that find the effect is the design's power.
 - It belongs to a design and an effect, never to one result.
 
-#### [day2#what-drives-the-size] Three things drive the sample size, and one of them is squared
+#### [day2#two-ways-to-be-wrong] A test can be wrong in two ways; you set both rates in advance
+
+*Before any data*
+
+|  | The test says "effect" | The test says "no clear effect" |
+| --- | --- | --- |
+| **The reminder does nothing** | *False win.* You accept 5% of these: the significance level, α. | Correct. |
+| **The reminder adds 2 points** | Correct: the power, 80% by convention. | *Missed effect.* 20% of the time at 80% power. |
+
+> **Both rates are prices.** A false win adopts a reminder that does not pay. A missed effect drops one that would.
+
+#### [day2#what-drives-the-size] What drives the sample size?
 
 *Two proportions, two arms*
 
@@ -101,9 +103,9 @@ def n_per_arm(p1, delta,
 - **The minimum effect**, squared, in the denominator.
 - Only the third is the director's to discuss.
 
-#### [day2#size-for-two-points] Two points on a baseline of 61.58% need 9,187 holders per arm
+#### [day2#size-for-two-points] How many holders does 2 points need?
 
-*Lab 2.1, steps 1 and 2*
+*The reminder test's size*
 
 - **61.58%** baseline on-time renewal, from 391,802 notices in 182 days
 - **9,187** holders per arm for 2 points at 5% and 80%
@@ -111,9 +113,9 @@ def n_per_arm(p1, delta,
 
 > **The page said 9,200.** It was this calculation, rounded.
 
-#### [day2#halve-the-effect] Halve the minimum effect and the test needs four times the holders
+#### [day2#halve-the-effect] The size for minimum effects of 4, 2 and 1 points
 
-*Lab 2.1, steps 3 and 5*
+*Three minimum effects*
 
 | Minimum effect | Holders per arm | Against 2 points | Days of average traffic |
 | --- | --- | --- | --- |
@@ -125,7 +127,7 @@ def n_per_arm(p1, delta,
 
 #### [day2#size-is-an-estimate] A sample size is an estimate, not a count to the last holder
 
-*Lab 2.1, step 4 and stretch*
+*False precision*
 
 | For 2 points | Per arm |
 | --- | --- |
@@ -137,21 +139,21 @@ def n_per_arm(p1, delta,
 - Ten more points of power cost a third more holders.
 - Say "about 9,200 per arm".
 
-#### [day2#not-worse-question] A cheaper change must keep any loss inside a margin set in advance
+#### [day2#not-worse-question] Better, or not worse?
 
 *A cheaper version*
 
+> **Outdoor seating permits.** Stop posting paper notices to holders who also get them by text? 74% renew on time today.
+
 |  | Is it better? | Is it not worse? (non-inferiority) |
 | --- | --- | --- |
+| **Set before the data** | The minimum effect | The margin: the largest loss the saving pays for, here 2 points |
 | **What the test must rule out** | No difference | A loss of the margin or more |
-| **Set before the data** | The minimum effect | The margin: the largest loss the saving pays for |
 | **A win says** | The interval lies above 0 | The interval lies above minus the margin |
 
-> **Outdoor seating permits.** Stop posting paper notices to holders who also get them by text? 74% renew on time today. The margin, fixed from costs: 2 points.
+#### [day2#not-worse-four-results] Four finished tests, one margin of 2 points
 
-#### [day2#not-worse-four-results] Four finished tests, one margin of 2 points: only the interval decides
-
-*Read the lower end of the interval*
+*Four verdicts*
 
 | Test | New minus old, points (95% interval) | p, no difference | Verdict |
 | --- | --- | --- | --- |
@@ -166,11 +168,11 @@ def n_per_arm(p1, delta,
 
 *The power to show it*
 
-- **7,551** per arm to show "not worse by 2 points" when truly equal (one-sided 2.5%, 80% power)
+- **7,551** per arm to show "not worse by 2 points" when truly equal (2.5% false-win rate, 80% power)
 - **13,507** per arm if truly 0.5 points worse: 1.5 points of margin left
 - **80.8%** of 4,000 simulated tests at 7,551 showed "not worse" when equal; 2.5% when truly 2 points worse
 
-> **Lab 2.1's formula, two changes:** (margin + true difference)² replaces δ², and the spread uses the planned rates.
+> **The same formula, two changes:** (margin + true difference)² replaces the squared minimum effect, and the spread uses the planned rates.
 
 #### [day2#check-halving] What does a smaller minimum effect cost?
 
@@ -208,9 +210,11 @@ Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 p
 - Estimate power by simulation and state its counting error
 - Draw a power curve and read the sample size from it
 
+Course map: Day 2 of 3, session 2 of 4
+
 #### [day2#simulate-the-plan] To check a design, run it a thousand times in a world you built
 
-*DS-201's habit, before the test*
+*Rehearse the test*
 
 1. **1 · Build a world** baseline 61.58%; the reminder truly adds 2 points
 2. **2 · Run the plan** 9,187 holders per arm, the pre-registered test
@@ -219,9 +223,9 @@ Compute the sample size of the reminder test for minimum effects of 1, 2 and 4 p
 
 > **That share is the power:** about 80%, if the formula is right.
 
-#### [day2#one-simulated-test] One simulated test is two binomial draws and the planned analysis
+#### [day2#one-simulated-test] One simulated test is two random draws and the planned analysis
 
-*Lab 2.2, steps 1 and 2*
+*One test in code*
 
 ```python
 def power_sim(gen, n, p1, delta, reps):
@@ -232,16 +236,17 @@ def power_sim(gen, n, p1, delta, reps):
     return (p < 0.05).mean()
 
 power_sim(U.rng(22), 9187,
-          0.6158, 0.02, 1000)   # 0.806
+          0.6158, 0.02, 1000)
 ```
 
 - Each draw counts on-time renewals among n holders in one arm.
 - The analysis is the pre-registered one, not a shortcut.
-- The seed makes your 0.806 your neighbour's 0.806.
 
-#### [day2#simulated-power] Simulation agrees with the formula, within its counting error
+> **Recap.** A t-test compares the means of two groups of numbers; Welch's version allows unequal spreads.
 
-*Lab 2.2, steps 2 and 3*
+#### [day2#simulated-power] Does the simulation agree with the formula?
+
+*Checking the formula*
 
 - **80%** power by formula at 9,187 per arm
 - **80.6%** of 1,000 simulated tests were significant
@@ -249,9 +254,9 @@ power_sim(U.rng(22), 9187,
 
 - A simulated share is an estimate too. Quote it with its error.
 
-#### [day2#power-curve] The power curve is steep at first and flat at the end
+#### [day2#power-curve] A power curve plots a design's power against its size
 
-*Lab 2.2, step 4*
+*Power by size*
 
 Figure: Power to detect 2 points; baseline 61.58%.
 
@@ -260,9 +265,9 @@ Figure: Power to detect 2 points; baseline 61.58%.
 - 30,000 per arm: every simulated test found it.
 - The first 9,000 buy 80 points of power. The next 21,000 buy 20.
 
-#### [day2#false-positives-by-count] In a world with no effect, one test in twenty still wins
+#### [day2#false-positives-by-count] How often does a test win when nothing differs?
 
-*Lab 2.2, step 5*
+*A world with no effect*
 
 **5.3%** of 1,000 simulated tests were significant with no effect
 
@@ -316,7 +321,9 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - Measure by simulation the power lost when branches are randomised in place of visitors
 - Analyse a cluster-randomised test at the cluster level and improve it by pairing
 
-#### [day2#visitors-of-one-branch] Visitors of one branch resemble each other
+Course map: Day 2 of 3, session 3 of 4
+
+#### [day2#visitors-of-one-branch] How alike are visitors of one branch?
 
 *The counter test*
 
@@ -325,43 +332,44 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - Four baseline weeks: 10,888 visits, 62.2% served within 15 minutes.
 - By branch the rate runs from 43.7% to 80.3%.
 
-- **Intraclass correlation.** The share of variance **between** branches. Here 0.033: 3% of the variation is which branch you walked into.
+> **Recap.** The variance measures spread: the average squared distance of values from their mean.
 
-#### [day2#design-effect] A small correlation times a large branch is a large penalty
+- **Intraclass correlation (ICC).** The share of variance **between** branches. Here 0.033: 3% of the variation is which branch you walked into.
 
-*Lab 2.3, step 1*
+#### [day2#design-effect] What does a correlation of 0.033 cost?
+
+*The price of clusters*
 
 - **0.033** intraclass correlation of the 15-minute outcome
 - **454** average visits per branch in four weeks
-- **15.8** design effect: 1 + (454 − 1) × 0.0326
+- **15.8** 1 + (454 − 1) × 0.0326
 
-- The **design effect**: how many times the variance grows when branches, not visitors, are randomised.
+- The design effect is how many times the variance grows when branches, not visitors, are randomised.
 - 10,888 visits in 24 branches carry the information of about 691 independent visits.
 
-#### [day2#power-lost] Randomising branches costs 77 points of power
+#### [day2#power-lost] Power for 5 points, visitors against branches
 
-*Lab 2.3, steps 2 and 3*
+*The cost in power*
 
 - **100%** power for 5 points if 10,888 visitors could be randomised one by one
 - **22.8%** power with 12 branches against 12, analysed by branch
 
 > **Same visits, same effect, same four weeks.** But the test has 24 units, and branches differ by far more than 5 points.
 
-#### [day2#visit-level-analysis] Analysing visits from a branch-randomised test manufactures wins
+#### [day2#visit-level-analysis] Why not analyse all 10,888 visits?
 
-*Lab 2.3, step 4*
+*The tempting repair*
 
 **68.9%** of tests "significant" with no effect, analysing visits as if each had its own coin
 
-- The tempting repair: "we have 10,888 visits, use them all".
 - The visit-level test reads the luck of the branch draw as an effect of the desk.
 - It is not more powerful. It is wrong.
 
 > **Analyse what you randomised.** One rate per branch, 24 numbers.
 
-#### [day2#pairing-recovers-power] Pairing like branches recovers much of the lost power
+#### [day2#pairing-recovers-power] What does pairing like branches buy?
 
-*Lab 2.3, step 5*
+*Pairs of like branches*
 
 | Design | Analysis | Power for 5 points | False wins, no effect |
 | --- | --- | --- | --- |
@@ -373,7 +381,7 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - Sort branches by baseline rate, pair neighbours, toss a coin inside each pair.
 - The stable differences between branches cancel inside the pairs.
 
-#### [day2#what-buys-power-in-clusters] More branches help; more visits per branch hardly do
+#### [day2#what-buys-power-in-clusters] What else buys power when units are few?
 
 *When power is still short*
 
@@ -383,8 +391,6 @@ Simulate the reminder test and its analysis 1,000 times at the planned size, com
 - **A larger minimum effect:** honest if the desk is only worth a large gain.
 
 - **And fewer units than you think.** Three branch pairs share staff: 21 units, not 24. Randomised 10 against 11 without pairing, power is 20.6%.
-
-> **Not on the list:** a cleverer analysis of the same coin tosses.
 
 #### [day2#check-clusters] How large is this test?
 
@@ -422,9 +428,11 @@ Simulate the counter-service test with visitors randomised and with 24 branches 
 - Turn a sample size into a duration of whole weeks that covers the month-end
 - Explain what a test estimates when it covers only part of a cycle
 
+Course map: Day 2 of 3, session 4 of 4
+
 #### [day2#two-cycles] The office's traffic has a weekly cycle and a month-end peak
 
-*Lab 2.4, step 1*
+*The calendar*
 
 Figure: Notices sent per day, eight weeks of the synthetic history.
 
@@ -432,9 +440,9 @@ Figure: Notices sent per day, eight weeks of the synthetic history.
 - Friday and Saturday: about 1,100 and 1,400.
 - From the 26th: about 1.5 times a normal day, as most permits fall due at month-end.
 
-#### [day2#cycles-move-the-rate] The cycles move the baseline rate, not only the traffic
+#### [day2#cycles-move-the-rate] Does the renewal rate move with the calendar too?
 
-*Lab 2.4, step 1*
+*Rates by day type*
 
 | Notices sent on | Mean notices a day | Renewed on time |
 | --- | --- | --- |
@@ -446,19 +454,19 @@ Figure: Notices sent per day, eight weeks of the synthetic history.
 
 > **Different days, different holders:** the baseline differs by 5 points, so the effect may too.
 
-#### [day2#size-reached-on-day-nine] The planned size is reached on day 9, a Monday
+#### [day2#size-reached-on-day-nine] When does the test reach 18,374 holders?
 
-*Lab 2.4, step 2*
+*Size against the calendar*
 
 - The test starts on Sunday 6 September; a forecast gives each day's traffic.
-- 18,374 holders are reached on test day 9.
+- 18,374 holders are reached on test day 9, a Monday.
 - By then it has seen two Sundays, two Mondays, one Friday and no month-end.
 
 - **What a 9-day test would estimate.** The reminder's effect for holders notified in early September, Sundays and Mondays counted twice. Nobody asked that.
 
 #### [day2#whole-cycles] Run whole weeks, and cover the month-end
 
-*Lab 2.4, step 3*
+*Whole cycles*
 
 - **28 days** four whole weeks from 6 September, month-end inside
 - **60,694** holders expected, about 30,000 per arm
@@ -467,24 +475,26 @@ Figure: Notices sent per day, eight weeks of the synthetic history.
 - The calendar set the duration; the formula set only its minimum.
 - The extra holders narrow the interval around the estimate.
 
-#### [day2#short-test-different-question] A short test answers a different question
+#### [day2#short-test-different-question] What does a short test estimate?
 
-*Lab 2.4, step 4 · a planning assumption*
+*A planning assumption*
 
-| Test | Holders | Month-end days | Expected estimate | 95% margin |
+> **Assume** the reminder adds 2 points on ordinary days, 4 at month-end, 1 at weekends.
+
+| Test | Holders | Month-end days | Expected estimate | 95% interval |
 | --- | --- | --- | --- | --- |
 | 9 days from 6 September | 18,484 | 0 | 1.86 points | ±1.40 |
 | 14 days from 6 September | 27,682 | 0 | 1.82 points | ±1.15 |
 | **28 days from 6 September** | **60,694** | **5** | **2.35 points** | **±0.77** |
 | 9 days from 24 September | 22,430 | 5 | 3.23 points | ±1.27 |
 
-> **Assume** the reminder adds 2 points on ordinary days, 4 at month-end, 1 at weekends. Two short tests then report 1.9 and 3.2, both called "the effect".
+Two short tests report 1.9 and 3.2, both called "the effect": each answers for its own days.
 
-#### [day2#outcome-window-and-novelty] The outcome window decides when the test is really over
+#### [day2#outcome-window-and-novelty] The outcome window is the time each unit needs to complete the metric
 
 *After the last notice*
 
-- **The outcome window.** Notices go out 30 days before expiry; on-time renewal is known only at expiry. The last holders complete the metric 30 days after day 28. Read earlier, a result misses late renewers.
+- **For the reminder test.** Notices go out 30 days before expiry; on-time renewal is known only at expiry. The last holders complete the metric 30 days after day 28. Read earlier, a result misses late renewers.
 
 A short test can also catch a first reaction to something new at its peak. DS-302 measures how it fades.
 
@@ -531,4 +541,4 @@ Read the weekly cycle and the month-end peak in 26 weeks of traffic, turn the pl
 Tomorrow the 28 days are over. The platform has exported its log, and something in it is wrong.
 
 - Reread the checks your page promised: sample ratio and balance.
-- Recall from DS-201: the interval for a difference, and Holm's correction.
+- Reread the refresher: the confidence interval.
