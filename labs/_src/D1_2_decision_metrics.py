@@ -242,7 +242,7 @@ U.note("Checked: six checklist items (decision, hypothesis, primary metric, mini
 # ## Checkpoint
 #
 # 1. Why one primary metric and not two?
-#    <details><summary>Answer</summary>Each extra primary metric is another chance of a false win. One metric carries the decision; the others explain.</details>
+#    <details><summary>Answer</summary>Each extra primary metric is another chance of a win produced by luck. One metric carries the decision; the others explain.</details>
 # 2. The complaint rate rises by 0.2 points in the reminder arm. The threshold is 0.5. What happens?
 #    <details><summary>Answer</summary>Nothing stops. The guardrail is reported in the result note. A threshold written in advance is what keeps this from becoming an argument.</details>
 # 3. Why is withholding the reminder from half of the holders acceptable here?

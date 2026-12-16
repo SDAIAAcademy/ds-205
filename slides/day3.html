@@ -72,7 +72,7 @@
 
 <section class="slide" id="one-empty-cell" data-lo="LO4" data-label="Locating the fault">
   <div class="kicker">Locating the fault</div>
-  <h2>Where are the missing rows?</h2>
+  <h2>The export, split by channel and week</h2>
   <table class="t small">
     <tr><th>Channel</th><th>Week</th><th>Control rows</th><th>Reminder rows</th><th>Reminder share</th></tr>
     <tr class="frag"><td><b>E-mail</b></td><td><b>1</b></td><td><b>1,071</b></td><td><b>0</b></td><td><b>0.0%</b></td></tr>
@@ -85,7 +85,7 @@
   <aside class="notes"><p>Lab 3.1, step 3. The first row is hidden; the others are near 50%. Ask the room where they would look. Press 1: e-mail, week 1, no reminder rows at all. Press 2: what happened. The way to find a fault: split the ratio by everything you have, channel, week, permit type, until one cell stands out. In real work the explanation comes from the platform's engineers; the analyst's part is to bring them the cell. These holders received the standard notice and no reminder. The export lists a notice only when its arm's messages completed, which is why they vanished.</p></aside>
 </section>
 
-<section class="slide" id="differential-dropout" data-lo="LO4" data-label="Differential dropout">
+<section class="slide" id="differential-dropout" data-lo="LO4" data-label="The missing holders">
   <div class="kicker">Who is missing</div>
   <h2>A faulty coin, or holders lost afterwards?</h2>
   <div class="cols cols-2">
@@ -101,7 +101,7 @@
 
 <section class="slide" id="what-the-fault-would-claim" data-lo="LO4" data-label="The cost of the fault">
   <div class="kicker">The cost of the fault</div>
-  <h2>What would the export have claimed?</h2>
+  <h2>The export's effect against the effect as assigned</h2>
   <div class="cols cols-3">
     <div class="stat frag"><div class="big">+2.69</div><div class="lbl">points: the effect computed from the export</div></div>
     <div class="stat frag"><div class="big">+2.17</div><div class="lbl">points: the effect as assigned, on all 60,000 holders</div></div>
@@ -131,7 +131,7 @@
     <li class="frag"><b>Stop reading results.</b></li>
     <li class="frag"><b>Find the cell.</b> Split by segment and time until the loss is located.</li>
     <li class="frag"><b>Go back to the assignment record.</b> If it is sound and outcomes exist for everyone, analyse as assigned.</li>
-    <li class="frag"><b>If the assignment was faulty,</b> or outcomes are missing, fix the cause and run the test again.</li>
+    <li class="frag"><b>If the assignment was faulty</b> or outcomes are missing, fix the cause and rerun the test.</li>
     <li class="frag"><b>Write it in the result note.</b></li>
   </ul>
   <aside class="notes"><p>One press a step; before each, ask the room what comes next. Here the third step applies: the assignment record is sound and the permit register has an outcome for every holder. A passing count check does not prove a sound test either. Equal counts can hide a swap of who is in which arm, or outcomes recorded differently by arm. Look at who is missing, not only how many.</p></aside>
@@ -243,8 +243,8 @@
     <tr><td>resident holders</td><td>+2.65</td><td>+1.68 to +3.62</td></tr>
     <tr><td>Counter visits (secondary)</td><td>−1.79</td><td>−2.34 to −1.24</td><td>none</td></tr>
   </table>
-  <div class="callout note mt frag"><b>"No harm found" is weaker than "harm above the threshold ruled out".</b> Here the stronger sentence holds.</div>
-  <aside class="notes"><p>Lab 3.2, step 4. Before each press, ask the room to read the interval against the threshold. Press 1: complaints held. Press 2: every group held. Press 3: the stronger sentence. The upper limit for complaints, +0.30, is below the threshold of +0.50, so harm above the threshold is ruled out. The e-mail row deserves a minute: almost no effect, with a wide interval. No harm, so the guardrail holds. But nearly a quarter of the e-mail holders in the reminder arm (1,014 of 4,492) never got the reminder, which dilutes that row. It is a reason to ask the platform team for a clean e-mail run, not a finding that e-mail reminders do not work.</p></aside>
+  <div class="callout note mt frag"><b>"No harm found" is weaker than "harm above the threshold ruled out".</b> Here the stronger one holds.</div>
+  <aside class="notes"><p>Lab 3.2, step 4. First state the page's thresholds: complaints may rise by at most +0.50 points, and no group may fall more than 3 points below control. Before each press, ask the room to read the interval against the threshold. Press 1: complaints held. Press 2: every group held. Press 3: the stronger sentence. The upper limit for complaints, +0.30, is below the threshold of +0.50, so harm above the threshold is ruled out. The e-mail row deserves a minute: almost no effect, with a wide interval. No harm, so the guardrail holds. But nearly a quarter of the e-mail holders in the reminder arm (1,014 of 4,492) never got the reminder, which dilutes that row. It is a reason to ask the platform team for a clean e-mail run, not a finding that e-mail reminders do not work.</p></aside>
 </section>
 
 <section class="slide" id="subgroups-with-care" data-lo="LO4" data-label="Subgroups">
@@ -270,14 +270,14 @@
   <div class="kicker">The result note</div>
   <h2>A result note leads with two sentences to act on</h2>
   <div class="cols cols-2">
-    <div class="card c-teal frag" data-frag="b"><h4>The two sentences</h4><p class="small mb0">"The reminder raised on-time renewal by 2.2 points; the data are consistent with a gain between 1.4 and 2.9 points. The estimate meets the minimum effect of 2 points, though the gain may be smaller, and no guardrail was crossed: the evidence supports adopting the reminder."</p></div>
+    <div class="card c-teal frag"><h4>The two sentences</h4><p class="small mb0">"The reminder raised on-time renewal by 2.2 points, and the data are consistent with a gain between 1.4 and 2.9 points. The estimate meets the minimum effect of 2 points, though the gain may be somewhat smaller, and no guardrail was crossed, so the evidence supports adopting the reminder."</p></div>
     <ul class="bullets">
       <li>Estimate and interval first, in points.</li>
       <li>Then the minimum effect, the guardrails and the decision rule.</li>
-      <li class="frag" data-frag="a">The checks and the subgroup follow underneath.</li>
+      <li>The checks and the subgroup follow underneath.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Lab 3.2, step 6. The order is visible. Press 1: what goes underneath. Ask the room to draft the two sentences before press 2. Press 2: the office's version. The page's rule was: adopt if the reminder raises on-time renewal by at least 2 points and no guardrail is crossed. The estimate clears it narrowly, and an honest note says so. If the room objects that the interval straddles 2, agree that it does: the rule on the page reads the estimate, because 2 points is the break-even of the cost table, so an estimate above it is an expected saving. A page that wanted the lower limit above 2 would have had to say so, and would have needed several times the holders. For the trainer only: the generator's true effect as assigned is 2.8 points, so this test's estimate is a slightly unlucky draw, about 1.6 standard errors low, and its interval contains the truth. Say it after the lab: one test is one draw.</p></aside>
+  <aside class="notes"><p>Lab 3.2, step 6. The order is visible. Ask the room to draft the two sentences before press 1. Press 1: the office's version, as the lab's solution writes it. The page's rule was: adopt if the reminder raises on-time renewal by at least 2 points and no guardrail is crossed. The estimate clears it narrowly, and an honest note says so. If the room objects that the interval straddles 2, agree that it does: the rule on the page reads the estimate, because 2 points is the break-even of the cost table, so an estimate above it is an expected saving. A page that wanted the lower limit above 2 would have had to say so, and would have needed several times the holders. For the trainer only: the generator's true effect as assigned is 2.8 points, so this test's estimate is a slightly unlucky draw, about 1.6 standard errors low, and its interval contains the truth. Say it after the lab: one test is one draw.</p></aside>
 </section>
 
 <section class="slide" id="check-interval-reading" data-lo="LO4">
@@ -309,7 +309,7 @@
   <div class="cols cols-2">
     <ul class="bullets">
       <li>Both arms get the same thing, so the true effect is zero: an <dfn data-term="A/A test|A/A tests">A/A test</dfn>.</li>
-      <li class="frag">Simulate 1,000 such tests and count the "significant" ones.</li>
+      <li class="frag">Simulate 1,000 and count the "significant" ones.</li>
       <li class="frag">One planned analysis of one metric at the right unit: <b>5.5%</b>.</li>
       <li class="frag">That is the 5% you agreed to. Anything above it was added by a habit.</li>
     </ul>
@@ -355,7 +355,7 @@
       <div class="caption">Three A/A tests that dipped below 0.05 and came back.</div>
     </div>
     <ul class="bullets">
-      <li>Stopping on the first day the p-value is below 0.05 is <dfn data-term="peeking|peek|optional stopping">peeking</dfn>.</li>
+      <li>Acting on a look, here stopping the first day p is below 0.05, is <dfn data-term="peeking|peek|optional stopping">peeking</dfn>.</li>
       <li class="frag"><b>27.8%</b> of 1,000 A/A tests declare a win.</li>
       <li class="frag">Half of those false wins are declared by day 5.</li>
     </ul>
@@ -374,22 +374,22 @@
   <ul class="bullets mt">
     <li class="frag">A test stopped early on a false win also reports a large "effect".</li>
   </ul>
-  <aside class="notes"><p>Before each press, ask for a guess. Press 1: four weekly looks. Press 2: one look at the planned end restores the 5%. Press 3: the effect of an early stop is inflated too. Planned interim looks need methods that spend the 5% across them; they are in DS-302. The weekly figure is the stretch of lab 3.3. The safety look of the reminder test on day 14 read the guardrails only and could stop the test for harm, never for success; that asymmetry is why it does not inflate false wins of the primary metric.</p></aside>
+  <aside class="notes"><p>Before press 1 ask for a guess at four weekly looks. Press 1: 14.5%. Press 2: one look at the planned end gives back the 5.5% of the A/A slide. Press 3: the effect of an early stop is inflated too. Planned interim looks need methods that spend the 5% across them; they are in DS-302. The weekly figure is the stretch of lab 3.3. The safety look of the reminder test on day 14 read the guardrails only and could stop the test for harm, never for success; that asymmetry is why it does not inflate false wins of the primary metric.</p></aside>
 </section>
 
 <section class="slide" id="regression-to-the-mean" data-lo="LO5" data-label="Regression to the mean">
   <div class="kicker">A letter that does nothing</div>
   <h2>A letter to last year's latest holders</h2>
-  <div class="cols cols-3">
+  <div class="cols cols-2">
     <div class="stat frag"><div class="big">100%</div><div class="lbl">of programmes "work": the latest 10%, this year against last year</div></div>
     <div class="stat frag"><div class="big">5.0</div><div class="lbl">days earlier on average, with no effect at all</div></div>
-    <div class="stat frag" data-frag="d"><div class="big">4.6%</div><div class="lbl">"work" when the chosen holders are split at random</div></div>
   </div>
   <ul class="bullets mt">
     <li class="frag">A delay is a habit plus a year's luck; the latest had bad luck last year.</li>
-    <li class="frag" data-frag="d">This year their luck is ordinary, so they move back: <dfn>regression to the mean</dfn>.</li>
+    <li class="frag">This year their luck is ordinary, so they move back: <dfn>regression to the mean</dfn>.</li>
+    <li class="frag">Split the chosen holders at random, and 4.6% "work".</li>
   </ul>
-  <aside class="notes"><p>Lab 3.3, step 3: a letter with no effect, sent to the latest 10% of holders, judged this year against last. Before press 1 ask: how many such programmes look as if they work? Press 1: all of them. Press 2: by 5 days. Press 3: why. Press 4: the remedy, a random split, and the name. Each simulated programme has 6,000 holders whose delay is a habit plus luck of the same size, so about half of last year's extreme is luck and half of the gap returns. The before-and-after test is a paired t-test on the 600 chosen holders; the correct procedure splits the same 600 at random, letter against none, and compares this year's delays. The holders without a letter improve just as much, so the letter gets no credit for it.</p></aside>
+  <aside class="notes"><p>Lab 3.3, step 3: a letter with no effect, sent to the latest 10% of holders, judged this year against last. Before press 1 ask: how many such programmes look as if they work? Press 1: all of them. Press 2: by 5 days. Press 3: why. Press 4: the name. Before press 5 ask: what would show the letter's real effect? Press 5: a random split of the chosen holders. Each simulated programme has 6,000 holders whose delay is a habit plus luck of the same size, so about half of last year's extreme is luck and half of the gap returns. The before-and-after test is a paired t-test on the 600 chosen holders; the correct procedure splits the same 600 at random, letter against none, and compares this year's delays. The holders without a letter improve just as much, so the letter gets no credit for it.</p></aside>
 </section>
 
 <section class="slide" id="wrong-unit-of-analysis" data-lo="LO5" data-label="Wrong unit">
@@ -410,7 +410,7 @@
   <div class="kicker">Three habits</div>
   <h2>Three traps, three remedies</h2>
   <table class="t">
-    <tr><th>Trap</th><th>False wins with the trap</th><th>With the correct procedure</th></tr>
+    <tr><th>Trap</th><th>False wins with the trap</th><th>With the remedy</th></tr>
     <tr class="frag"><td>Peeking: 28 daily looks</td><td>27.8%</td><td>5.5% (one look at the planned end)</td></tr>
     <tr class="frag"><td>Wrong unit: page views for applicants</td><td>34.0%</td><td>5.8% (analyse applicants)</td></tr>
     <tr class="frag"><td>Regression to the mean: the latest 10%, before and after</td><td>100%</td><td>4.6% (randomise the chosen holders)</td></tr>
@@ -570,11 +570,11 @@
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Before the capstone day</div>
   <h1>One case, the whole course</h1>
-  <p class="lead">Your pack: a pre-registration, a sample-size notebook with a power curve, an analysis notebook, a result note and a review memo, in a public repository.</p>
+  <p class="lead">Your pack: a pre-registration, a sample-size notebook with a power curve, an analysis notebook, a result note and a review memo.</p>
   <ul class="bullets">
     <li class="frag">Commit the pre-registration before you open the experiment log.</li>
     <li class="frag">You may use an assistant for the work. You defend it without one.</li>
     <li class="frag">Rehearse: "the minimum effect is now half; what is the size?"</li>
   </ul>
-  <aside class="notes"><p>One press a rule. Point to the capstone folder: its README lists what the repository must contain and the rubric. The commit history is part of the evidence, which is why the pre-registration is committed first. Remind the room of the follow-up task after the course: the checklist applied to one experiment at work.</p></aside>
+  <aside class="notes"><p>One press a rule. Point to the capstone folder: its README lists what the public repository must contain and the rubric. The commit history is part of the evidence, which is why the pre-registration is committed first. Remind the room of the follow-up task after the course: the checklist applied to one experiment at work.</p></aside>
 </section>

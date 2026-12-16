@@ -370,13 +370,13 @@ power_sim(U.rng(22), 9187,
   <div class="cols cols-3">
     <div class="stat"><div class="big">0.033</div><div class="lbl">intraclass correlation of the 15-minute outcome</div></div>
     <div class="stat"><div class="big">454</div><div class="lbl">average visits per branch in four weeks</div></div>
-    <div class="stat frag" data-frag="b"><div class="big">15.8</div><div class="lbl">1 + (454 − 1) × 0.0326</div></div>
+    <div class="stat frag"><div class="big">15.8</div><div class="lbl">1 + (454 − 1) × 0.0326</div></div>
   </div>
   <ul class="bullets mt">
-    <li class="frag" data-frag="a">The <dfn>design effect</dfn> is how many times the variance grows when branches, not visitors, are randomised.</li>
-    <li class="frag" data-frag="c">10,888 visits in 24 branches carry the information of about 691 independent visits.</li>
+    <li>The <dfn>design effect</dfn> is how many times the variance grows when branches, not visitors, are randomised.</li>
+    <li class="frag">10,888 visits in 24 branches carry the information of about 691 independent visits.</li>
   </ul>
-  <aside class="notes"><p>Lab 2.3, step 1. The two inputs are visible. Press 1: the name of the penalty, the design effect. Before press 2 ask for a guess: a correlation of 3% sounds negligible. Press 2: 15.8. Press 3: what that means in independent visits. The formula 1 plus (m minus 1) times the intraclass correlation assumes equal cluster sizes; the permits office's branches run from 202 to 1,011 visits, so treat 15.8 as an approximation and trust the simulation of the next slides. The intuition holds: a correlation that looks negligible is multiplied by the cluster size.</p><p>Said in full: the design effect is how many times larger the variance of the estimate is when branches are randomised in place of visitors.</p></aside>
+  <aside class="notes"><p>Lab 2.3, step 1. The two inputs and the name of the penalty, the design effect, are visible. Before press 1 ask for a guess: a correlation of 3% sounds negligible. Press 1: 15.8. Press 2: what that means in independent visits. The formula 1 plus (m minus 1) times the intraclass correlation assumes equal cluster sizes; the permits office's branches run from 202 to 1,011 visits, so treat 15.8 as an approximation and trust the simulation of the next slides. The intuition holds: a correlation that looks negligible is multiplied by the cluster size.</p><p>Said in full: the design effect is how many times larger the variance of the estimate is when branches are randomised in place of visitors.</p></aside>
 </section>
 
 <section class="slide" id="power-lost" data-lo="LO3" data-label="The power lost">
@@ -412,13 +412,13 @@ power_sim(U.rng(22), 9187,
     <tr><td>Visitors randomised (not possible here)</td><td>Visits</td><td>100%</td><td>about 5%</td></tr>
     <tr><td>12 and 12 branches</td><td>Branch rates, t-test</td><td>22.8%</td><td>4.5%</td></tr>
     <tr><td>12 and 12 branches</td><td>Visits, z-test</td><td>meaningless</td><td>68.9%</td></tr>
-    <tr class="frag" data-frag="b"><td><b>12 pairs of like branches</b></td><td>Pair differences, paired t-test</td><td><b>62.2%</b></td><td>5.8%</td></tr>
+    <tr class="frag"><td><b>12 pairs of like branches</b></td><td>Pair differences, paired t-test</td><td><b>62.2%</b></td><td>5.8%</td></tr>
   </table>
   <ul class="bullets mt">
-    <li class="frag" data-frag="a">Sort branches by baseline rate, pair neighbours, toss a coin inside each pair.</li>
-    <li class="frag" data-frag="c">The stable differences between branches cancel inside the pairs.</li>
+    <li>Sort branches by baseline rate, pair neighbours, toss a coin inside each pair.</li>
+    <li class="frag">The stable differences between branches cancel inside the pairs.</li>
   </ul>
-  <aside class="notes"><p>Lab 2.3, step 5. The first three rows sum up the last three slides. Press 1: the pairing recipe. Before press 2 ask for a guess at the power. Press 2: 62.2%, analysed on pair differences. Press 3: why it works. Pairing is stratified assignment in its smallest form. It cost nothing but baseline data the office already had. In the simulation each repetition draws its own baseline period to form the pairs, so the pairs are made from a noisy baseline, as in real life. 62.2% is still short of 80%: the next slide lists what else can be done.</p></aside>
+  <aside class="notes"><p>Lab 2.3, step 5. The first three rows sum up the last three slides; the pairing recipe is visible below them. Before press 1 ask for a guess at the power. Press 1: 62.2%, analysed on pair differences. Press 2: why it works. Pairing is stratified assignment in its smallest form. It cost nothing but baseline data the office already had. In the simulation each repetition draws its own baseline period to form the pairs, so the pairs are made from a noisy baseline, as in real life. 62.2% is still short of 80%: the next slide lists what else can be done.</p></aside>
 </section>
 
 <section class="slide" id="what-buys-power-in-clusters" data-lo="LO3" data-label="What helps">

@@ -271,7 +271,7 @@ U.note("Checked in the data: notices per holder and their agreement, page views 
 # 2. Why not randomise page views? There are ten times as many.
 #    <details><summary>Answer</summary>One applicant would see two forms, and the extra rows are not extra information: page views of one applicant resemble each other.</details>
 # 3. What does it cost to make the staff pool the unit of the counter test?
-#    <details><summary>Answer</summary>The test has 21 units. Lab 2.3 measures how much power is left.</details>
+#    <details><summary>Answer</summary>The test has 21 units. Lab 2.3 measures what that costs.</details>
 #
 # ## Carry forward
 #

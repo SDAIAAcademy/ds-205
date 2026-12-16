@@ -186,8 +186,8 @@
     <tr class="frag"><td><b>Secondary</b></td><td>Explains the result. Reported whatever it shows.</td><td>Counter visits within 30 days of the notice.</td></tr>
     <tr class="frag"><td><b><dfn data-term="guardrail|guardrails|guardrail metric">Guardrail</dfn></b></td><td>Must not get worse. Has a threshold and an action.</td><td>Complaint rate; on-time renewal in each group.</td></tr>
   </table>
-  <div class="callout warn mt frag"><b>What goes wrong.</b> Two "primary" metrics, and the report leads with whichever improved: two chances of a <dfn data-term="false win|false wins">false win</dfn>, a win produced by luck.</div>
-  <aside class="notes"><p>One press a row, then the warning. Press 1: the primary metric, the one that decides. Baseline from lab 1.2: 241,275 on-time renewals of 391,802 notices in 182 days, 61.6%; it is all renewals over all notices, not the mean of the daily rates. Press 2: the secondary metric, which explains. Press 3: the guardrail, which protects. Before press 4 ask: what happens if a page names two primary metrics? Press 4: two chances of a false win, the course's name for a "significant" result produced by luck when the change does nothing. Today the rule is enough; Day 2 counts false wins.</p></aside>
+  <div class="callout warn mt frag"><b>What goes wrong.</b> Two "primary" metrics, and the report leads with whichever improved: two chances of a win produced by luck.</div>
+  <aside class="notes"><p>One press a row, then the warning. Press 1: the primary metric, the one that decides. Baseline from lab 1.2: 241,275 on-time renewals of 391,802 notices in 182 days, 61.6%; it is all renewals over all notices, not the mean of the daily rates. Press 2: the secondary metric, which explains. Press 3: the guardrail, which protects. Before press 4 ask: what happens if a page names two primary metrics? Press 4: two chances of a "significant" result produced by luck when the change does nothing; session 4 names it a false win. Today the rule is enough; Day 2 counts such wins.</p></aside>
 </section>
 
 <section class="slide" id="minimum-effect-from-costs" data-lo="LO2 LO3" data-label="Minimum effect">
@@ -224,7 +224,7 @@
     <li class="frag" data-frag="b">One safety look on day 14 reads the guardrails only.</li>
     <li class="frag" data-frag="c">No early stop for a good result.</li>
   </ul>
-  <div class="callout warn mt frag" data-frag="d"><b>What goes wrong.</b> "We stop when the result is significant." Day 3 counts the false wins this rule makes.</div>
+  <div class="callout warn mt frag" data-frag="d"><b>What goes wrong.</b> "We stop when the result is significant." Day 3 counts the wins it makes when nothing differs.</div>
   <aside class="notes"><p>The rule is written before the first notice goes out. Press 1: the fixed end and one analysis. Press 2: the safety look, which reads only the guardrails. Before press 3 ask: may the test stop early if the reminder is clearly winning? Press 3: no. A stop rule has an asymmetry that surprises people: harm may stop a test early, success may not. Stopping for harm protects holders. Stopping for success protects nobody and inflates false wins. Press 4: the common version to reject; on Day 3 participants count how often "stop when significant" declares a win when nothing differs. Methods that allow planned early looks exist and belong to the next course, DS-302. The page also says who is in each arm: control keeps today's standard notice, the reminder arm gets the same plus one message seven days before expiry. Nobody loses a service, and the reminder is untested.</p></aside>
 </section>
 
@@ -258,7 +258,7 @@
     <ul class="bullets">
       <li>It lands in an arm as a whole: a holder, an applicant, a branch.</li>
       <li class="frag">The <dfn>unit of analysis</dfn> is what you count to compute the result.</li>
-      <li class="frag">They should match. Counting something smaller makes the test look larger than it is.</li>
+      <li class="frag">They should match: counting something smaller makes a test look larger.</li>
     </ul>
     <div class="card c-coral frag"><h4>The log tempts you</h4><p class="small mb0">Logs have one row per notice, page view or visit: what systems record, not what people experience.</p></div>
   </div>
@@ -365,11 +365,11 @@
     <ul class="bullets">
       <li>Which metric leads the report? Which holders are excluded? When does the test stop? Which subgroup is shown?</li>
       <li class="frag">Each choice is reasonable. Made after seeing the data, each leans towards the hoped-for result.</li>
-      <li class="frag">Nobody has to cheat. An honest analyst who chooses late still finds too many wins.</li>
+      <li class="frag">Nobody has to cheat. An honest analyst who chooses late still finds too many <dfn data-term="false win|false wins">false wins</dfn>: wins produced by luck.</li>
     </ul>
     <div class="card c-teal frag"><h4>The remedy</h4><p class="small mb0">The pre-registration, dated before the first unit is assigned, fixes every one of these choices.</p></div>
   </div>
-  <aside class="notes"><p>Read the four questions aloud. Before press 1 ask: if you made these choices after seeing the data, would it matter? Press 1: each leans towards the hoped-for result. Press 2: nobody has to cheat. The idea is often called the garden of forking paths: many defensible analyses, one of which will look good. Press 3: the remedy, the pre-registration of session 2, now with its reason; it fixes the decision, unit, metrics, size, stop rule and analysis, and it may be amended before the start, never after. Each amendment before the start carries a date and a reason; once the first unit is assigned, the page is frozen. Pre-registration is used in clinical trials, in social science and by public-sector experiment teams. Sources: Center for Open Science, Preregistration; Haynes and others (2012), Test, Learn, Adapt.</p></aside>
+  <aside class="notes"><p>Read the four questions aloud. Before press 1 ask: if you made these choices after seeing the data, would it matter? Press 1: each leans towards the hoped-for result. Press 2: nobody has to cheat; the name for a win that luck alone produced is a false win. The idea is often called the garden of forking paths: many defensible analyses, one of which will look good. Press 3: the remedy, the pre-registration of session 2, now with its reason; it fixes the decision, unit, metrics, size, stop rule and analysis, and it may be amended before the start, never after. Each amendment before the start carries a date and a reason; once the first unit is assigned, the page is frozen. Pre-registration is used in clinical trials, in social science and by public-sector experiment teams. Sources: Center for Open Science, Preregistration; Haynes and others (2012), Test, Learn, Adapt.</p></aside>
 </section>
 
 <section class="slide" id="analysis-plan" data-lo="LO2 LO4" data-label="Analysis plan">
@@ -377,12 +377,12 @@
   <h2>An analysis plan leaves you no choice later</h2>
   <div class="cols cols-2">
     <ul class="bullets">
-      <li>A <dfn>z-test</dfn> compares two shares; the plan names it, with a 95% interval.</li>
+      <li>Here a <dfn>z-test</dfn> compares two shares; the plan names it, with a 95% interval.</li>
       <li class="frag"><b>The unit of analysis</b> is the unit of randomisation.</li>
       <li class="frag"><b><dfn data-term="as assigned|analysis as assigned|analysed as assigned">As assigned</dfn>:</b> every holder counts in the arm the coin chose, reached or not.</li>
       <li class="frag"><b>Subgroups</b> are named now and labelled exploratory.</li>
     </ul>
-    <div class="card c-teal frag"><h4>The paragraph</h4><p class="small mb0">"A z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned. Subgroups by channel and prior lateness are exploratory."</p></div>
+    <div class="card c-teal frag"><h4>The paragraph</h4><p class="small mb0">"A two-proportion z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned. Subgroups by channel and prior lateness are exploratory."</p></div>
   </div>
   <aside class="notes"><p>The first line names the test: a z-test for the difference of two shares, with its interval, so nobody picks a test later. Press 1: the unit of analysis is the unit of randomisation. Before press 2 ask: a holder whose reminder bounced, which arm does that holder count in? Press 2: as assigned, often called intention to treat. Explain it by its failure: if holders whom the reminder did not reach are dropped, they are dropped from one arm only, and those holders are not a random handful. Day 3, session 1, shows exactly this in the platform's export. Press 3: subgroups. Press 4: the paragraph as it stands on the page; its full wording also says that the exploratory subgroups are reported as exploratory, so nobody can later promote one of them to a finding.</p></aside>
 </section>
@@ -425,7 +425,7 @@
     </ul>
     <ul class="bullets small frag">
       <li><b>C7 Stop rule:</b> a fixed end, no stop for success</li>
-      <li><b>C8 Size and duration:</b> from the minimum effect; whole weeks</li>
+      <li><b>C8 Size and duration:</b> from the minimum effect; whole weeks and the month-end</li>
       <li><b>C9 Analysis plan:</b> test, interval, unit, as assigned</li>
       <li><b>C10 Checks:</b> sample ratio and balance, before the result</li>
       <li><b>C11 Arms and fairness:</b> who, why withholding is fair, the group guardrail</li>
@@ -484,10 +484,10 @@
 <section class="slide dark" id="next" data-label="Next">
   <div class="kicker">Before Day 2</div>
   <h1>Is 9,200 per arm right?</h1>
-  <p class="lead">Your page says 9,200 holders per arm and 28 days. Tomorrow you check the first number and see why 28 days is three times what it needs.</p>
+  <p class="lead">Your page says 9,200 holders per arm and 28 days. Tomorrow you check both numbers.</p>
   <ul class="bullets">
     <li>Keep your completed pre-registration at hand.</li>
     <li>Reread the refresher: the standard error and the p-value.</li>
   </ul>
-  <aside class="notes"><p>Nothing to install tonight. Participants who could not run the notebooks today should run the setup check again before the morning. The refresher is the second slide of today's deck; tasks 1 and 2 of the pre-work notebook practise the standard error.</p><p>Tomorrow participants compute the size per arm, check it by simulation, and find out why the 28 days on the page are three times longer than 9,200 holders per arm require.</p></aside>
+  <aside class="notes"><p>Nothing to install tonight. Participants who could not run the notebooks today should run the setup check again before the morning. The refresher opens session 1 of today's deck; tasks 1 and 2 of the pre-work notebook practise the standard error.</p><p>Tomorrow participants compute the size per arm, check it by simulation, and find out why the 28 days on the page are three times longer than 9,200 holders per arm require.</p></aside>
 </section>
