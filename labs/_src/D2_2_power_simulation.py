@@ -3,7 +3,7 @@
 #
 # Day 2 · Session 2 (Power by simulation) · 25 min.
 #
-# A formula says that 9,187 holders per arm give 80% power to detect 2 points. You test the claim the way DS-201 tested coverage: build a world in which the reminder truly adds 2 points, run the planned test in it 1,000 times and count how often the analysis says "significant". Then you draw the power curve and count false positives in a world with no effect.
+# A formula says that 9,187 holders per arm give 80% power to detect 2 points. You test the claim the way the pre-work tested coverage: build a world in which the reminder truly adds 2 points, run the planned test in it 1,000 times and count how often the analysis says "significant". Then you draw the power curve and count false positives in a world with no effect.
 #
 # **AI policy.** AI-tutor: hints one step at a time, never the simulation.
 #

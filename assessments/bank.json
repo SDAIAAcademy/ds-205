@@ -258,7 +258,7 @@
         "Customers with several meters would see both versions",
         "The arms will have unequal numbers of bills",
         "Bills cannot be analysed because they are not people",
-        "The test will need four times as many bills to reach the same power"
+        "The test will need four times as many bills to detect the same effect"
       ],
       "correct": [
         0
@@ -939,7 +939,7 @@
         "Believes groups must be equal in size to be compared; unequal sizes widen the interval but do not bias it",
         "Confuses whom the result applies to with how the two groups were formed"
       ],
-      "explanation": "Holders chose whether to sign up, so the two groups can differ in traits such as being organised, which also drive on-time renewal. Matching on one measured trait (previous lateness) does not balance the traits nobody measured; only random assignment does that. Chance is not the issue: the standard error of the gap is √(0.79 × 0.21 / 1,600 + 0.63 × 0.37 / 4,800) = √(0.000104 + 0.000049) ≈ 0.012, about 1.2 points, so a 16-point gap is not noise. Unequal group sizes and who is covered do not bias a comparison.",
+      "explanation": "Holders chose whether to sign up, so the two groups can differ in traits such as being organised, which also drive on-time renewal. Matching on one measured trait (previous lateness) does not even out the traits nobody measured; only random assignment does that. Chance is not the issue: the standard error of the gap is √(0.79 × 0.21 / 1,600 + 0.63 × 0.37 / 4,800) = √(0.000104 + 0.000049) ≈ 0.012, about 1.2 points, so a 16-point gap is not noise. Unequal group sizes and who is covered do not bias a comparison.",
       "lo": [
         "LO1"
       ],
@@ -957,7 +957,7 @@
       "prompt": "A renewal reminder costs 0.36 SAR per holder, including the replies and complaints it brings. Each late renewal costs the office 15 SAR of staff time. On-time renewal is 68% today. What minimum effect should the pre-registration state?",
       "options": [
         "0.024 points: the cost of one reminder divided by the cost of one late renewal.",
-        "1.2 points: the smallest gain that the office's yearly traffic could detect with 80% power.",
+        "1.2 points: the smallest gain that the office's yearly traffic could reliably detect.",
         "1.6 points: a gain of 2.4% of today's on-time renewal rate of 68%.",
         "2.4 points: the gain at which reminders cost no more than the late renewals they save."
       ],

@@ -266,7 +266,7 @@ U.table(["trap", "false wins with the trap", "with the correct procedure"], [[t,
 U.check(len(rows) == 3 and all(x > 2 * y for _, x, y in rows), "each trap at least doubles the false-win rate; each correct procedure restores about 5%")
 
 # %% [markdown]
-# **Look at.** Each of these habits can be found in honest reports written by careful people. None of them requires a wrong formula, only a formula applied to a situation it was not built for. Many metrics are a fourth habit of the same family: DS-201 corrected thirty districts for it, and DS-302 does the same for scorecards of metrics.
+# **Look at.** Each of these habits can be found in honest reports written by careful people. None of them requires a wrong formula, only a formula applied to a situation it was not built for. Many metrics are a fourth habit of the same family; DS-302 corrects scorecards of many metrics for it.
 
 # %% [markdown]
 # ## ✱ Stretch · Four weekly looks

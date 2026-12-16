@@ -1,5 +1,18 @@
 # Changes
 
+## 2027.4.0 (2026-12-16)
+
+Teaching standard of 15 Dec 2026: the course stands alone, every term is introduced before it is used, and slides reveal in speaking order.
+
+- Added: the course map (`course-map`) and an opening refresher (`course-assumes`: percentage points, seed, standard error, confidence interval, p-value and significant) after the agenda and section slide of day 1; a recap callout of the t-test on `day2#one-simulated-test`.
+- Changed: each of the 44 terms of the course is introduced once with `<dfn>`, where the room first meets it, and `course.json` lists them in `"terms"`. The z-test, false win, power, significance level, margin, design effect, sample ratio mismatch, A/A test and peeking now have a home on a slide; the pre-registration is introduced on `decision-first`, the session of lab 1.2. Uses before the definition were reworded, for example "guardrail" on `when-not-to-randomise`, "power" on `simple-stratified-cluster`, "binomial" on `one-simulated-test`, "attrition" on `seven-flaws` and the "95% margin" column of `short-test-different-question`.
+- Changed: `power-is-about-many-tests` now comes before `two-ways-to-be-wrong`, and `one-page-twelve-items` after `data-paragraph`, so that each idea is met before the slide that relies on it.
+- Changed: predict slides have a neutral heading and the result as a reveal (`groups-that-chose`, `bias-is-not-noise`, `size-for-two-points`, `simulated-power`, `false-positives-by-count`, `design-effect`, `power-lost`, `visit-level-analysis`, `pairing-recovers-power`, `size-reached-on-day-nine`, `sample-ratio-check`, `one-empty-cell`, `what-the-fault-would-claim`, `estimate-and-interval`, `one-planned-look`, `regression-to-the-mean`, `wrong-unit-of-analysis`, among others). Breadcrumbs that gave an answer away were renamed (`simulated-power`, `size-reached-on-day-nine`, `size-for-two-points`).
+- Changed: content slides reveal step by step and their speaker notes follow the presses; kickers name the idea instead of the lab step, and lab references moved to the notes.
+- Changed: pointers to other courses left the slides and the labs: "Recall from DS-201" lines on both `next` slides, the DS-302 line of `one-planned-look` and the DS-201 callout of `false-win-table` are gone or in the notes; labs 2.2, 3.2, 3.3 and the pre-work no longer lean on DS-201 (one markdown line each, source and both notebooks; two in the pre-work).
+- Changed, outside the slides: two checkpoint explanations no longer say "peeking" before it is taught (`check-stop-date`, `review-day2`); three practice-question texts avoid a later term (`q-prereg-05` and `q-metrics-21` say "detect" for power, `q-design-21` "even out" for balance). Keys unchanged.
+- Kept: slide ids, `data-lo`, checkpoint keys, measured numbers and the keys of every practice question; every teaching day stays at most 2,600 words on screen (day 3 came down from 2,817).
+
 ## 2027.3.1 (2026-12-15)
 
 Source: an independent review of the 2027.3.0 alignment.
