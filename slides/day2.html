@@ -25,7 +25,7 @@
 <!-- ======================= SESSION 1 ======================= -->
 <section class="slide section" id="s1" data-auto="section" data-session="1"></section>
 
-<section class="slide" id="power-is-about-many-tests" data-lo="LO3" data-label="Power">
+<section class="slide" id="power-is-about-many-tests" data-lo="LO3" data-label="Five tests">
   <div class="kicker">Five tests of one truth</div>
   <h2>The same true effect, five simulated tests</h2>
   <div class="cols cols-2">
@@ -55,7 +55,7 @@
     <tr class="frag"><td><b>The reminder adds 2 points</b></td><td>Correct: the power, 80% by convention.</td><td><em>Missed effect.</em> 20% of the time at 80% power.</td></tr>
   </table>
   <div class="callout note mt frag"><b>Both rates are prices.</b> A false win adopts a reminder that does not pay. A missed effect drops one that would.</div>
-  <aside class="notes"><p>The p-value and the 5% line are in the opening refresher; the two errors and power are today's idea. Press 1: the reminder does nothing; a false win is the significance level, α, 5% by convention. Press 2: the reminder adds 2 points; the test finds it with probability equal to the power, and misses it the rest of the time. Exams call the two errors Type I (a false win) and Type II (a missed effect). Press 3: both are prices. A false win costs the office a reminder that does not pay for itself; a missed effect costs it a reminder that would have. The conventions, 5% and 80%, are conventions: a team that fears a missed effect more can ask for 90%, and the lab's stretch prices that at a third more holders.</p></aside>
+  <aside class="notes"><p>The p-value and the 5% line are in the opening refresher; the two errors and power are today's idea. Press 1: the reminder does nothing; a false win is the significance level, α, 5% by convention. Press 2: the reminder adds 2 points; the test finds it with probability equal to the power, and misses it the rest of the time. Statistics texts call the two errors Type I (a false win) and Type II (a missed effect). Press 3: both are prices. A false win costs the office a reminder that does not pay for itself; a missed effect costs it a reminder that would have. The conventions, 5% and 80%, are conventions: a team that fears a missed effect more can ask for 90%, and the lab's stretch prices that at a third more holders.</p></aside>
 </section>
 
 <section class="slide" id="what-drives-the-size" data-lo="LO3" data-label="The formula">
@@ -155,11 +155,11 @@
   <div class="kicker">The power to show it</div>
   <h2>Size a not-worse test with the margin where the minimum effect was</h2>
   <div class="cols cols-3">
-    <div class="stat frag"><div class="big">7,551</div><div class="lbl">per arm to show "not worse by 2 points" when truly equal (one-sided 2.5%, 80% power)</div></div>
+    <div class="stat frag"><div class="big">7,551</div><div class="lbl">per arm to show "not worse by 2 points" when truly equal (2.5% false-win rate, 80% power)</div></div>
     <div class="stat frag"><div class="big">13,507</div><div class="lbl">per arm if truly 0.5 points worse: 1.5 points of margin left</div></div>
     <div class="stat frag"><div class="big">80.8%</div><div class="lbl">of 4,000 simulated tests at 7,551 showed "not worse" when equal; 2.5% when truly 2 points worse</div></div>
   </div>
-  <div class="callout tip mt"><b>The same formula, two changes:</b> (margin + true difference)² replaces δ², and the spread uses the planned rates.</div>
+  <div class="callout tip mt"><b>The same formula, two changes:</b> (margin + true difference)² replaces the squared minimum effect, and the spread uses the planned rates.</div>
   <aside class="notes"><p>From labs/_tools/noninferiority.py. The callout is visible first: the formula of lab 2.1 with two changes. Press 1: the size when the two versions are truly equal. Press 2: the size if the new one is truly 0.5 points worse. Press 3: the simulated check. The simulation is session 2's habit applied in advance: each simulated test computes the interval and asks whether its lower end clears minus the margin. Counting error ±1.2 and ±0.5 points. A narrow margin is as expensive as a small minimum effect; assuming the new version is a little worse is more expensive still. Lab 2.1 has a second stretch on this.</p><p>When the new version is truly 0.5 points worse, the denominator shrinks to 1.5 points squared. One-sided 2.5% keeps z at 1.96, and it is the false-win rate of calling a 2-point loss "not worse".</p></aside>
 </section>
 
@@ -220,7 +220,7 @@ power_sim(U.rng(22), 9187,
       <li class="frag">The analysis is the pre-registered one, not a shortcut.</li>
     </ul>
   </div>
-  <div class="callout recap mt frag"><b>Recap.</b> A <dfn data-term="t-test|t-tests|Welch t-test|paired t-test">t-test</dfn> compares the means of two groups of numbers, such as 12 branch rates against 12; Welch's version allows unequal spreads.</div>
+  <div class="callout recap mt frag"><b>Recap.</b> A <dfn data-term="t-test|t-tests|Welch t-test|paired t-test">t-test</dfn> compares the means of two groups of numbers; Welch's version allows unequal spreads.</div>
   <aside class="notes"><p>Press 1: each draw is one arm's count of on-time renewals. Press 2: the reason to simulate: you test the analysis you will really run, here the z-test of the page. Press 3: if the plan were a t-test on branch means, that is what would go inside the function, and session 3 does exactly that; a paired t-test is the same test on the differences within pairs. The seed makes your result your neighbour's result. Depth on the t-test is in DS-201.</p><p>Point at <code>size=reps</code>: it runs all the simulated tests at once, in one vectorised draw.</p></aside>
 </section>
 
@@ -235,7 +235,7 @@ power_sim(U.rng(22), 9187,
   <ul class="bullets mt">
     <li class="frag">A simulated share is an estimate too. Quote it with its error.</li>
   </ul>
-  <aside class="notes"><p>Solution run of lab 2.2, steps 2 and 3. Ask for a guess before press 1. Press 1: 80.6%. Before press 2 ask: is 80.6 different from 80? Press 2: the counting error. Press 3: so they agree. The counting error is the standard error of a proportion, from the opening refresher, applied to the simulation itself: the square root of 0.806 times 0.194 over 1,000, doubled. "Checked by simulation" means the two numbers agree within this margin.</p><p>10,000 simulated tests would narrow the error to ±0.8 points.</p></aside>
+  <aside class="notes"><p>Solution run of lab 2.2, steps 2 and 3. Ask for a guess before press 1. Press 1: 80.6%. Before press 2 ask: is 80.6 different from 80? Press 2: the counting error. Press 3: they agree within the counting error: a simulated share is an estimate too. The counting error is the standard error of a proportion, from the opening refresher, applied to the simulation itself: the square root of 0.806 times 0.194 over 1,000, doubled. "Checked by simulation" means the two numbers agree within this margin.</p><p>10,000 simulated tests would narrow the error to ±0.8 points.</p></aside>
 </section>
 
 <section class="slide" id="power-curve" data-lo="LO3" data-label="The power curve">
@@ -359,9 +359,12 @@ power_sim(U.rng(22), 9187,
       <li class="frag">Four baseline weeks: 10,888 visits, 62.2% served within 15 minutes.</li>
       <li class="frag">By branch the rate runs from 43.7% to 80.3%.</li>
     </ul>
-    <div class="card c-purple frag"><h4><dfn data-term="intraclass correlation|ICC">Intraclass correlation</dfn> (ICC)</h4><p class="small mb0">The share of variance <b>between</b> branches. Here 0.033: 3% of the variation is which branch you walked into.</p></div>
+    <div>
+      <div class="callout recap frag" data-frag="c"><b>Recap.</b> The <dfn>variance</dfn> measures spread: the average squared distance of values from their mean.</div>
+      <div class="card c-purple frag mt" data-frag="c"><h4><dfn data-term="intraclass correlation|ICC">Intraclass correlation</dfn> (ICC)</h4><p class="small mb0">The share of variance <b>between</b> branches. Here 0.033: 3% of the variation is which branch you walked into.</p></div>
+    </div>
   </div>
-  <aside class="notes"><p>Solution run of labs 1.3 and 2.3. The design is visible. Press 1: the baseline. Before press 2 ask: how far apart are the branches? Press 2: from 43.7% to 80.3%. Press 3: the measure of that resemblance, the intraclass correlation, usually written ICC. Day 1 settled why the visitor cannot be the unit: interference. Today's question is what that choice costs.</p></aside>
+  <aside class="notes"><p>Solution run of labs 1.3 and 2.3. The design is visible. Press 1: the baseline. Before press 2 ask: how far apart are the branches? Press 2: from 43.7% to 80.3%. Press 3: a recap of the variance, which DS-201 teaches in depth, and the measure of that resemblance, the intraclass correlation, usually written ICC: the share of the variance that lies between branches. Day 1 settled why the visitor cannot be the unit: interference. Today's question is what that choice costs.</p></aside>
 </section>
 
 <section class="slide" id="design-effect" data-lo="LO3" data-label="Design effect">

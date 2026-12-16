@@ -243,7 +243,7 @@ U.sentence_check(text, {"estimate": f"{d * 100:.1f}", "lower limit": f"{lo * 100
 # %% [markdown]
 # ## ✱ Stretch · A bootstrap interval
 #
-# Resample holders within each arm, 2,000 times, and take the percentile interval of the difference.
+# Draw each arm's holders again with replacement, 2,000 times, compute the difference each time, and take the middle 95% of the 2,000 differences. This is a bootstrap interval; DS-201 teaches it in depth.
 
 # %%
 def stretch():

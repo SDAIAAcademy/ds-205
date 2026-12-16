@@ -38,7 +38,7 @@
     <div class="step c-coral frag" data-frag="c"><b>4 · The result</b>only now</div>
   </div>
   <div class="callout tip mt frag" data-frag="d"><b>Why this order.</b> After a pleasing result, any check that threatens it looks pedantic.</div>
-  <aside class="notes"><p>The counts come first. Press 1: balance, on traits fixed before the test. Press 2: who is missing, and does every assigned unit have its outcome? Before press 3 ask: when do we look at the result? Press 3: only now. Press 4: why. This is item C10 of the checklist, written on Day 1. Once you have seen a pleasing result, every check that threatens it looks like pedantry; the page promised the checks first, so keep the promise. Experiment teams that run many tests report that unequal arms are one of the most common signs of a broken test. Source: Fabijan and others (2019).</p></aside>
+  <aside class="notes"><p>The counts come first. Press 1: balance, on traits fixed before the test. Press 2: who is missing, and does every assigned unit have its outcome? Before press 3 ask: what comes after who is missing? Press 3: the result, only now. Press 4: why. This is item C10 of the checklist, written on Day 1. Once you have seen a pleasing result, every check that threatens it looks like pedantry; the page promised the checks first, so keep the promise. Experiment teams that run many tests report that unequal arms are one of the most common signs of a broken test. Source: Fabijan and others (2019).</p></aside>
 </section>
 
 <section class="slide" id="sample-ratio-check" data-lo="LO4" data-label="The counts">
@@ -116,12 +116,12 @@
   <h2>One test, three numbers</h2>
   <table class="t">
     <tr><th>Analysis</th><th>Effect, points</th><th>What it estimates</th></tr>
-    <tr class="frag"><td><b><dfn data-term="intention to treat|intention-to-treat">Intention to treat</dfn></b>: all 60,000 as assigned</td><td><b>+2.17</b></td><td>The effect of deciding to send reminders, failures included</td></tr>
-    <tr class="frag"><td>Divided by take-up, the share reached: 96.6%</td><td>+2.24</td><td>The effect on holders reached, if the reminder changes nothing for the others</td></tr>
-    <tr class="frag"><td>Per protocol: the unreached dropped</td><td>+2.69</td><td>No clear quantity: the arms now hold different holders</td></tr>
+    <tr><td><b><dfn data-term="intention to treat|intention-to-treat">Intention to treat</dfn></b>: all 60,000 as assigned</td><td class="frag" data-frag="a"><b>+2.17</b></td><td class="frag" data-frag="a">The effect of deciding to send reminders, failures included</td></tr>
+    <tr><td>Divided by take-up, the share reached: 96.6%</td><td class="frag" data-frag="b">+2.24</td><td class="frag" data-frag="b">The effect on holders reached, if the reminder changes nothing for the others</td></tr>
+    <tr><td>Per protocol: the unreached dropped</td><td class="frag" data-frag="c">+2.69</td><td class="frag" data-frag="c">No clear quantity: the arms now hold different holders</td></tr>
   </table>
   <div class="callout tip mt frag"><b>Partial take-up dilutes the effect. Dropping people biases it.</b></div>
-  <aside class="notes"><p>Lab 3.1, step 5. One press a row; before each, read the first column and ask what question the number answers. Press 1: intention to treat, the name for analysing everyone as assigned. Press 2: take-up is the share of the arm the reminder reached; dividing by it rescales the effect to the holders reached. Press 3: per protocol. Press 4: the rule. Solution run of lab 3.1. Intention to treat answers the director's question: what happens if the office decides to send reminders through this platform, with its failures. Take-up is the share of the arm that received the change: 28,932 of 29,946, or 96.6%. Dividing by it rescales the diluted effect to the holders reached, 2.17 / 0.966 = 2.24, and it rests on one assumption: the reminder does nothing for a holder it never reached. That holds here. For a training offer that 60% attend, an as-assigned effect of 3 points becomes 5 points for attenders, under the same assumption. DS-406 builds whole designs on this idea when nobody can be forced to use a service.</p></aside>
+  <aside class="notes"><p>Lab 3.1, step 5. The three analyses are visible. One press a row; before each, read the first column and ask what question the number answers. Press 1: the number of the first row and what it estimates; intention to treat is the name for analysing everyone as assigned. Press 2: take-up is the share of the arm the reminder reached; dividing by it rescales the effect to the holders reached. Press 3: per protocol, with no clear quantity behind its number. Press 4: the rule. Solution run of lab 3.1. Intention to treat answers the director's question: what happens if the office decides to send reminders through this platform, with its failures. Take-up is the share of the arm that received the change: 28,932 of 29,946, or 96.6%. Dividing by it rescales the diluted effect to the holders reached, 2.17 / 0.966 = 2.24, and it rests on one assumption: the reminder does nothing for a holder it never reached. That holds here. For a training offer that 60% attend, an as-assigned effect of 3 points becomes 5 points for attenders, under the same assumption. DS-406 builds whole designs on this idea when nobody can be forced to use a service.</p></aside>
 </section>
 
 <section class="slide" id="after-a-failed-check" data-lo="LO4" data-label="After a failed check">
@@ -355,12 +355,12 @@
       <div class="caption">Three A/A tests that dipped below 0.05 and came back.</div>
     </div>
     <ul class="bullets">
-      <li>Acting on a look, here stopping the first day p is below 0.05, is <dfn data-term="peeking|peek|optional stopping">peeking</dfn>.</li>
+      <li>Acting on a look, here stopping the first day p is below 0.05, is <dfn data-term="peeking|peek|optional stopping">peeking</dfn>, or optional stopping.</li>
       <li class="frag"><b>27.8%</b> of 1,000 A/A tests declare a win.</li>
-      <li class="frag">Half of those false wins are declared by day 5.</li>
+      <li class="frag">Half of those are declared by day 5.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Lab 3.3, step 2. The figure shows three A/A tests day by day. Before press 1 ask: how many of 1,000 A/A tests would declare a win under this rule? Press 1: 27.8%. Press 2: most of them early. Peeking is also called optional stopping. Looking is harmless. Acting on the look is the problem: stopping, extending or switching because of what was seen. The early days are the most dangerous: little data, large swings. Source for the mechanism and its remedies: Johari, Pekelis and Walsh, Always Valid Inference.</p></aside>
+  <aside class="notes"><p>Lab 3.3, step 2. The figure shows three A/A tests day by day. Before press 1 ask: how many of 1,000 A/A tests would declare a win under this rule? Press 1: 27.8%. Press 2: most of them early. Looking is harmless. Acting on the look is the problem: stopping, extending or switching because of what was seen. The early days are the most dangerous: little data, large swings. Source for the mechanism and its remedies: Johari, Pekelis and Walsh, Always Valid Inference.</p></aside>
 </section>
 
 <section class="slide" id="one-planned-look" data-lo="LO5" data-label="The correct procedure">
@@ -377,7 +377,7 @@
   <aside class="notes"><p>Before press 1 ask for a guess at four weekly looks. Press 1: 14.5%. Press 2: one look at the planned end gives back the 5.5% of the A/A slide. Press 3: the effect of an early stop is inflated too. Planned interim looks need methods that spend the 5% across them; they are in DS-302. The weekly figure is the stretch of lab 3.3. The safety look of the reminder test on day 14 read the guardrails only and could stop the test for harm, never for success; that asymmetry is why it does not inflate false wins of the primary metric.</p></aside>
 </section>
 
-<section class="slide" id="regression-to-the-mean" data-lo="LO5" data-label="Regression to the mean">
+<section class="slide" id="regression-to-the-mean" data-lo="LO5" data-label="The latest holders">
   <div class="kicker">A letter that does nothing</div>
   <h2>A letter to last year's latest holders</h2>
   <div class="cols cols-2">
@@ -411,12 +411,12 @@
   <h2>Three traps, three remedies</h2>
   <table class="t">
     <tr><th>Trap</th><th>False wins with the trap</th><th>With the remedy</th></tr>
-    <tr class="frag"><td>Peeking: 28 daily looks</td><td>27.8%</td><td>5.5% (one look at the planned end)</td></tr>
-    <tr class="frag"><td>Wrong unit: page views for applicants</td><td>34.0%</td><td>5.8% (analyse applicants)</td></tr>
-    <tr class="frag"><td>Regression to the mean: the latest 10%, before and after</td><td>100%</td><td>4.6% (randomise the chosen holders)</td></tr>
+    <tr><td>Peeking: 28 daily looks</td><td class="frag" data-frag="a">27.8%</td><td class="frag" data-frag="a">5.5% (one look at the planned end)</td></tr>
+    <tr><td>Wrong unit: page views for applicants</td><td class="frag" data-frag="b">34.0%</td><td class="frag" data-frag="b">5.8% (analyse applicants)</td></tr>
+    <tr><td>Regression to the mean: the latest 10%, before and after</td><td class="frag" data-frag="c">100%</td><td class="frag" data-frag="c">4.6% (randomise the chosen holders)</td></tr>
   </table>
   <div class="callout warn mt frag"><b>None of the three needs a wrong formula.</b> Testing many metrics is a fourth habit.</div>
-  <aside class="notes"><p>Lab 3.3, step 5. One press a trap; before each, ask the room for both numbers. Press 4: none needs a wrong formula; many metrics are a fourth habit of the same family. This table is the evidence of the fifth outcome. Each rate is a count over 1,000 simulated tests, with a 95% margin of about ±1.4 points near 5% and about ±3 points near 50%. Ask the room which of the three they have seen at work. Twenty metrics tested at 5% give at least one false win in 64% of tests (1 - 0.95 to the power 20); corrections for it are in DS-201, and DS-302 applies them to scorecards of many metrics.</p></aside>
+  <aside class="notes"><p>Lab 3.3, step 5. The three traps are visible. One press a trap; before each, ask the room for both numbers. Presses 1 to 3: the false-win rate with the trap and with its remedy, one row at a time. Press 4: none needs a wrong formula; many metrics are a fourth habit of the same family. This table is the evidence of the fifth outcome. Each rate is a count over 1,000 simulated tests, with a 95% margin of about ±1.4 points near 5% and about ±3 points near 50%. Ask the room which of the three they have seen at work. Twenty metrics tested at 5% give at least one false win in 64% of tests (1 - 0.95 to the power 20); corrections for it are in DS-201, and DS-302 applies them to scorecards of many metrics.</p></aside>
 </section>
 
 <section class="slide" id="where-regression-hides" data-lo="LO5 LO6" data-label="Where it hides">

@@ -72,7 +72,7 @@
   <aside class="notes"><p>Press 1: the coin, tossed per holder; a seeded coin can be audited, since the same seed gives the same arms. Press 2: the two groups, which the course calls arms; they match on every trait, not only organisation: old and new holders, every channel, apart from chance. Press 3: what remains after the change itself is chance, and chance has a size we can compute, the standard error. Press 4: the name, random assignment, and why it works: the coin does not know who is organised. Two things participants confuse: random sampling decides who is in the study; random assignment decides who gets what. This course is about the second; depth on the first is in DS-201.</p></aside>
 </section>
 
-<section class="slide" id="bias-is-not-noise" data-lo="LO1" data-label="Bias and noise">
+<section class="slide" id="bias-is-not-noise" data-lo="LO1" data-label="200 studies">
   <div class="kicker">200 repeated studies</div>
   <h2>Two comparisons, each repeated 200 times</h2>
   <table class="t">
@@ -92,12 +92,12 @@
   <h2>Three designs support three different claims</h2>
   <table class="t small">
     <tr><th>Design</th><th>Groups formed by</th><th>Claim it supports</th><th>At the office</th></tr>
-    <tr class="frag"><td><b><dfn>Randomised experiment</dfn></b></td><td>Chance alone</td><td>The change caused the difference, for the units tested</td><td>A seeded coin per holder; a slot lottery</td></tr>
-    <tr class="frag"><td><b><dfn>Quasi-experiment</dfn></b></td><td>A rule or a date nobody chose</td><td>Caused, <em>if</em> a stated assumption holds</td><td>A fee from 10 square metres; booking in six branches</td></tr>
-    <tr class="frag"><td><b><dfn>Observational comparison</dfn></b></td><td>People or managers chose</td><td>The groups differ; the study cannot say why</td><td>App users against the others; volunteer branches</td></tr>
+    <tr><td><b><dfn>Randomised experiment</dfn></b></td><td>Chance alone</td><td class="frag" data-frag="a">The change caused the difference, for the units tested</td><td class="frag" data-frag="a">A seeded coin per holder; a slot lottery</td></tr>
+    <tr><td><b><dfn>Quasi-experiment</dfn></b></td><td>A rule or a date nobody chose</td><td class="frag" data-frag="b">Caused, <em>if</em> a stated assumption holds</td><td class="frag" data-frag="b">A fee from 10 square metres; booking in six branches</td></tr>
+    <tr><td><b><dfn>Observational comparison</dfn></b></td><td>People or managers chose</td><td class="frag" data-frag="c">The groups differ; the study cannot say why</td><td class="frag" data-frag="c">App users against the others; volunteer branches</td></tr>
   </table>
   <div class="callout note mt frag"><b>Assignment makes the design, not intention.</b> A fairness lottery is still an experiment.</div>
-  <aside class="notes"><p>This table is the key of lab 1.1 in general form. One press a row; before each, read the second column and ask the room what claim such groups support. Press 1: the randomised experiment, chance alone. Press 2: the quasi-experiment, caused only if an assumption holds. Press 3: the observational comparison, which cannot say why. Press 4: assignment, not intention, makes the design. The course is about the first row. Rows two and three are taught so that participants can recognise them and say what they do not show; they are not taught as methods here.</p></aside>
+  <aside class="notes"><p>This table is the key of lab 1.1 in general form. The three designs and how their groups formed are visible. One press a row; before each, read the second column and ask the room what claim such groups support. Press 1: the claim and the example of the first row: chance alone supports a causal claim, for the units tested. Press 2: the second row: caused only if a stated assumption holds. Press 3: the third row: the groups differ, and the study cannot say why. Press 4: assignment, not intention, makes the design. The course is about the first row. Rows two and three are taught so that participants can recognise them and say what they do not show; they are not taught as methods here.</p></aside>
 </section>
 
 <section class="slide" id="quasi-rests-on-an-assumption" data-lo="LO1" data-label="The assumption">
@@ -384,14 +384,14 @@
     </ul>
     <div class="card c-teal frag"><h4>The paragraph</h4><p class="small mb0">"A two-proportion z-test and a 95% interval for the difference in on-time renewal. Holders are the unit, analysed as assigned. Subgroups by channel and prior lateness are exploratory."</p></div>
   </div>
-  <aside class="notes"><p>The first line names the test: a z-test for the difference of two shares, with its interval, so nobody picks a test later. Press 1: the unit of analysis is the unit of randomisation. Before press 2 ask: a holder whose reminder bounced, which arm does that holder count in? Press 2: as assigned, often called intention to treat. Explain it by its failure: if holders whom the reminder did not reach are dropped, they are dropped from one arm only, and those holders are not a random handful. Day 3, session 1, shows exactly this in the platform's export. Press 3: subgroups. Press 4: the paragraph as it stands on the page; its full wording also says that the exploratory subgroups are reported as exploratory, so nobody can later promote one of them to a finding.</p></aside>
+  <aside class="notes"><p>The first line names the test: a z-test for the difference of two shares, with its interval, so nobody picks a test later. Press 1: the unit of analysis is the unit of randomisation. Before press 2 ask: a holder whose reminder bounced, which arm does that holder count in? Press 2: as assigned, often called intention to treat. Explain it by its failure: if holders whom the reminder did not reach are dropped, they are dropped from one arm only, and those holders are not a random handful. Day 3, session 1, shows exactly this in the platform's export. Press 3: subgroups. Press 4: the paragraph, shortened from the page; its full wording also says that the exploratory subgroups are reported as exploratory, so nobody can later promote one of them to a finding.</p></aside>
 </section>
 
 <section class="slide" id="planned-checks" data-lo="LO2 LO4" data-label="Planned checks">
   <div class="kicker">Checks before the result</div>
   <h2>Two checks are promised before anyone reads the result</h2>
   <div class="cols cols-2">
-    <div class="card c-cyan frag"><h4>The counts</h4><p class="small mb0">A fair coin over 60,000 holders gives about 30,000 per arm. The <dfn data-term="sample ratio check|sample ratio">sample ratio check</dfn> tests the counts against 50/50 (chi-square) and fails below p = 0.001.</p></div>
+    <div class="card c-cyan frag"><h4>The counts</h4><p class="small mb0">A fair coin over 60,000 holders gives about 30,000 per arm. The <dfn data-term="sample ratio check|sample ratio">sample ratio check</dfn> tests the counts against 50/50 with a <dfn data-term="chi-square test|chi-square">chi-square test</dfn> and fails below p = 0.001.</p></div>
     <div class="card c-purple frag"><h4>The arms alike</h4><p class="small mb0">Arms that match on traits fixed before the test, such as channel and prior lateness, pass the <dfn data-term="balance check|balance">balance check</dfn>.</p></div>
   </div>
   <div class="callout tip mt frag"><b>Why promise them in advance?</b> A check run only when the result disappoints is a search for an excuse.</div>
@@ -424,11 +424,11 @@
       <li><b>C6 Guardrails:</b> metric, threshold, action</li>
     </ul>
     <ul class="bullets small frag">
-      <li><b>C7 Stop rule:</b> a fixed end, no stop for success</li>
+      <li><b>C7 Stop rule:</b> a fixed end, no early stop for success</li>
       <li><b>C8 Size and duration:</b> from the minimum effect; whole weeks and the month-end</li>
       <li><b>C9 Analysis plan:</b> test, interval, unit, as assigned</li>
       <li><b>C10 Checks:</b> sample ratio and balance, before the result</li>
-      <li><b>C11 Arms and fairness:</b> who, why withholding is fair, the group guardrail</li>
+      <li><b>C11 Arms and fairness:</b> who, why withholding is acceptable, the group guardrail</li>
       <li><b>C12 Data:</b> fields, pseudonymised keys, aggregate reporting</li>
     </ul>
   </div>

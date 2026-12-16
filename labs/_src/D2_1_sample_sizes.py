@@ -252,4 +252,4 @@ U.note(f"Checked: the formula result for 2 points, {n2:,} per arm, against the r
 #
 # ## Carry forward
 #
-# The capstone asks for this calculation on your case, with the formula result and its check by simulation. In the defence the assessor changes the minimum effect and you recompute.
+# The capstone asks for this calculation on your case, with the formula result and a simulation that checks it, drawn as power against sample size. In the defence the assessor changes the minimum effect and you recompute.
