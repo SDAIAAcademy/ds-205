@@ -3,7 +3,7 @@
 #
 # Before Day 1 · about two hours, with the reading.
 #
-# The course assumes three things, which DS-201 teaches in depth: you can compute a proportion and the difference of two, you can put an interval around each, and you can write a simulation loop with a seed. This notebook rehearses all three on 182 days of renewal notices from a municipal permits office in a fictional city, the case organisation of the course. The supervised entry quiz covers the same ground and is done without an assistant.
+# The course assumes three things, which DS-201 teaches in depth: you can compute a proportion and the difference of two, you can put an interval around each, and you can write a simulation loop with a seed. This notebook rehearses all three on 182 days of renewal notices from a municipal permits office in a fictional city, the case organisation of the course. The three questions at the end are a self-check, without marks.
 #
 # **AI policy.** AI-tutor, hints only: paste `tutor_instruction.md` into an assistant your Academy has approved. Better still, do it alone and see where you stand.
 #
@@ -173,7 +173,7 @@ U.check(0.92 < cov < 0.98, "the interval keeps its promise, within the counting 
 # %%
 U.note("Checked against formulas: the proportion, its standard error and the interval.",
        f"Checked by simulation: the spread of a sample proportion and the coverage of its interval, over {REPS} samples.",
-       "If any step took you more than twenty minutes, do it again with the solutions notebook before the entry quiz; DS-201 teaches these ideas in depth.")
+       "If any step took you more than twenty minutes, do it again with the solutions notebook before Day 1; DS-201 teaches these ideas in depth.")
 
 # %% [markdown]
 # ## Ready?

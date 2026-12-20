@@ -3,7 +3,7 @@
   "engine": "1",
   "id": "ds-205",
   "code": "DS-205",
-  "version": "2027.6.0",
+  "version": "2027.7.0",
   "lang": "en",
   "title": {
     "en": "Designing and Reading Experiments",
@@ -22,7 +22,7 @@
     "DS-201 Statistical Inference by Simulation",
     "Computes a proportion, a difference in means and a confidence interval",
     "Writes a simulation loop in Python or R",
-    "Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), before the supervised entry quiz",
+    "Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), with a short self-check",
     "Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md."
   ],
   "site": {

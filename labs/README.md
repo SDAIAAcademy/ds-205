@@ -42,7 +42,7 @@ Run `00_setup_check.ipynb` once before Day 1. It imports the libraries and reads
 
 Exercises are marked **✏️ Exercise** and raise `NotImplementedError` until you fill them in; the cell after each one then uses a stored reference result, so the rest of the notebook still runs. Complete reference versions are in `solutions/`. Cells marked **✱ Stretch** are optional. Self-checks print ✅ or ❌.
 
-**Assistant policy.** Quizzes, the classification of lab 1.1, the two pre-registration labs (1.2 and 1.4), the first pass of the sample size (lab 2.1, steps 1 to 3) and of the analysis (lab 3.2, steps 1 to 3) and the flaw-finding of lab 3.4 are done without an assistant. In the simulation labs and the stretch items the tutor instruction may hint one step at a time; it never writes the simulation and never chooses a design. The capstone is open to an assistant and is defended live.
+**Assistant policy.** The classification of lab 1.1, the two pre-registration labs (1.2 and 1.4), the first pass of the sample size (lab 2.1, steps 1 to 3) and of the analysis (lab 3.2, steps 1 to 3) and the flaw-finding of lab 3.4 are done without an assistant. In the simulation labs and the stretch items the tutor instruction may hint one step at a time; it never writes the simulation and never chooses a design. The capstone is open to an assistant and is defended live.
 
 ## The case study: a municipal permits office
 

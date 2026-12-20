@@ -50,16 +50,16 @@ All data are synthetic and generated with a fixed seed by `labs/prepare_data.py`
 
 ## How the course is organised
 
-- **Pre-work**, about two hours: `labs/P0_prework_proportions_simulation.ipynb` rehearses proportions, intervals and a simulation loop before the supervised entry quiz.
+- **Pre-work**, about two hours: `labs/P0_prework_proportions_simulation.ipynb` rehearses proportions, intervals and a simulation loop, with a short self-check.
 - **Three teaching days** of four sessions. Each session has about 25 minutes of teaching, one checkpoint and a 25-minute lab that starts from supplied files and has a complete solution.
 - **A capstone day**: each participant defends one design choice of a design and analysis pack.
 - **A follow-up task**, tracked by the trainer: the design checklist applied to one real or planned experiment at work (`labs/followup/README.md`).
 
 Every design in the course states who is in each arm, why withholding the change from the other arm is acceptable, how log data are minimised and which guardrail stops the test if a group is harmed.
 
-**Assistant policy.** Supervised checks and the first pass of each sample-size and analysis step are done without an assistant. For simulation code a tutor instruction that only hints may be used (`labs/tutor_instruction.md`). The capstone is open to an assistant and is defended live without one.
+**Assistant policy.** The first pass of each sample-size and analysis step is done without an assistant. For simulation code a tutor instruction that only hints may be used (`labs/tutor_instruction.md`). The capstone is open to an assistant and is defended live without one.
 
-**Assessment.** A supervised entry quiz and exit check done without an assistant (20%), the capstone pack marked on the rubric below (60%) and the live defence of one design choice (20%). Passing takes 70% overall and at least 60% on both the capstone rubric and the supervised check. The certificate is a certificate of completion with assessed work.
+**Assessment.** The capstone pack marked on the rubric below (75%) and the live defence of one design choice (25%). Passing takes 70% overall and at least 60% on the capstone rubric. The practice questions are a self-check without marks. The certificate is a certificate of completion with assessed work.
 
 The next course is DS-302 Online Experiments and A/B Testing, which adds variance reduction, sequential tests and designs for marketplaces.
 
