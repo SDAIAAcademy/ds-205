@@ -1,5 +1,14 @@
 # Changes
 
+## 2027.5.0 (2026-12-20)
+
+Speaker notes only: seven questions no longer ask for an answer the room can already read, and two pointers to Day 3 are corrected. No slide text, lab, data or answer key changed.
+
+- Changed, day 1: `rows-are-not-units` recalls the 21 staff pools and asks how many visits stand behind each; `data-paragraph` asks how the office keeps holders unidentifiable, since the heading says that it does.
+- Changed, day 2: `what-drives-the-size` walks through the inputs shown in the code and asks which one is the director's to discuss; `size-reached-on-day-nine` recalls the 9 days of session 1 and asks which weekdays the test has seen twice.
+- Changed, day 3: `checks-before-result` asks why the result comes last; `after-a-failed-check` shows its first step without asking; `finding-nobody-wanted` asks what happens to the redesign's lead on the devices logged in both arms.
+- Fixed, day 2: `visit-level-analysis` calls the wrong unit one of the three traps of Day 3, not the first; `false-positives-by-count` says that Day 3 simulates daily looks and only names many metrics.
+
 ## 2027.4.0 (2026-12-16)
 
 Teaching standard of 15 Dec 2026: the course stands alone, every term is introduced before it is used, and slides reveal in speaking order.

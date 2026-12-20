@@ -77,7 +77,7 @@
       <li class="frag">Only the third is the director's to discuss.</li>
     </ul>
   </div>
-  <aside class="notes"><p>Participants write this function themselves in lab 2.1, step 2, without an assistant. Do not derive it. Ask the room which inputs they expect before press 1. Press 1: the error rates, how sure you want to be. Press 2: the spread, how noisy the outcome is. Press 3: the minimum effect, how small a difference you must see; it is squared. Press 4: the only input the director discusses. The function returns units per arm, and the unit is whatever was randomised.</p></aside>
+  <aside class="notes"><p>Participants write this function themselves in lab 2.1, step 2, without an assistant. Do not derive it. The inputs can be read in the code, so walk through them with presses 1 to 3. Press 1: the error rates, how sure you want to be. Press 2: the spread, how noisy the outcome is. Press 3: the minimum effect, how small a difference you must see; it is squared. Before press 4 ask: which of the three is the director's to discuss? Press 4: only the minimum effect. The function returns units per arm, and the unit is whatever was randomised.</p></aside>
 </section>
 
 <section class="slide" id="size-for-two-points" data-lo="LO3" data-label="The reminder's size">
@@ -312,7 +312,7 @@ power_sim(U.rng(22), 9187,
     </ul>
   </div>
   <div class="callout warn mt frag"><b>What goes wrong.</b> "Significant" is read as "true". Test twenty useless ideas at 5% and you adopt one.</div>
-  <aside class="notes"><p>Lab 2.2, step 5: the same simulation with the true effect set to zero. Ask for a guess before press 1. Press 1: 5.3%. Press 2: the level chosen. Press 3: the three conditions it holds under. Press 4: the misreading. Solution run of lab 2.2 with seed 27; the counting error near 5% over 1,000 tests is ±1.4 points. A test with no true effect is called an A/A test: both arms get the same thing. Day 3, session 3, runs a thousand of them under three bad habits.</p><p>Tomorrow participants break each of the three conditions (one analysis, one metric, one moment) and count again.</p></aside>
+  <aside class="notes"><p>Lab 2.2, step 5: the same simulation with the true effect set to zero. Ask for a guess before press 1. Press 1: 5.3%. Press 2: the level chosen. Press 3: the three conditions it holds under. Press 4: the misreading. Solution run of lab 2.2 with seed 27; the counting error near 5% over 1,000 tests is ±1.4 points. A test with no true effect is called an A/A test: both arms get the same thing. Day 3, session 3, runs a thousand of them under three bad habits.</p><p>Tomorrow participants break one of the three conditions, one moment, by looking every day, and count again. Testing many metrics is only named tomorrow, not simulated.</p></aside>
 </section>
 
 <section class="slide" id="when-the-formula-ends" data-lo="LO3" data-label="Why simulate">
@@ -404,7 +404,7 @@ power_sim(U.rng(22), 9187,
     </ul>
   </div>
   <div class="callout tip mt frag"><b>Analyse what you randomised.</b> One rate per branch, 24 numbers.</div>
-  <aside class="notes"><p>Lab 2.3, step 4. The tempting repair is "we have 10,888 visits, use them all". Before press 1 ask: with no effect at all, how often would the visit-level test say "significant"? Press 1: 68.9%. Press 2: why. Press 3: not more powerful, wrong. Press 4: the rule. Solution run of lab 2.3: branches randomised, no true effect, a two-proportion z-test on pooled visits. This is the first of tomorrow's three traps, met a day early. Methods that analyse individual rows while respecting clusters exist (cluster-robust standard errors, mixed models); with 24 clusters the branch-level t-test is the plain and safe choice.</p><p>The luck in question is which branches happened to land in which arm.</p></aside>
+  <aside class="notes"><p>Lab 2.3, step 4. The tempting repair is "we have 10,888 visits, use them all". Before press 1 ask: with no effect at all, how often would the visit-level test say "significant"? Press 1: 68.9%. Press 2: why. Press 3: not more powerful, wrong. Press 4: the rule. Solution run of lab 2.3: branches randomised, no true effect, a two-proportion z-test on pooled visits. This is one of tomorrow's three traps, met a day early. Methods that analyse individual rows while respecting clusters exist (cluster-robust standard errors, mixed models); with 24 clusters the branch-level t-test is the plain and safe choice.</p><p>The luck in question is which branches happened to land in which arm.</p></aside>
 </section>
 
 <section class="slide" id="pairing-recovers-power" data-lo="LO3" data-label="Pairing">
@@ -593,7 +593,7 @@ power_sim(U.rng(22), 9187,
     </ul>
     <div class="card c-coral frag"><h4>What a 9-day test would estimate</h4><p class="small mb0">The reminder's effect for holders notified in early September, Sundays and Mondays counted twice. Nobody asked that.</p></div>
   </div>
-  <aside class="notes"><p>Lab 2.4, step 2. Ask for a guess before press 1. Press 1: day 9. Press 2: which days it has seen. Press 3: what such a test would estimate. The forecast is the mean of each weekday on days before the 26th, times the month-end factor from the 26th. It is deliberately simple; the point is the calendar, not the forecast.</p></aside>
+  <aside class="notes"><p>Lab 2.4, step 2. Session 1 gave about 9 days of average traffic. Press 1: the forecast agrees, day 9. Before press 2 ask: starting on Sunday 6 September, which weekdays has the test seen twice by day 9, and has it seen the month-end? Press 2: the days it has seen. Press 3: what such a test would estimate. The forecast is the mean of each weekday on days before the 26th, times the month-end factor from the 26th. It is deliberately simple; the point is the calendar, not the forecast.</p></aside>
 </section>
 
 <section class="slide" id="whole-cycles" data-lo="LO3" data-label="Whole cycles">
