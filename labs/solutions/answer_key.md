@@ -19,9 +19,10 @@ simulated shares.
 | Page views of one applicant resemble each other | `data/form_pages.csv` | lab 1.3 (busiest tenth: 28.8% of rows), lab 3.3 (34.0% false wins), lab 3.4 (p = 0.0002 by page view, 0.25 by applicant) |
 | Seven flaws in the write-up, three absent ones in the catalogue | `data/writeup_form.md`, `data/writeup_form_key.json` | lab 3.4 |
 
-The form test's data are the first generator draw in which the page-level test crosses 0.05
-between days 8 and 11 while the applicant-level test does not (draw 68; draws 40 to 67 did not
-fit). The write-up's story needs such a draw; say so if a participant asks how likely it was.
+The form test's data are the first generator draw in which, counting from day 8, the first
+page-level p below 0.05 comes by day 11 while the applicant-level test is not significant (draw 68;
+draws 40 to 67 did not fit). In this draw the author stopped on day 8; the page-level p had already
+been below 0.05 on each of days 1 to 6. The write-up's story needs such a draw; say so if a participant asks how likely it was.
 
 ## Expected numbers, lab by lab (full mode)
 

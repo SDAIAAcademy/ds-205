@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.5.0"
+version: "2027.6.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-205/index.html"
@@ -15,7 +15,7 @@ Data Science Track · 3 teaching days + capstone day · 21 hours · Level 200
 
 Design a randomised experiment a public office can act on, size it, check it and read its result without fooling yourself
 
-Participants design randomised experiments for a fictional municipal permits office and read the results without fooling themselves. They turn a decision question into a pre-registration with a hypothesis, primary and guardrail metrics, a stop rule and a unit of randomisation, compute sample size by formula and by simulation, analyse a synthetic experiment log, check that randomisation worked, and measure how peeking, many metrics and a mismatched unit inflate false wins. Variance reduction and sequential tests are left to DS-302.
+Participants design randomised experiments for a fictional municipal permits office and read the results without fooling themselves. They turn a decision question into a pre-registration with a hypothesis, primary and guardrail metrics, a stop rule and a unit of randomisation, compute sample size by formula and by simulation, analyse a synthetic experiment log, check that randomisation worked, and measure how peeking, a mismatched unit and the choice of extreme units inflate false wins. Variance reduction and sequential tests are left to DS-302.
 
 **Who it is for:** Practitioners. Graduates and early-career analysts who have completed the FN courses or passed the placement test, and analysts moving into data science.
 
@@ -178,4 +178,4 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 
 SDAIA Academy · Data Science Track · Designing and Reading Experiments
 
-Course version 2027.5.0 · engine 1.1.1 · built 2026-12-20 · commit afadd1f
+Course version 2027.6.0 · engine 1.1.2 · built 2026-12-20 · commit 67329bf

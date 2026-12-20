@@ -1,10 +1,10 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:35:22Z",
-    "version": "2027.5.0",
-    "commit": "afadd1f"
+    "at": "2026-12-20T07:10:21Z",
+    "version": "2027.6.0",
+    "commit": "67329bf"
   },
   "lang": "en",
   "dir": "ltr",
@@ -1158,7 +1158,7 @@
       "n": 41,
       "session": 4,
       "title": "Which decision does the evidence support?",
-      "text": "Checkpoint Which decision does the evidence support? A randomised test of an appointment text in the city's eight clinics, analysed as pre-registered: missed appointments fell 1.9 points (0.4 to 3.4); minimum effect 1.5. The write-up recommends it \"for all clinics, and for vaccination reminders too\". What do you write? Reject the write-up: the claim goes beyond the evidence Adopt the text for appointments in the eight clinics; test vaccination reminders separately Accept the recommendation as written: the test was sound Ask for a longer test before deciding anything",
+      "text": "Checkpoint Which decision does the evidence support? A randomised test of an appointment text in the city's eight clinics, analysed as pre-registered: missed appointments fell 1.9 points (0.4 to 3.4); minimum effect 1.5. The write-up recommends it \"for all clinics, and for vaccination reminders too\". What do you write? Reject the write-up: the claim goes beyond the evidence Adopt the text for appointments in the eight clinics; test vaccination reminders separately Accept the recommendation as written: the test was sound Ask for more data: the interval includes zero",
       "href": "../slides/day3.html#check-supported-decision"
     },
     {

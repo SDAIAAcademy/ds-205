@@ -53,7 +53,7 @@
       "scored": true,
       "timer": 30,
       "displayMode": "full",
-      "explanation": "Only the lottery lets chance decide which branches change. The other three compare groups that chose or periods that differ.",
+      "explanation": "Only the lottery lets chance decide which branches change.",
       "misconceptions": [
         "Managers who ask for evening opening differ from the others, and so do their branches: the groups chose",
         "",
@@ -63,8 +63,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 13
     },
     {
@@ -99,8 +99,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 22
     },
     {
@@ -135,8 +135,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 31
     },
     {
@@ -171,8 +171,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 40
     },
     {
@@ -207,8 +207,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 3
     },
     {
@@ -243,8 +243,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 14
     },
     {
@@ -279,8 +279,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 23
     },
     {
@@ -315,8 +315,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 32
     },
     {
@@ -351,8 +351,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 41
     },
     {
@@ -387,8 +387,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 3
     },
     {
@@ -423,8 +423,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 13
     },
     {
@@ -459,8 +459,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 22
     },
     {
@@ -495,8 +495,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 32
     },
     {
@@ -507,7 +507,7 @@
         "Reject the write-up: the claim goes beyond the evidence",
         "Adopt the text for appointments in the eight clinics; test vaccination reminders separately",
         "Accept the recommendation as written: the test was sound",
-        "Ask for a longer test before deciding anything"
+        "Ask for more data: the interval includes zero"
       ],
       "key": {
         "indices": [
@@ -526,13 +526,13 @@
         "Throws out a sound result because the recommendation overreaches",
         "",
         "Accepts an extension to a different message and purpose that nobody tested",
-        "Asks for more data although the estimate meets the minimum and the analysis was as planned"
+        "The interval, 0.4 to 3.4, lies above zero, and the estimate meets the minimum"
       ],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 41
     },
     {
@@ -567,8 +567,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 10
     },
     {
@@ -603,8 +603,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 9
     },
     {
@@ -639,8 +639,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 11
     },
     {
@@ -675,8 +675,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 10
     },
     {
@@ -711,8 +711,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 12
     },
     {
@@ -747,8 +747,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 16
     },
     {
@@ -783,8 +783,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 19
     },
     {
@@ -819,8 +819,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 20
     },
     {
@@ -855,8 +855,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 26
     },
     {
@@ -891,8 +891,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 34
     },
     {
@@ -902,7 +902,7 @@
       "options": [
         "Write the decision the result will change",
         "Choose one primary metric and its minimum effect",
-        "Choose the unit of randomisation",
+        "Choose the unit to randomise, on which that metric will be measured",
         "Compute the sample size and the duration",
         "Have someone else review the page",
         "Assign the first unit"
@@ -915,13 +915,13 @@
       "scored": true,
       "timer": 75,
       "displayMode": "full",
-      "explanation": "The decision comes first because everything else serves it; the metric and minimum effect come before the size because the size depends on them; the review comes before the first unit is assigned, never after.",
+      "explanation": "The decision comes first because everything else serves it; the metric comes before the unit because each unit must give a value of it; the metric and minimum effect come before the size because the size depends on them; the review comes before the first unit is assigned, never after.",
       "misconceptions": [],
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 38
     },
     {
@@ -956,8 +956,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 6
     },
     {
@@ -992,8 +992,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 7
     },
     {
@@ -1017,8 +1017,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "unit": "days",
       "slide": 8
     },
@@ -1054,8 +1054,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 17
     },
     {
@@ -1079,8 +1079,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 27
     },
     {
@@ -1115,8 +1115,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 31
     },
     {
@@ -1151,8 +1151,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 30
     },
     {
@@ -1187,8 +1187,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 39
     },
     {
@@ -1223,8 +1223,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 40
     },
     {
@@ -1259,8 +1259,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 6
     },
     {
@@ -1295,8 +1295,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 11
     },
     {
@@ -1320,8 +1320,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "unit": "points",
       "slide": 16
     },
@@ -1357,8 +1357,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 18
     },
     {
@@ -1393,8 +1393,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 19
     },
     {
@@ -1419,7 +1419,7 @@
       "scored": true,
       "timer": 75,
       "displayMode": "full",
-      "explanation": "The claim is about a difference between subgroups, and that difference (1.7 points) has its own, wide interval that includes zero. The two intervals overlap almost entirely.",
+      "explanation": "The claim is about a difference between subgroups, and that difference (1.7 points) has its own, wide interval that includes zero. The two intervals share the range 0.2 to 2.9.",
       "misconceptions": [
         "Treats 'significant in one, not in the other' as evidence of a difference",
         "Removes the subgroup question in place of answering it",
@@ -1429,8 +1429,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 20
     },
     {
@@ -1465,8 +1465,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 29
     },
     {
@@ -1501,8 +1501,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 27
     },
     {
@@ -1537,8 +1537,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 37
     },
     {
@@ -1573,8 +1573,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 38
     },
     {
@@ -1609,8 +1609,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 40
     },
     {
@@ -1645,8 +1645,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 7
     },
     {
@@ -1681,8 +1681,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 19
     },
     {
@@ -1717,8 +1717,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 29
     },
     {
@@ -1754,8 +1754,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 38
     },
     {
@@ -1790,8 +1790,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 9
     },
     {
@@ -1826,8 +1826,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 7
     },
     {
@@ -1862,8 +1862,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 12
     },
     {
@@ -1898,8 +1898,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 19
     },
     {
@@ -1934,8 +1934,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 27
     },
     {
@@ -1970,8 +1970,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 38
     },
     {
@@ -2007,8 +2007,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 9
     },
     {
@@ -2043,8 +2043,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 11
     },
     {
@@ -2079,8 +2079,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 18
     },
     {
@@ -2115,8 +2115,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 26
     },
     {
@@ -2151,8 +2151,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 28
     },
     {
@@ -2187,8 +2187,8 @@
       "liveContext": false,
       "basis": "best",
       "confidence": true,
-      "createdAt": 1797730522000,
-      "updatedAt": 1797730522000,
+      "createdAt": 1797750621000,
+      "updatedAt": 1797750621000,
       "slide": 39
     }
   ]

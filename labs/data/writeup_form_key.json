@@ -22,7 +22,7 @@
   },
   {
    "flaw": "short_run",
-   "meaning": "The run covers no whole weekly cycle or month-end, and first-week behaviour may fade"
+   "meaning": "The run covers too few whole weekly cycles or no month-end, and first-week behaviour may fade"
   },
   {
    "flaw": "overclaim",
@@ -57,8 +57,8 @@
   {
    "flaw": "peeking",
    "present": true,
-   "where": "What we did: watched every morning, stopped on the first significant day",
-   "consequence": "Stopping at the first p below 0.05 among 8 daily looks gives a false-win rate far above 5% when nothing differs (lab 3.3 measures it)."
+   "where": "What we did: watched every morning, stopped on a significant day",
+   "consequence": "With 8 daily looks, stopping on a day when p is below 0.05 gives a false-win rate far above 5% when nothing differs (lab 3.3 measures it)."
   },
   {
    "flaw": "ratio_mismatch",

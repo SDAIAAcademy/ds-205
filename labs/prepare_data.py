@@ -201,7 +201,7 @@ def form_pages_once(k: int):
             rows.append((key[i], arm[i], int(day[i]), device[i], kind[i], j + 1, int(pages[j]), int(errs[j]), int(done[i])))
     df = pd.DataFrame(rows, columns=["applicant_key", "arm", "day", "device", "applicant_type", "page_view", "page", "validation_error", "completed"])
 
-    # the author looked every day and stopped at the first day (from day 6) with a page-level p below 0.05
+    # the author looked every day and stopped at the first day (from day 8) with a page-level p below 0.05
     stop, daily = None, []
     for d in range(1, planned_days + 1):
         s = df[df["day"] <= d]
@@ -221,7 +221,7 @@ def form_pages_once(k: int):
 
 
 def form_pages():
-    """The write-up's story needs a draw in which the page-level test crosses 0.05 between days 8 and 11
+    """The write-up's story needs a draw in which, counting from day 8, the first page-level p below 0.05 comes by day 11
     while the applicant-level test does not. Draws 40 to 67 did not fit; draw 68 is the first that does,
     and the search starts there so that a rebuild takes a minute."""
     for k in range(68, 140):
@@ -266,7 +266,7 @@ FLAWS = [
     ("peeking", "The result was checked repeatedly and the test stopped when it turned significant"),
     ("ratio_mismatch", "The arms are not the size the design promised, and units are missing from one arm"),
     ("many_comparisons", "Many metrics or subgroups were examined and the best ones reported"),
-    ("short_run", "The run covers no whole weekly cycle or month-end, and first-week behaviour may fade"),
+    ("short_run", "The run covers too few whole weekly cycles or no month-end, and first-week behaviour may fade"),
     ("overclaim", "The recommendation reaches beyond the units, the metric or the period that were tested"),
     ("no_control", "There is no concurrent control group"),
     ("not_random", "Assignment was not random"),
@@ -323,8 +323,8 @@ this month. We estimate at least 9,000 more completed applications a year.
          },
         {"flaw": "wrong_unit", "present": True, "where": "Results, first bullet: a z-test on page views",
          "consequence": "Applicants were randomised and each produced many page views that resemble each other. Counting page views as independent makes the standard error too small. At the applicant level the difference in errors is not significant."},
-        {"flaw": "peeking", "present": True, "where": "What we did: watched every morning, stopped on the first significant day",
-         "consequence": f"Stopping at the first p below 0.05 among {stop} daily looks gives a false-win rate far above 5% when nothing differs (lab 3.3 measures it)."},
+        {"flaw": "peeking", "present": True, "where": "What we did: watched every morning, stopped on a significant day",
+         "consequence": f"With {stop} daily looks, stopping on a day when p is below 0.05 gives a false-win rate far above 5% when nothing differs (lab 3.3 measures it)."},
         {"flaw": "ratio_mismatch", "present": True, "where": "Results table, first row, and the last bullet",
          "consequence": "A fair coin does not produce these two counts. No applicant on an old mobile browser is logged in the redesigned arm: the form failed for them. The arms no longer hold comparable applicants, and the missing ones make more errors."},
         {"flaw": "many_comparisons", "present": True, "where": "Results, third bullet: 14 metrics and the best subgroup",
@@ -573,7 +573,7 @@ PREREG = {
     "withholding": "Nobody loses a service they have today: the control arm gets the current notice. The reminder is untested, so giving it to half of the holders for 28 days is how the office learns whether it helps.",
     "primary_metric": {"name": "on-time renewal", "definition": "the share of holders who renew on or before the expiry date of the permit named in the notice"},
     "minimum_effect": 0.02,
-    "minimum_effect_reason": "Below 2 points the late fees avoided do not cover the cost of the messages and of the complaints they bring.",
+    "minimum_effect_reason": "Below 2 points the late renewals avoided do not cover the cost of the messages and of the complaints they bring.",
     "secondary_metrics": ["counter visits within 30 days of the notice"],
     "guardrails": [
         {"metric": "complaint rate", "threshold": 0.005, "action": "stop the test if the reminder arm exceeds control by more than this, and review the wording"},

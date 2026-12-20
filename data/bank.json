@@ -6,7 +6,7 @@
     "code": "DS-205",
     "title": "Designing and Reading Experiments",
     "lang": "en",
-    "version": "2027.5.0"
+    "version": "2027.6.0"
   },
   "questions": [
     {
@@ -22,7 +22,7 @@
       "correct": [
         1
       ],
-      "explanation": "Only the lottery lets chance decide which branches change. The other three compare groups that chose or periods that differ.",
+      "explanation": "Only the lottery lets chance decide which branches change.",
       "misconceptions": [
         "Managers who ask for evening opening differ from the others, and so do their branches: the groups chose",
         "",
@@ -405,7 +405,7 @@
         "Reject the write-up: the claim goes beyond the evidence",
         "Adopt the text for appointments in the eight clinics; test vaccination reminders separately",
         "Accept the recommendation as written: the test was sound",
-        "Ask for a longer test before deciding anything"
+        "Ask for more data: the interval includes zero"
       ],
       "correct": [
         1
@@ -415,7 +415,7 @@
         "Throws out a sound result because the recommendation overreaches",
         "",
         "Accepts an extension to a different message and purpose that nobody tested",
-        "Asks for more data although the estimate meets the minimum and the analysis was as planned"
+        "The interval, 0.4 to 3.4, lies above zero, and the estimate meets the minimum"
       ],
       "lo": [
         "LO6"
@@ -744,12 +744,12 @@
       "options": [
         "Write the decision the result will change",
         "Choose one primary metric and its minimum effect",
-        "Choose the unit of randomisation",
+        "Choose the unit to randomise, on which that metric will be measured",
         "Compute the sample size and the duration",
         "Have someone else review the page",
         "Assign the first unit"
       ],
-      "explanation": "The decision comes first because everything else serves it; the metric and minimum effect come before the size because the size depends on them; the review comes before the first unit is assigned, never after.",
+      "explanation": "The decision comes first because everything else serves it; the metric comes before the unit because each unit must give a value of it; the metric and minimum effect come before the size because the size depends on them; the review comes before the first unit is assigned, never after.",
       "misconceptions": [],
       "lo": [
         "LO2"
@@ -1176,7 +1176,7 @@
       "correct": [
         2
       ],
-      "explanation": "The claim is about a difference between subgroups, and that difference (1.7 points) has its own, wide interval that includes zero. The two intervals overlap almost entirely.",
+      "explanation": "The claim is about a difference between subgroups, and that difference (1.7 points) has its own, wide interval that includes zero. The two intervals share the range 0.2 to 2.9.",
       "misconceptions": [
         "Treats 'significant in one, not in the other' as evidence of a difference",
         "Removes the subgroup question in place of answering it",

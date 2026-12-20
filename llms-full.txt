@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.5.0"
+version: "2027.6.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -12,7 +12,7 @@ source: "https://sdaiaacademy.github.io/ds-205/"
 
 Design a randomised experiment a public office can act on, size it, check it and read its result without fooling yourself
 
-Participants design randomised experiments for a fictional municipal permits office and read the results without fooling themselves. They turn a decision question into a pre-registration with a hypothesis, primary and guardrail metrics, a stop rule and a unit of randomisation, compute sample size by formula and by simulation, analyse a synthetic experiment log, check that randomisation worked, and measure how peeking, many metrics and a mismatched unit inflate false wins. Variance reduction and sequential tests are left to DS-302.
+Participants design randomised experiments for a fictional municipal permits office and read the results without fooling themselves. They turn a decision question into a pre-registration with a hypothesis, primary and guardrail metrics, a stop rule and a unit of randomisation, compute sample size by formula and by simulation, analyse a synthetic experiment log, check that randomisation worked, and measure how peeking, a mismatched unit and the choice of extreme units inflate false wins. Variance reduction and sequential tests are left to DS-302.
 
 - **Audience:** Practitioners. Graduates and early-career analysts who have completed the FN courses or passed the placement test, and analysts moving into data science.
 - **Prerequisites:** DS-201 Statistical Inference by Simulation; Computes a proportion, a difference in means and a confidence interval; Writes a simulation loop in Python or R; Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), before the supervised entry quiz; Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
@@ -1515,7 +1515,7 @@ Course map: Day 3 of 3, session 4 of 4
 - A. Reject the write-up: the claim goes beyond the evidence
 - B. Adopt the text for appointments in the eight clinics; test vaccination reminders separately
 - C. Accept the recommendation as written: the test was sound
-- D. Ask for a longer test before deciding anything
+- D. Ask for more data: the interval includes zero
 
 #### [day3#lab-3-4] Review a write-up
 

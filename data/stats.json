@@ -1,17 +1,17 @@
 {
   "v": 1,
-  "engine": "1.1.1",
+  "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T01:35:22Z",
-    "version": "2027.5.0",
-    "commit": "afadd1f"
+    "at": "2026-12-20T07:10:21Z",
+    "version": "2027.6.0",
+    "commit": "67329bf"
   },
   "lang": "en",
   "dir": "ltr",
   "totals": {
     "decks": 4,
     "slides": 142,
-    "words": 10419,
+    "words": 10408,
     "notes": 130,
     "notes_ratio": 0.92,
     "activities": 14,
@@ -53,7 +53,7 @@
       "label": "Day 1",
       "title": "Design",
       "slides": 43,
-      "words": 3309,
+      "words": 3298,
       "notes": 39,
       "notes_ratio": 0.91,
       "activities": 4,
@@ -93,7 +93,7 @@
           "label": "Session 1",
           "title": "Which claims need an experiment",
           "slides": 11,
-          "words": 932,
+          "words": 921,
           "notes": 10,
           "notes_ratio": 0.91,
           "activities": 1,

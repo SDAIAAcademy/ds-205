@@ -237,7 +237,7 @@ def prereg_check(r: dict, items=None, quiet: bool = False) -> dict:
     """The mechanical half of the reviewer's checklist: is each part there and specific?
 
     It cannot judge whether the choices are wise: that is the neighbour's review. `items` limits
-    the check to some checklist ids, as in lab 1.2, which writes C1, C2, C4 to C7 and C11.
+    the check to some checklist ids, as in lab 1.2, which checks C1, C2 and C4 to C7.
     """
     g = r.get("guardrails") or []
     primary = r.get("primary_metric")

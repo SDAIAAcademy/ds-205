@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.5.0"
+version: "2027.6.0"
 deck: "day3"
 day: 3
 language: "en"
@@ -482,7 +482,7 @@ Course map: Day 3 of 3, session 4 of 4
 - A. Reject the write-up: the claim goes beyond the evidence
 - B. Adopt the text for appointments in the eight clinics; test vaccination reminders separately
 - C. Accept the recommendation as written: the test was sound
-- D. Ask for a longer test before deciding anything
+- D. Ask for more data: the interval includes zero
 
 #### [day3#lab-3-4] Review a write-up
 
