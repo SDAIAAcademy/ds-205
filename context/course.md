@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.6.0"
+version: "2027.7.0"
 scope: "course"
 language: "en"
 view: "trainee"
@@ -15,7 +15,7 @@ Design a randomised experiment a public office can act on, size it, check it and
 Participants design randomised experiments for a fictional municipal permits office and read the results without fooling themselves. They turn a decision question into a pre-registration with a hypothesis, primary and guardrail metrics, a stop rule and a unit of randomisation, compute sample size by formula and by simulation, analyse a synthetic experiment log, check that randomisation worked, and measure how peeking, a mismatched unit and the choice of extreme units inflate false wins. Variance reduction and sequential tests are left to DS-302.
 
 - **Audience:** Practitioners. Graduates and early-career analysts who have completed the FN courses or passed the placement test, and analysts moving into data science.
-- **Prerequisites:** DS-201 Statistical Inference by Simulation; Computes a proportion, a difference in means and a confidence interval; Writes a simulation loop in Python or R; Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), before the supervised entry quiz; Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
+- **Prerequisites:** DS-201 Statistical Inference by Simulation; Computes a proportion, a difference in means and a confidence interval; Writes a simulation loop in Python or R; Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), with a short self-check; Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
 - **Case study:** A municipal permits office: The case organisation is a municipal permits office in a fictional city (مكتب للتصاريح البلدية في مدينة خيالية) that issues resident parking, market stall, outdoor seating and building works permits. Its director wants three changes tested before they are adopted: a reminder message for renewals, a redesigned online form and a new way of serving visitors at the counters of 24 branches. All data are synthetic and generated with a fixed seed: 26 weeks of notice traffic with a weekly cycle and a month-end peak, a reminder test on 60,000 notices over 28 days whose platform export has a planted fault, a form test logged page view by page view, and four baseline weeks of counter visits in branches of which three pairs share staff. Participants work as the office's junior analyst; holders, applicants and visitors appear only as pseudonymised keys and every result is reported in aggregate.
 
 ## Outcomes

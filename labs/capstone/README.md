@@ -60,5 +60,4 @@ the duration.
 
 Assistant policy: open (AI-full) for the work. The defence is yours alone.
 
-The capstone pack counts for 60% of the course mark and the live defence for 20%; the
-supervised entry quiz and exit check make up the remaining 20%.
+The capstone pack counts for 75% of the course mark and the live defence for 25%.

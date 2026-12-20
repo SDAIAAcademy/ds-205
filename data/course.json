@@ -2,9 +2,9 @@
   "v": 1,
   "engine": "1.1.2",
   "build": {
-    "at": "2026-12-20T07:10:21Z",
-    "version": "2027.6.0",
-    "commit": "67329bf"
+    "at": "2026-12-20T13:47:44Z",
+    "version": "2027.7.0",
+    "commit": "df53579"
   },
   "lang": "en",
   "dir": "ltr",
@@ -15,7 +15,7 @@
   "course": {
     "id": "ds-205",
     "code": "DS-205",
-    "version": "2027.6.0",
+    "version": "2027.7.0",
     "title": "Designing and Reading Experiments",
     "tagline": "Design a randomised experiment a public office can act on, size it, check it and read its result without fooling yourself",
     "description": "Participants design randomised experiments for a fictional municipal permits office and read the results without fooling themselves. They turn a decision question into a pre-registration with a hypothesis, primary and guardrail metrics, a stop rule and a unit of randomisation, compute sample size by formula and by simulation, analyse a synthetic experiment log, check that randomisation worked, and measure how peeking, a mismatched unit and the choice of extreme units inflate false wins. Variance reduction and sequential tests are left to DS-302.",
@@ -31,7 +31,7 @@
       "DS-201 Statistical Inference by Simulation",
       "Computes a proportion, a difference in means and a confidence interval",
       "Writes a simulation loop in Python or R",
-      "Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), before the supervised entry quiz",
+      "Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), with a short self-check",
       "Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md."
     ],
     "url": "https://sdaiaacademy.github.io/ds-205/",

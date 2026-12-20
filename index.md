@@ -1,7 +1,7 @@
 ---
 course: "Designing and Reading Experiments"
 code: "DS-205"
-version: "2027.6.0"
+version: "2027.7.0"
 language: "en"
 view: "trainee"
 source: "https://sdaiaacademy.github.io/ds-205/index.html"
@@ -141,7 +141,7 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 - DS-201 Statistical Inference by Simulation
 - Computes a proportion, a difference in means and a confidence interval
 - Writes a simulation loop in Python or R
-- Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), before the supervised entry quiz
+- Pre-work: about two hours on proportions, intervals and simulation, in the pre-work notebook of the labs folder (its name starts with P0), with a short self-check
 - Setup: a laptop with uv, or Google Colab. Nothing calls or downloads a model. Run 00_setup_check before Day 1; see labs/README.md.
 
 ## Sources
@@ -178,4 +178,4 @@ A design and analysis pack for one of three synthetic cases (reminder message, f
 
 SDAIA Academy · Data Science Track · Designing and Reading Experiments
 
-Course version 2027.6.0 · engine 1.1.2 · built 2026-12-20 · commit 67329bf
+Course version 2027.7.0 · engine 1.1.2 · built 2026-12-20 · commit df53579
