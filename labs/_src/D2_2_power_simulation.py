@@ -214,7 +214,7 @@ print(f"no true effect: {fpr:.1%} of {REPS} tests were significant (the level pr
 U.check(fpr < 0.05 + 1.5 * fpr_error, "with one planned analysis the false-positive rate is the 5% you agreed to")
 
 # %% [markdown]
-# **Look at.** One test in twenty wins when nothing is there. That is the price written into α, and it holds only for one planned analysis of one metric at one moment. Lab 3.3 breaks each of those three conditions and counts the damage.
+# **Look at.** One test in twenty wins when nothing is there. That is the price written into α, and it holds only for one planned analysis of one metric at one moment. Lab 3.3 breaks the last condition, one moment, and counts the damage.
 
 # %% [markdown]
 # ## ✱ Stretch · A wrong baseline

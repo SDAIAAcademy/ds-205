@@ -1,5 +1,15 @@
 # Changes
 
+## 2027.6.0 (2026-12-20)
+
+Corrections after a fact audit of every figure. No data table, lab computation or answer key changed.
+
+- Fixed, labs: lab 2.1 says three days and five weeks, as its own table does; lab 2.2 says that lab 3.3 breaks one of the three conditions, one moment; the first half of the pre-registration speaks of late renewals avoided, as lab 1.2 does.
+- Fixed, lab 3.4: the key says that the form test stopped on a significant day, not the first one, and the short-run flaw means too few whole weekly cycles or no month-end. The trainer's key and the comments of `prepare_data.py` say the same. The `prereg_check` help text lists the items lab 1.2 checks.
+- Fixed, course description: the three sources of false wins are peeking, a mismatched unit and the choice of extreme units.
+- Fixed, notes: `size-is-an-estimate` names the statsmodels function that applies the arcsine transformation; `checks-before-result` calls unequal arms one of the most useful signs of a broken test, as its source does.
+- Changed, practice and checkpoints: `q-read-07` gives the range the two intervals share; `q-prereg-10` makes the unit depend on the metric; one wrong option of `check-supported-decision` can no longer be defended; the explanation of `check-which-design` is shorter, so that the answered slide fits. The keys are the same.
+
 ## 2027.5.0 (2026-12-20)
 
 Speaker notes only: seven questions no longer ask for an answer the room can already read, and two pointers to Day 3 are corrected. No slide text, lab, data or answer key changed.

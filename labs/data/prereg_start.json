@@ -9,7 +9,7 @@
   "definition": "the share of holders who renew on or before the expiry date of the permit named in the notice"
  },
  "minimum_effect": 0.02,
- "minimum_effect_reason": "Below 2 points the late fees avoided do not cover the cost of the messages and of the complaints they bring.",
+ "minimum_effect_reason": "Below 2 points the late renewals avoided do not cover the cost of the messages and of the complaints they bring.",
  "secondary_metrics": [
   "counter visits within 30 days of the notice"
  ],

@@ -123,7 +123,7 @@ U.table(["minimum effect", "per arm", "in all", "times the size for 2 points"],
 U.check(3.9 < sizes[0.01] / sizes[0.02] < 4.1 and 3.9 < sizes[0.02] / sizes[0.04] < 4.2, "halving the minimum effect multiplies the size by about four")
 
 # %% [markdown]
-# **Look at.** This table is the conversation to have with the director. "Could you act on 4 points only? Then four days are enough. Do you need to see 1 point? Then it is seven weeks." The minimum effect is her decision; the size follows from it.
+# **Look at.** This table is the conversation to have with the director. "Could you act on 4 points only? Then three days are enough. Do you need to see 1 point? Then it is five weeks." The minimum effect is her decision; the size follows from it.
 
 # %% [markdown]
 # ## 4 · Check against a library (4')
