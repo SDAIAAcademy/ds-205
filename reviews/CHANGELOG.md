@@ -2,7 +2,7 @@
 
 ## 2027.8.0 (2026-12-22)
 
-Source: the Director's answers of 22 December 2026 (point C7). No key, score or figure changed.
+No key, score or figure changed.
 
 - Capstone case A: the write-up now names district D2, where the gain among English-language notices is 11.0 points. It named D3, where the gain is 3.7 points against 2.4 overall, so "much larger" was not true.
 - Lab 1.4, the neighbour's page: the data line now names the fields it uses, so the key "pass" for item C12 follows from the page. The review score stays 8 failed items of 12.
