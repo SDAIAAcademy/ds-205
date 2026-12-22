@@ -11,7 +11,7 @@ After 10 days the booking rate was 41.0% with the standard notice and 41.5% with
 (4,777 notices). We kept looking each day after that. Over the full 28 days and 13,000 notices the rates were
 39.4% and 41.8% (z-test on notices, p = 0.005).
 
-Among English-language notices in district D3 the gain was much larger. Complaints were rare in both arms
+Among English-language notices in district D2 the gain was much larger. Complaints were rare in both arms
 and we did not analyse them further.
 
 **Recommendation.** The deadline message improves booking. Adopt it for all permit types.

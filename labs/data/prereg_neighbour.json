@@ -27,5 +27,5 @@
  "duration_days": 10,
  "analysis_plan": "We will explore the data when the test ends and choose the test that fits best.",
  "checks": "A sample ratio check against 50/50 and a balance table of channel and holder type before the result is read.",
- "data": "Pseudonymised notice keys only; no names or phone numbers leave the platform. Results are reported in aggregate, never by holder."
+ "data": "Fields used: a pseudonymised notice key, send date, channel, holder type, arm, on-time renewal, counter visit and complaint. No names or phone numbers leave the platform. Results are reported in aggregate, never by holder."
 }

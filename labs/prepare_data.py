@@ -457,7 +457,7 @@ After 10 days the booking rate was {fc['booked_within_14_days'].mean():.1%} with
 ({len(first):,} notices). We kept looking each day after that. Over the full 28 days and {n:,} notices the rates were
 {c['booked_within_14_days'].mean():.1%} and {t['booked_within_14_days'].mean():.1%} (z-test on notices, p = {z_p(c['booked_within_14_days'].sum(), len(c), t['booked_within_14_days'].sum(), len(t)):.3f}).
 
-Among English-language notices in district D3 the gain was much larger. Complaints were rare in both arms
+Among English-language notices in district D2 the gain was much larger. Complaints were rare in both arms
 and we did not analyse them further.
 
 **Recommendation.** The deadline message improves booking. Adopt it for all permit types.
@@ -608,7 +608,7 @@ NEIGHBOUR = {
     "duration_days": 10,
     "analysis_plan": "We will explore the data when the test ends and choose the test that fits best.",
     "checks": "A sample ratio check against 50/50 and a balance table of channel and holder type before the result is read.",
-    "data": "Pseudonymised notice keys only; no names or phone numbers leave the platform. Results are reported in aggregate, never by holder.",
+    "data": "Fields used: a pseudonymised notice key, send date, channel, holder type, arm, on-time renewal, counter visit and complaint. No names or phone numbers leave the platform. Results are reported in aggregate, never by holder.",
 }
 NEIGHBOUR_KEY = {
     "C1": ("pass", "It names who decides and what happens either way, although the word improves still needs the number that C5 asks for."),
